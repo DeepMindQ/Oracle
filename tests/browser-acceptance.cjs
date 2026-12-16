@@ -214,7 +214,7 @@ async function expansionJourney(browser){
     assert.equal(await page.locator(".nav-btn.active").getAttribute("data-view"),view,"active view indicator");
     assert((await page.locator("#viewRoot").innerText()).trim().length>0,"empty view "+view);
     if(viewport.width===1440){
-     controlMatrix[view]=await page.locator("#viewRoot button,#viewRoot select,#viewRoot input,#viewRoot textarea,#viewRoot a[href],#viewRoot summary,#viewRoot [data-sort]").evaluateAll(ns=>[...new Set(ns.map(n=>[n.tagName,n.id.replace(/\d+/g,"#"),[...n.attributes].filter(a=>a.name.startsWith("data-")).map(a=>a.name).sort().join(","),n.getAttribute("type")||""].join("|")))].sort());
+     controlMatrix[view]=await page.locator("#viewRoot button,#viewRoot select,#viewRoot input,#viewRoot textarea,#viewRoot a[href],#viewRoot summary,#viewRoot [data-sort],#viewRoot tr[data-open]").evaluateAll(ns=>[...new Set(ns.map(n=>[n.tagName,n.id.replace(/\d+/g,"#"),[...n.attributes].filter(a=>a.name.startsWith("data-")).map(a=>a.name).sort().join(","),n.getAttribute("type")||""].join("|")))].sort());
      assert(controlMatrix[view].length>0,"control inventory "+view);
      const unsafe=await page.locator("#viewRoot a[href]").evaluateAll(ns=>ns.map(n=>n.getAttribute("href")).filter(h=>/^\s*(javascript|data|vbscript):/i.test(h)));assert.deepEqual(unsafe,[],"unsafe links "+view);
     }
@@ -242,6 +242,13 @@ async function expansionJourney(browser){
       const logId=ids[0];await page.locator('#viewRoot [data-log="'+logId+'"]').first().click();const outcome=page.locator("#modalRoot [data-outcome]").first();const target=await outcome.getAttribute("data-next");const before=await page.evaluate(id=>S.state.companies[id]?.activity?.length||0,logId);await outcome.click();assert.equal(await page.evaluate(id=>S.state.companies[id].status,logId),target,"quick outcome updates stage");assert.equal(await page.evaluate(id=>S.state.companies[id].activity.length,logId),before+1,"quick outcome recorded");await page.locator('#viewRoot [data-cmpsel="'+logId+'"]').click();const bulk=page.locator("#bulkStatus");const bulkTarget=await bulk.locator("option").last().getAttribute("value")||await bulk.locator("option").last().textContent();await bulk.selectOption(bulkTarget);await page.locator('#viewRoot [data-bulk="status"]').click();assert.equal(await page.evaluate(id=>S.state.companies[id].status,logId),bulkTarget,"bulk status persisted");
       console.log("PASS P1 residual advanced filters, card empty state, quick outcome and bulk status");console.log("PASS P1.03 shared comparison, selection and watchlist controls");console.log("PASS P1.04 list sorting, pagination, city filter, reset and display modes; P1.07 empty watchlist and recovery");
      }
+    }
+    if(view==="match"){
+     const row=page.locator("#viewRoot .mboard tbody tr[data-open]").first();
+     const cid=await row.getAttribute("data-open");assert(cid,"match account row available");
+     await row.click();await page.locator("#drawer.open").waitFor({state:"visible"});
+     assert.equal(await page.evaluate(()=>S.drawerId),cid,"Match Board row opens correct account");
+     await page.locator("#drClose").click();
     }
     if(view==="research")assert((await page.locator("#viewRoot").innerText()).includes("Companies on file"),"historical stats relocated");
     await page.locator("#search").fill("Synthetic  Account Partner");
