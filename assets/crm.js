@@ -248,10 +248,11 @@ function openDrawer(id,cleared=[]){
   const dr = document.getElementById("drawer");
   const scroll=S.drawerId===id&&dr.classList.contains("open")?dr.scrollTop:0;
   const draft=S.drawerId===id&&dr.classList.contains("open")?workspaceFormChanges("drawer").filter(x=>!cleared.includes(x.id)):[];
+  const edit=window.OraclePages&&S.drawerId===id&&dr.classList.contains("open")&&!cleared.includes("ppName")?document.getElementById("ppEdit")?.value:"";
   S.drawerId = id;
   dr.innerHTML = drawerHTML(c);
   for(const x of draft){const e=document.getElementById(x.id);if(e){if(x.checked!==undefined)e.checked=x.checked;else e.value=x.value;}}
-  if(window.OraclePages&&document.getElementById("ppEdit")?.value)document.getElementById("addPerson").textContent="Save contact";
+  if(edit){document.getElementById("ppEdit").value=edit;document.getElementById("addPerson").textContent="Save contact";}
   dr.classList.add("open");
   dr.scrollTop=scroll;
   document.getElementById("drawerScrim").classList.add("open");
@@ -761,7 +762,7 @@ function showGlobalSearch(){
 }
 function clearGlobalSearch(){clearTimeout(_qT);const input=document.getElementById("search"),root=document.getElementById("globalSearchResults");if(input){input.value="";input.setAttribute("aria-expanded","false");}if(root){root.hidden=true;root.innerHTML="";}globalLimit=30;S.filters.q="";}
 document.getElementById("search").addEventListener("input",()=>{clearTimeout(_qT);globalLimit=30;_qT=setTimeout(showGlobalSearch,120);});
-document.getElementById("search").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();clearTimeout(_qT);showGlobalSearch();document.getElementById("globalSearchResults")?.querySelector("[data-global-open]")?.focus();}});
+document.getElementById("search").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();clearTimeout(_qT);showGlobalSearch();document.getElementById("globalSearchResults")?.querySelector("[data-global-open],[data-promote]")?.focus();}});
 document.addEventListener("click",e=>{const t=e.target.closest("[data-global-open],#globalSearchClose,#globalSearchMore");if(!t)return;if(t.id==="globalSearchClose")return clearGlobalSearch();if(t.id==="globalSearchMore"){globalLimit+=30;return showGlobalSearch();}const id=t.dataset.globalOpen;if(S.drawerId&&workspaceEditsPending("drawer")&&!window.confirm("Discard unsaved account form changes?"))return;clearGlobalSearch();openDrawer(id);});
 document.addEventListener("input", e => { if(e.target.id==="epName") renderEpOut(); });
 document.addEventListener("keydown", e => {
