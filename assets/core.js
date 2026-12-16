@@ -99,6 +99,10 @@ function saveState(){
     STORAGE_OK = false; STORAGE_ERR = String((e && e.message) || e);
     showStorageWarn();
   }
+  if(typeof window!=="undefined"&&window.OraclePages){
+    const status=document.getElementById("localStatus");
+    if(status)status.textContent=STORAGE_OK?"Saved in this browser":"Storage full · export your records";
+  }
   if(typeof SharedCRM!=="undefined")SharedCRM.changed();
 }
 function showStorageWarn(){
@@ -227,7 +231,7 @@ function personasFor(c){ return PERSONAS[c.seg]; }
 
 /* ---------- enrich + index ---------- */
 function enrich(){
-  S.companies = (window.SEED_COMPANIES||[])
+  S.companies = (window.OraclePages?window.OraclePages.activeCompanies(S.state):window.SEED_COMPANIES||[])
     .filter(c => c && c.id && c.n && INDUSTRIES[c.ind] && SIZE_W[c.size] && (c.seg==="ICP"||c.seg==="STAFFING"))
     .map(c => {
     const e = Object.assign({}, c);
