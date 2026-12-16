@@ -136,7 +136,8 @@ function proofBlock(a){
 }
 function profile(a,tab="Brief"){
   const tabs=["Brief","Evidence","Buyer roles","Commercial entry","Research gaps"];
-  const overview=facts([["Business",a.business],["Market",a.proof?.location?.text||a.market],["Employees",a.team],["Annual revenue",a.revenue],
+  const overview=facts([["Business",a.business],["Market",a.proof?.location?.text||a.market],
+    ...(a.raw?[["Headquarters",a.raw.Headquarters],["Operating region",a.raw.Region||a.raw["Operating Geography"]]]:[]),["Employees",a.team],["Annual revenue",a.revenue],
     ["Technology",a.product],["Implementation partner",a.vendor],["Business signal",signal(a)],["Proposed approach",a.entry]]);
   const body={
     Brief:overview,
@@ -391,7 +392,7 @@ function metrics(x){
 }
 function actionRows(limit,owner=""){
   const rows=samples.filter(s=>s.due!==null&&s.due<=limit&&(!owner||owner===s.owner)).sort((a,b)=>a.due-b.due);
-  return rows.length?rows.map(s=>`<article class="gr-action"><div class="gr-action-date">${dueText(s.due)}</div><div>${dealLink(s)}<p>${esc(s.next)} · ${s.owner}</p></div>${go(s.stage==="Discovery"?"meetings":s.proposal==="In preparation"?"opportunities":"commercial","Review")}</article>`).join(""):note("No scheduled examples in this selection.");
+  return rows.length?rows.map(s=>`<article class="gr-action"><div class="gr-action-date">${dueText(s.due)}</div><div>${dealLink(s)}<p>${esc(s.next)} · ${s.owner}</p></div>${btn("review",s.id,"Review")}</article>`).join(""):note("No scheduled examples in this selection.");
 }
 function deal(s){
   sampleId=s.id;
@@ -529,11 +530,19 @@ document.addEventListener("click",e=>{
   const d=b.dataset;
   if(d.view||d.go)return navigate(d.view||d.go);
   if(d.dismiss)return closeSearch();
-  if(d.allresults){prefs.delete("table");const q=search.value;navigate("table");prefs.set("table",{q,scope:"",sort:"",mode:"Table",limit:30});return render();}
+  if(d.allresults){
+    prefs.set("table",{q:search.value,scope:"",sort:"",mode:"Table",limit:30});
+    return navigate("table");
+  }
   if(d.account){closeSearch();return profile(byId.get(d.account));}
   if(d.profile)return profile(byId.get(dialog.dataset.account),d.profile);
   if(d.close)return dialog.close();
   if(d.deal)return deal(samples.find(s=>s.id===d.deal));
+  if(d.review){
+    const s=samples.find(r=>r.id===d.review);
+    sampleId=s.id;
+    return navigate(s.stage==="Discovery"?"meetings":s.proposal==="In preparation"?"opportunities":"commercial");
+  }
   if(d.draft){selected=byId.get(d.draft);channel="Email";return navigate("outreach");}
   if(d.compare){
     if(compared.has(d.compare))compared.delete(d.compare);
@@ -548,7 +557,11 @@ document.addEventListener("click",e=>{
     return comparisonButtons();
   }
   if(d.clear){prefs.delete(view);return render();}
-  if(d.short){filter.scope=filter.scope==="short"?"":"short";filter.limit=30;return render(false);}
+  if(d.short){
+    const scope=filter.scope==="short"?"":"short";
+    prefs.set(view,{q:"",scope,sort:"",mode:filter.mode,limit:30});
+    return render(false);
+  }
   if(d.mode){filter.mode=d.mode;return draw();}
   if(d.more){filter.limit+=30;return draw();}
   if(d.report)return download();

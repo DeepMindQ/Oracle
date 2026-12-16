@@ -48,6 +48,9 @@ module.exports=async function testPages(browser,viewport){
       assert(overflow<=2,id+" overflow "+overflow+"px at "+viewport.width);
       assert.deepEqual(errors,[],id+" console errors: "+errors.join(", "));
     }
+    if(viewport.width<=700)await click("#m-menu");
+    assert(await el("#sidebar").evaluate(n=>n.scrollWidth<=n.clientWidth+2),"Sidebar overflow");
+    if(viewport.width<=700)await click("#m-menu");
     await go("discovery");
     await click("[data-short]");
     assert.match(await text("#matches [role=status]"),/^25 matching/);
@@ -75,6 +78,13 @@ module.exports=async function testPages(browser,viewport){
     assert.equal(await el("#recipient").inputValue(),"aa-medical");
     await page.selectOption("#channel","LinkedIn");
     assert.match(await text(".pd-copy"),/AA Medical/);
+    await go("actions");
+    await click('[data-review="Cedar"]');
+    await ready("commercial");
+    assert.equal(await el("#sample").inputValue(),"Cedar");
+    await go("field");
+    await page.selectOption("#territory","Riyadh");
+    assert.equal(await el("#visits tbody tr").count(),1);
     await go("pipeline");
     await click('[data-deal="Cedar"]');
     for(const target of ["meetings","opportunities","commercial"]){
