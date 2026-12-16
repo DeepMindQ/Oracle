@@ -1,0 +1,33 @@
+{
+  "name": "oracle-intelligence",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-15",
+  "workers_dev": false,
+  "preview_urls": false,
+  "keep_vars": false,
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "ratelimits": [
+    {
+      "name": "LOGIN_LIMIT",
+      "namespace_id": "981237",
+      "simple": {
+        "limit": 5,
+        "period": 60
+      }
+    }
+  ],
+  "d1_databases": [
+    {
+      "binding": "CRM_DB",
+      "database_name": "oracle-intelligence-crm",
+      "database_id": "REPLACE_WITH_NEW_D1_DATABASE_ID"
+    }
+  ],
+  "build": {
+    "command": "python3 tools/build_cloudflare_assets.py"
+  }
+}

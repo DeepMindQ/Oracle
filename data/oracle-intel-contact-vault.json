@@ -1,0 +1,10 @@
+{
+  "format": "oracle-intel-contact-vault-v2",
+  "algorithm": "AES-256-GCM",
+  "encoding": "gzip+base64url",
+  "kdf": "PBKDF2-HMAC-SHA256",
+  "iterations": 1000000,
+  "salt": "SuTmWT3BUHsfgdp1wjB53Q",
+  "iv": "aqCgfU_yQSw-ZspW",
+  "ciphertext": "MGDl9QC2cxez8tqq8az8ehKszUEMnSBcelAnUChYstv-zySwxpQ9TwWRgHBJtjLY64ahaHYT9NNojc-YjL91IkmSTZLb3jUFC2gNBinA-E5i6x75XRD_JmMyuX4UFvp2NUa8CVRfSh5gluN5wTQSAiV3I3HYqdR_"
+}

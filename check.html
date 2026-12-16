@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UAE Signal Desk — live version check</title>
+<style>
+:root{--ink:#0f172a;--dim:#64748b;--faint:#94a3b8;--line:#e2e8f0;--accent:#0d9488;--accent-ink:#0f766e;--accent-soft:#f0fdfa}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:#f4f5f7;color:var(--ink);min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;font-size:14px}
+.card{max-width:560px;background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 1px 2px rgba(15,23,42,.05),0 4px 14px rgba(15,23,42,.06);padding:26px 28px}
+h1{font-size:18px;letter-spacing:-.01em;margin-bottom:6px}
+.sub{font-size:12px;color:var(--faint);margin-bottom:14px}
+.result{background:var(--accent-soft);border:1px solid #99f6e4;border-radius:8px;padding:12px 14px;font-size:14px;line-height:1.6;margin-bottom:14px}
+.result b{color:var(--accent-ink)}
+.btn{display:block;width:100%;padding:12px;border:0;border-radius:8px;background:var(--accent);color:#fff;font-weight:700;font-size:14.5px;cursor:pointer}
+.btn:hover{background:var(--accent-ink)}
+.expect{margin:16px 0 0;padding-left:18px;font-size:12.5px;color:var(--dim);line-height:1.7}
+.expect b{color:var(--ink)}
+.note{margin-top:14px;font-size:11.5px;color:var(--faint);line-height:1.6;border-top:1px dashed var(--line);padding-top:10px}
+.mono{font-family:ui-monospace,Consolas,monospace}
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>EmphoraSoft Signal Desk — live version check</h1>
+  <div class="sub">Application release and data-pack version are reported separately.</div>
+  <div class="result" id="out">Reading the deployed data pack…</div>
+  <button class="btn" id="go">Open Signal Desk — cache bypass</button>
+  <ul class="expect"><li>Mission 90 dashboard, restored live ticker and charts, List / Table / Card views</li><li>Direct candidates, research required, partners and archive</li><li>Revenue accessibility qualification inside company profiles</li><li>Existing CRM, watchlist and export retained</li></ul>
+  <div class="note">The expected application release for this diagnostic is v3.1.20 · P1. A different shell release or an unavailable data pack requires investigation. The data-pack version alone does not prove application freshness. Production host: <span class="mono">oracle-intelligence.growth360.workers.dev</span>.</div>
+</div>
+<script>
+Promise.all(['index.html','data/signals.js'].map(async path=>{const r=await fetch(path+'?cb='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error(path+' returned HTTP '+r.status);return r.text();}))
+ .then(([shell,data])=>{const release=(shell.match(/MISSION 90 · v([^<]+)/)||[])[1],pick=re=>(data.match(re)||[])[1];const version=pick(/"version":\s*"([^"]+)"/),total=pick(/"total":\s*(\d+)/);const out=document.getElementById('out');out.textContent='Application: '+(release||'unverified')+' | Data pack: '+(version||'unverified')+' | Accounts: '+(total||'unverified')+' | '+(release==='3.1.20 · P1'&&version&&total?'Expected shell release; data pack readable.':'Release mismatch or incomplete response — investigate.');})
+ .catch(()=>{document.getElementById('out').textContent='Unable to verify deployed release or data pack. Sign in and retry.';});
+document.getElementById('go').onclick = () => { location.href = 'index.html?cb=' + Date.now(); };
+</script>
+</body>
+</html>

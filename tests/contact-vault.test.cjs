@@ -1,0 +1,23 @@
+"use strict";
+const assert=require("node:assert/strict"),fs=require("node:fs"),vm=require("node:vm"),{webcrypto}=require("node:crypto"),{gzipSync}=require("node:zlib");
+(async()=>{
+const format="oracle-intel-contact-vault-v2",context=vm.createContext({crypto:webcrypto,TextEncoder,Blob,DecompressionStream,Uint8Array,atob,URL,document:{addEventListener(){}},window:{addEventListener(){}}});
+vm.runInContext(fs.readFileSync("assets/contact-vault.js","utf8")+"\nglobalThis.vault=CV;",context);
+const cv=context.vault,password="synthetic-fixture-password",salt=webcrypto.getRandomValues(new Uint8Array(16)),iv=webcrypto.getRandomValues(new Uint8Array(12)),enc=x=>Buffer.from(x).toString("base64url"),iterations=1000000;
+const material=await webcrypto.subtle.importKey("raw",new TextEncoder().encode(password),"PBKDF2",false,["deriveKey"]);
+const key=await webcrypto.subtle.deriveKey({name:"PBKDF2",hash:"SHA-256",salt,iterations},material,{name:"AES-GCM",length:256},false,["encrypt"]);
+const fixture={format:"oracle-intel-private-contacts-v1",country:"United Arab Emirates",contacts:[{cid:"example",name:"Synthetic Test",title:"IT",email:"synthetic@example.test",phone:"123",linkedin:"https://www.linkedin.com/in/synthetic-test/",source:"synthetic",match:"test",route:"test",roleStatus:"unverified",roleSource:"",country:"United Arab Emirates"}]};
+const cipher=await webcrypto.subtle.encrypt({name:"AES-GCM",iv,additionalData:new TextEncoder().encode(format)},key,gzipSync(JSON.stringify(fixture)));
+const env={format,algorithm:"AES-256-GCM",encoding:"gzip+base64url",kdf:"PBKDF2-HMAC-SHA256",iterations,salt:enc(salt),iv:enc(iv),ciphertext:enc(cipher)};
+const decoded=await cv.decrypt(env,password);assert.equal(JSON.stringify(decoded),JSON.stringify(fixture.contacts));
+await assert.rejects(cv.decrypt(env,"wrong-password"));
+const altered=Buffer.from(cipher);altered[0]^=1;await assert.rejects(cv.decrypt({...env,ciphertext:enc(altered)},password));
+await assert.rejects(cv.decrypt({...env,format:"bad"},password));
+assert.equal(cv.linked("https://linkedin.com.evil.test/in/a"),"");assert.equal(cv.linked("javascript:alert(1)"),"");assert.equal(cv.linked("https://www.linkedin.com/in/synthetic-test/"),"https://www.linkedin.com/in/synthetic-test/");
+assert.ok(cv.desk().includes("Unlock"));assert.ok(!cv.desk().includes("synthetic@example.test"));
+const shipped=JSON.parse(fs.readFileSync("data/oracle-intel-contact-vault.json","utf8"));
+assert.deepEqual(Object.keys(shipped).sort(),["algorithm","ciphertext","encoding","format","iterations","iv","kdf","salt"]);assert.equal(shipped.kdf,"PBKDF2-HMAC-SHA256");assert.equal(shipped.iterations,iterations);assert.equal(Buffer.from(shipped.salt,"base64url").length,16);await assert.rejects(cv.decrypt({...env,iterations:1},password));
+assert.equal(shipped.format,format);assert.equal(Buffer.from(shipped.iv,"base64url").length,12);
+assert.ok(Buffer.from(shipped.ciphertext,"base64url").length>16);
+console.log("PASS: AES-GCM round-trip, wrong code, tamper rejection, locked UI, link safety, encrypted-only envelope.");
+})().catch(e=>{console.error(e);process.exitCode=1;});

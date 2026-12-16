@@ -1,0 +1,108 @@
+name: Mission 90 regression
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Python syntax checks
+        run: python3 -m py_compile tools/fetch_signals.py tools/build_data.py
+      - name: Syntax checks
+        run: |
+          for file in assets/*.js; do node --check "$file"; done
+      - name: Validate empty production datasets and build
+        run: |
+          python3 tests/data-integrity.py
+          python3 tests/fc-research-integrity.py
+          python3 tests/cloudflare-assets.py
+          node tests/empty-render.test.cjs
+      - name: Prepare disposable synthetic workspace
+        run: python3 tools/prepare_test_workspace.py "$RUNNER_TEMP/oracle-fixtures"
+      - name: Qualification and compatibility tests
+        run: |
+          cd "$RUNNER_TEMP/oracle-fixtures"
+          node tests/qualification.test.cjs
+          node tests/workspace.test.cjs
+          node tests/shared-presentation.test.cjs
+          node tests/contact-vault.test.cjs
+          node tests/worker-auth.test.mjs
+          node tests/shared-crm.test.mjs
+          node tests/qa04-defects.cjs
+          node tests/p1-regression.cjs
+          node tests/p1-resilience.cjs
+          node tests/p1-session-soak.mjs
+          python3 tests/test_signal_sweep.py
+          python3 tests/data-integrity.py
+          python3 tests/fc-research-integrity.py
+          python3 tests/deep-intelligence.py
+          python3 tests/p2-discovery-parity.py
+          python3 tests/p2-model.py
+          python3 tests/cloudflare-assets.py
+          python3 tools/publish_p2_model.py
+          python3 tests/business-intelligence.py
+          python3 tools/research_import_validation.py data/account-research.json
+          python3 tests/technology-intelligence.py
+          python3 tests/research-transaction.py
+          python3 tests/research-publication.py
+
+  browser-acceptance:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Prepare disposable synthetic workspace
+        run: python3 tools/prepare_test_workspace.py "$RUNNER_TEMP/oracle-fixtures"
+      - name: Install pinned browser test dependency
+        run: |
+          cd "$RUNNER_TEMP/oracle-fixtures"
+          npm install --no-save --package-lock=false playwright@1.51.1
+          npx playwright install --with-deps chromium
+      - name: Empty production workspace browser acceptance
+        run: |
+          NODE_PATH="$RUNNER_TEMP/oracle-fixtures/node_modules" python3 -m http.server 8766 --bind 127.0.0.1 > /tmp/oracle-empty-http.log 2>&1 &
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8766/ >/dev/null && break; sleep 1; done
+          NODE_PATH="$RUNNER_TEMP/oracle-fixtures/node_modules" P1_BASE_URL=http://127.0.0.1:8766 node tests/empty-workspace.cjs
+      - name: Chromium desktop, tablet and mobile viewport acceptance
+        run: |
+          cd "$RUNNER_TEMP/oracle-fixtures"
+          python3 -m http.server 8765 --bind 127.0.0.1 > /tmp/oracle-intel-http.log 2>&1 &
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8765/ >/dev/null && break; sleep 1; done
+          node tests/browser-acceptance.cjs
+
+  cross-browser-acceptance:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [firefox, webkit]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Prepare disposable synthetic workspace
+        run: python3 tools/prepare_test_workspace.py "$RUNNER_TEMP/oracle-fixtures"
+      - name: Install browser test dependency
+        run: |
+          cd "$RUNNER_TEMP/oracle-fixtures"
+          npm install --no-save --package-lock=false playwright@1.51.1
+          npx playwright install --with-deps ${{ matrix.engine }}
+      - name: Integrated browser acceptance
+        env:
+          P1_BROWSER: ${{ matrix.engine }}
+        run: |
+          cd "$RUNNER_TEMP/oracle-fixtures"
+          python3 -m http.server 8765 --bind 127.0.0.1 > /tmp/oracle-intel-http.log 2>&1 &
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8765/ >/dev/null && break; sleep 1; done
+          node tests/browser-acceptance.cjs

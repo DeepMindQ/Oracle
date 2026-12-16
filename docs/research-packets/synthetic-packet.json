@@ -1,0 +1,27 @@
+{
+  "cid": "synthetic-account-03",
+  "observed": "2026-12-16",
+  "sourceStatus": "Synthetic fixture only",
+  "facts": [
+    {
+      "source": "https://example.test/fixture",
+      "claim": "Synthetic test evidence"
+    }
+  ],
+  "access": {
+    "source": "https://example.test/access",
+    "route": "Synthetic access",
+    "authority": "unconfirmed"
+  },
+  "procurement": {
+    "source": "https://example.test/procurement",
+    "status": "unknown",
+    "question": "Synthetic question?"
+  },
+  "hypothesis": {
+    "offer": "Synthetic offer",
+    "question": "Synthetic question?",
+    "gate": "Synthetic gate"
+  },
+  "qualification": "unconfirmed"
+}

@@ -1,0 +1,16 @@
+name: Read-only news provider acceptance
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [mission-90-v3]
+    paths: [tools/probe_news.py, tools/fetch_signals.py, .github/workflows/news-probe.yml]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probe actual Google and Bing public RSS
+        run: python3 tools/probe_news.py

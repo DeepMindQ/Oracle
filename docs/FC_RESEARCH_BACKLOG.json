@@ -1,0 +1,19 @@
+{
+  "asOf": "2026-12-16",
+  "stats": {
+    "scope": 0,
+    "partial": 0,
+    "remaining": 0,
+    "queue": 0,
+    "tiers": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0
+    },
+    "withCompanyEvidence": 0,
+    "withFivePublishedRoles": 0
+  },
+  "priority500": [],
+  "unresearched": []
+}

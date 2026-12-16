@@ -1,0 +1,43 @@
+name: Business signal sweep
+
+on:
+  schedule:
+    - cron: "0 */3 * * *"   # every 3h UTC — 25-min budget per run covers priority accounts first
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: signals
+  cancel-in-progress: true
+
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Sweep priority companies across Google and Bing RSS
+        run: python tools/fetch_signals.py
+      - name: Rebuild data files
+        run: python tools/build_data.py
+      - name: Validate generated research integrity
+        run: |
+          python3 tests/data-integrity.py
+          python3 tests/fc-research-integrity.py
+          python3 tests/market-universe.py
+      - name: Commit if changed
+        run: |
+          git config user.name "signal-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "No changes — data already current."
+          else
+            git commit -m "business signal sweep $(date -u +%Y-%m-%d)"
+            git push
+          fi

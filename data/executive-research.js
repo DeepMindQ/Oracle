@@ -1,0 +1,1 @@
+window.ORACLE_INTEL_EXECUTIVES = {};

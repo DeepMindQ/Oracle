@@ -1,0 +1,22 @@
+import assert from "node:assert/strict";
+import worker from "../worker.mjs";
+import {fixtureDB} from "./p1-db-fixture.mjs";
+const origin="https://oracle-intelligence.example.test",env={CRM_DB:fixtureDB(),APP_PASSWORD:"fixture-only-password",SESSION_SECRET:"fixture-only-signing-secret-012345678901234567890",LOGIN_LIMIT:{limit:async()=>({success:true})},ASSETS:{fetch:async req=>new URL(req.url).pathname==="/data/oracle-intel-contact-vault.json"?Response.json({salt:"BwcHBwcHBwcHBwcHBwcHBw",format:"oracle-intel-contact-vault-v2"}):new Response("protected fixture")}};
+const request=(path,init)=>worker.fetch(new Request(origin+path,init),env);
+assert.equal((await worker.fetch(new Request(origin),{})).status,503);
+const publicPage=await request("/");assert.equal(publicPage.status,200);assert.match(await publicPage.text(),/Release v3\.1\.20 · P1/);assert.equal(publicPage.headers.get("Cache-Control"),"private, no-store");
+for(const p of ["/assets/core.js","/data/companies.json","/data/oracle-intel-contact-vault.json","/check.html"])assert.equal((await request(p)).status,401,p);
+const login=(password,site=origin)=>request("/__auth/login",{method:"POST",headers:{"Origin":site,"Content-Type":"application/json"},body:JSON.stringify({password})});
+assert.equal((await login("wrong")).status,401);assert.equal((await login(env.APP_PASSWORD,"https://evil.example")).status,403);
+const r=await login(env.APP_PASSWORD);assert.equal(r.status,200);const c=r.headers.get("Set-Cookie");assert.match(c,/HttpOnly/);assert.match(c,/SameSite=Strict/);assert.match(c,/Secure/);
+const h={Cookie:c.split(";")[0]};assert.equal(await (await request("/assets/core.js",{headers:h})).text(),"protected fixture");assert.equal((await request("/api/state",{headers:h})).status,200);
+for(const path of ["/","/index.html","/assets/core.js?v=p1-20","/data/companies.json","/check.html","/api/state"]){const response=await request(path,{headers:h});assert.equal(response.status,200,path);assert.equal(response.headers.get("Cache-Control"),"private, no-store",path);}
+assert.equal((await request("/assets/core.js",{headers:h})).headers.get("Vary"),"Cookie");
+const broken={...env,ASSETS:{fetch:async()=>new Response("Synthetic asset unavailable",{status:503})}};const failed=await worker.fetch(new Request(origin+"/assets/core.js",{headers:h}),broken);assert.equal(failed.status,503);assert.equal(failed.headers.get("Cache-Control"),"private, no-store");
+console.log("PASS P1.63/65 protected asset no-store headers, cookie variance and asset failure propagation");
+assert.equal((await request("/assets/core.js",{headers:{Cookie:h.Cookie.slice(0,-2)+"xx"}})).status,401);
+assert.equal((await worker.fetch(new Request(origin+"/assets/core.js",{headers:h}),{...env,APP_PASSWORD:"rotated"})).status,401);
+assert.match((await request("/__auth/logout",{method:"POST",headers:{...h,Origin:origin}})).headers.get("Set-Cookie"),/Max-Age=0/);
+assert.equal((await request("/assets/core.js",{headers:h})).status,401,"revoked cookie replay rejected");
+env.LOGIN_LIMIT={limit:async()=>({success:false})};assert.equal((await login(env.APP_PASSWORD)).status,429);
+console.log("PASS: fail closed, assets protected, bad password, origin, signed cookie, tampering, rotation, logout and rate limit.");

@@ -1,0 +1,45 @@
+name: Dynamic market universe
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  market-universe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Preserve historical baseline
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          python - <<'PY'
+          import json, os, pathlib, subprocess
+          base=os.environ.get("BASE_SHA","")
+          if base and set(base)!={"0"}:
+              path="data/mission-baseline.json"
+              current=json.loads(pathlib.Path(path).read_text())
+              previous=subprocess.run(["git","show",base+":"+path],capture_output=True,text=True)
+              if previous.returncode==0:
+                  assert current==json.loads(previous.stdout),"Historical baseline must not change"
+              else:
+                  previous=subprocess.check_output(["git","show",base+":data/companies.json"],text=True)
+                  assert set(current["ids"])=={c["id"] for c in json.loads(previous)},"Initial baseline differs from base commit"
+          PY
+      - name: Validate canonical datasets and overlays
+        run: |
+          python3 tests/data-integrity.py
+          python3 tests/fc-research-integrity.py
+          python3 tools/market_universe.py
+      - name: Test controlled expansion and rejection cases
+        run: |
+          python3 tools/prepare_test_workspace.py "$RUNNER_TEMP/oracle-market-fixtures"
+          cd "$RUNNER_TEMP/oracle-market-fixtures"
+          python3 tests/market-universe.py -v
