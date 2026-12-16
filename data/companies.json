@@ -1,1 +1,431 @@
-[]
+[
+ {
+  "id": "adtcs",
+  "n": "ADTCS — Advanced Techniques Specialized Company",
+  "ind": "it",
+  "sub": "Oracle NetSuite consulting and localised SuiteApp delivery alongside enterprise security",
+  "seg": "STAFFING",
+  "city": "Riyadh",
+  "size": "<100",
+  "hq": "Saudi Arabia",
+  "conf": "med",
+  "tech": 2,
+  "web": "adtcs.com",
+  "note": "Discovery hypothesis: Discuss overflow NetSuite technical delivery or integration support with the practice leader; keep outreach limited to Oracle. Saudi localisation and existing regional delivery capability must be respected.",
+  "swept": "2026-12-16",
+  "src": "ae07-admission",
+  "oracle": {
+   "market": "Saudi Arabia",
+   "segment": "oracleIT",
+   "headcountMin": 11,
+   "headcountMax": 50,
+   "relevance": "netsuite-partner",
+   "services": [
+    "S22",
+    "S23",
+    "S25"
+   ],
+   "offshore": "unknown",
+   "evidence": {
+    "market": {
+     "value": "Riyadh, Saudi Arabia",
+     "source": "https://www.linkedin.com/company/adtcs",
+     "date": "2026-12-16",
+     "kind": "Company professional profile",
+     "dateType": "accessed"
+    },
+    "core": {
+     "value": "Oracle NetSuite consulting and localised SuiteApp delivery alongside enterprise security",
+     "source": "https://adtcs.com/en/about/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "headcount": {
+     "value": "11–50 employees; source-reported range, not audited",
+     "source": "https://www.linkedin.com/company/adtcs",
+     "date": "2026-12-16",
+     "kind": "Company professional profile",
+     "dateType": "accessed"
+    },
+    "technology": {
+     "value": "Company describes NetSuite channel partnership in UAE and Saudi Arabia, implementation and localised SuiteApps.",
+     "source": "https://adtcs.com/en/solutions/oracle-netsuite/",
+     "date": "2026-12-16",
+     "kind": "Company or Oracle customer publication",
+     "dateType": "accessed"
+    }
+   },
+   "research": {
+    "website": {
+     "value": "https://adtcs.com",
+     "source": "https://adtcs.com/en/about/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "hq": {
+     "value": "Riyadh, Saudi Arabia",
+     "source": "https://www.linkedin.com/company/adtcs",
+     "date": "2026-12-16",
+     "kind": "Company professional profile",
+     "dateType": "accessed"
+    },
+    "employees": {
+     "value": "11–50 employees; source-reported range, not audited",
+     "source": "https://www.linkedin.com/company/adtcs",
+     "date": "2026-12-16",
+     "kind": "Company professional profile",
+     "dateType": "accessed"
+    },
+    "businessModel": {
+     "value": "Oracle NetSuite consulting and localised SuiteApp delivery alongside enterprise security",
+     "source": "https://adtcs.com/en/about/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "oracleProduct": {
+     "value": "Company describes NetSuite channel partnership in UAE and Saudi Arabia, implementation and localised SuiteApps.",
+     "source": "https://adtcs.com/en/solutions/oracle-netsuite/",
+     "date": "2026-12-16",
+     "kind": "Company or Oracle customer publication",
+     "dateType": "accessed"
+    },
+    "oracleModules": {
+     "value": "Partner case study reports NetSuite OneWorld, manufacturing and inventory for a Saudi customer.",
+     "source": "https://adtcs.com/en/work/dermabit/",
+     "date": "2026-12-16",
+     "kind": "Implementation partner case study",
+     "dateType": "accessed"
+    }
+   }
+  }
+ },
+ {
+  "id": "azdan",
+  "n": "Azdan Business Analytics",
+  "ind": "it",
+  "sub": "NetSuite solution provider, implementation and managed services across the Gulf",
+  "seg": "STAFFING",
+  "city": "Dubai",
+  "size": "100-500",
+  "hq": "UAE",
+  "conf": "med",
+  "tech": 2,
+  "web": "azdan.com",
+  "note": "Discovery hypothesis: Seek a delivery-lead introduction in Dubai to discuss overflow SuiteScript, integrations or specialist subcontracting on a defined project. Existing regional delivery capability may reduce need.",
+  "swept": "2026-12-16",
+  "src": "ae07-admission",
+  "oracle": {
+   "market": "UAE",
+   "segment": "oracleIT",
+   "headcountMin": 201,
+   "headcountMax": 500,
+   "relevance": "netsuite-partner",
+   "services": [
+    "S22",
+    "S23",
+    "S25"
+   ],
+   "offshore": "unknown",
+   "evidence": {
+    "market": {
+     "value": "Dubai, UAE",
+     "source": "https://www.linkedin.com/company/azdanba",
+     "date": "2026-12-16",
+     "kind": "Company professional profile",
+     "dateType": "accessed"
+    },
+    "core": {
+     "value": "NetSuite solution provider, implementation and managed services across the Gulf",
+     "source": "https://www.azdan.com/about",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "headcount": {
+     "value": "201–500 employees; source-reported range, not audited",
+     "source": "https://www.linkedin.com/company/azdanba",
+     "date": "2026-12-16",
+     "kind": "Company professional profile",
+     "dateType": "accessed"
+    },
+    "technology": {
+     "value": "Company documents NetSuite implementation, customisation and ongoing support services.",
+     "source": "https://www.azdan.com/netsuite-services",
+     "date": "2026-12-16",
+     "kind": "Company or Oracle customer publication",
+     "dateType": "accessed"
+    }
+   },
+   "research": {
+    "website": {
+     "value": "https://azdan.com",
+     "source": "https://www.azdan.com/about",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "hq": {
+     "value": "Dubai, UAE",
+     "source": "https://www.linkedin.com/company/azdanba",
+     "date": "2026-12-16",
+     "kind": "Company professional profile",
+     "dateType": "accessed"
+    },
+    "employees": {
+     "value": "201–500 employees; source-reported range, not audited",
+     "source": "https://www.linkedin.com/company/azdanba",
+     "date": "2026-12-16",
+     "kind": "Company professional profile",
+     "dateType": "accessed"
+    },
+    "businessModel": {
+     "value": "NetSuite solution provider, implementation and managed services across the Gulf",
+     "source": "https://www.azdan.com/about",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "oracleProduct": {
+     "value": "Company documents NetSuite implementation, customisation and ongoing support services.",
+     "source": "https://www.azdan.com/netsuite-services",
+     "date": "2026-12-16",
+     "kind": "Company or Oracle customer publication",
+     "dateType": "accessed"
+    },
+    "locations": {
+     "value": "Company lists Dubai headquarters, Riyadh and Cairo operations.",
+     "source": "https://www.azdan.com/contact",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    }
+   }
+  }
+ },
+ {
+  "id": "gachina-landscape-management",
+  "n": "Gachina Landscape Management",
+  "ind": "realestate",
+  "sub": "Commercial landscape maintenance, installation and irrigation services across Northern California",
+  "seg": "ICP",
+  "city": "Menlo Park",
+  "size": "100-500",
+  "hq": "USA",
+  "conf": "med",
+  "tech": 2,
+  "web": "gachina.com",
+  "note": "Discovery hypothesis: Ask IT and finance whether collection workflow, field-service integrations and reporting enhancements need external NetSuite capacity. Offer a scoped assessment, not a claim of unresolved pain.",
+  "swept": "2026-12-16",
+  "src": "ae07-admission",
+  "oracle": {
+   "market": "USA",
+   "segment": "nonIT",
+   "headcountMin": 201,
+   "headcountMax": 500,
+   "relevance": "netsuite-existing",
+   "services": [
+    "S02",
+    "S04",
+    "S06",
+    "S09"
+   ],
+   "offshore": "unknown",
+   "evidence": {
+    "market": {
+     "value": "Menlo Park, USA",
+     "source": "https://www.linkedin.com/company/gachina-landscape-management",
+     "date": "2026-12-16",
+     "kind": "Company professional profile",
+     "dateType": "accessed"
+    },
+    "core": {
+     "value": "Commercial landscape maintenance, installation and irrigation services across Northern California",
+     "source": "https://www.gachina.com/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "headcount": {
+     "value": "201–500 employees; source-reported range, not audited",
+     "source": "https://www.linkedin.com/company/gachina-landscape-management",
+     "date": "2026-12-16",
+     "kind": "Company professional profile",
+     "dateType": "accessed"
+    },
+    "technology": {
+     "value": "Oracle customer story documents NetSuite ERP and Dunning Letters for collections.",
+     "source": "https://www.netsuite.com/portal/customer-testimonials/gachina-landscape-management-services.shtml",
+     "date": "2026-12-16",
+     "kind": "Company or Oracle customer publication",
+     "dateType": "accessed"
+    },
+    "revenue": {
+     "value": "USD 25M–100M revenue range in employer profile; fiscal period not stated, not audited.",
+     "source": "https://www.indeed.com/cmp/Gachina-Landscape-Management?campaignid=mobvjcmp&fromjk=73bcdf1a87d6a051",
+     "date": "2026-12-16",
+     "kind": "Employer profile",
+     "dateType": "accessed"
+    }
+   },
+   "research": {
+    "website": {
+     "value": "https://gachina.com",
+     "source": "https://www.gachina.com/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "hq": {
+     "value": "Menlo Park, USA",
+     "source": "https://www.linkedin.com/company/gachina-landscape-management",
+     "date": "2026-12-16",
+     "kind": "Company professional profile",
+     "dateType": "accessed"
+    },
+    "employees": {
+     "value": "201–500 employees; source-reported range, not audited",
+     "source": "https://www.linkedin.com/company/gachina-landscape-management",
+     "date": "2026-12-16",
+     "kind": "Company professional profile",
+     "dateType": "accessed"
+    },
+    "businessModel": {
+     "value": "Commercial landscape maintenance, installation and irrigation services across Northern California",
+     "source": "https://www.gachina.com/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "oracleProduct": {
+     "value": "Oracle customer story documents NetSuite ERP and Dunning Letters for collections.",
+     "source": "https://www.netsuite.com/portal/customer-testimonials/gachina-landscape-management-services.shtml",
+     "date": "2026-12-16",
+     "kind": "Company or Oracle customer publication",
+     "dateType": "accessed"
+    },
+    "revenue": {
+     "value": "USD 25M–100M revenue range in employer profile; fiscal period not stated, not audited.",
+     "source": "https://www.indeed.com/cmp/Gachina-Landscape-Management?campaignid=mobvjcmp&fromjk=73bcdf1a87d6a051",
+     "date": "2026-12-16",
+     "kind": "Employer profile",
+     "dateType": "accessed"
+    },
+    "locations": {
+     "value": "Northern California commercial landscaping operations; 2026 trade interview reports nearly 385 staff.",
+     "source": "https://businessviewmagazine.com/gachina-landscape-management/",
+     "date": "2026-12-16",
+     "kind": "Trade publication",
+     "dateType": "accessed"
+    }
+   },
+   "revenueMinUSD": 25000000,
+   "revenueMaxUSD": 100000000
+  }
+ },
+ {
+  "id": "netdynamic-consulting",
+  "n": "NetDynamic Consulting",
+  "ind": "it",
+  "sub": "NetSuite consulting, implementation and administration in Canada and the US",
+  "seg": "STAFFING",
+  "city": "Mississauga",
+  "size": "100-500",
+  "hq": "Canada",
+  "conf": "med",
+  "tech": 2,
+  "web": "netdynamicconsulting.com",
+  "note": "Discovery hypothesis: Ask the practice leadership if hourly offshore technical and functional consultant recruitment can be supported by an India-based delivery partner. Offer specific skills and a trial scope, not a generic staffing pitch.",
+  "swept": "2026-12-16",
+  "src": "ae07-admission",
+  "oracle": {
+   "market": "Canada",
+   "segment": "oracleIT",
+   "headcountMin": 51,
+   "headcountMax": 200,
+   "relevance": "netsuite-partner",
+   "services": [
+    "S22",
+    "S24",
+    "S25"
+   ],
+   "offshore": "unknown",
+   "evidence": {
+    "market": {
+     "value": "Mississauga, Canada",
+     "source": "https://ca.linkedin.com/company/netdynamic-consulting-inc",
+     "date": "2026-12-16",
+     "kind": "Company professional profile",
+     "dateType": "accessed"
+    },
+    "core": {
+     "value": "NetSuite consulting, implementation and administration in Canada and the US",
+     "source": "https://netdynamicconsulting.com/about",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "headcount": {
+     "value": "51–200 employees; source-reported range, not audited",
+     "source": "https://ca.linkedin.com/company/netdynamic-consulting-inc",
+     "date": "2026-12-16",
+     "kind": "Company professional profile",
+     "dateType": "accessed"
+    },
+    "technology": {
+     "value": "Company describes NetSuite implementation and administration services; company profile identifies Alliance Partner status.",
+     "source": "https://netdynamicconsulting.com/",
+     "date": "2026-12-16",
+     "kind": "Company or Oracle customer publication",
+     "dateType": "accessed"
+    }
+   },
+   "research": {
+    "website": {
+     "value": "https://netdynamicconsulting.com",
+     "source": "https://netdynamicconsulting.com/about",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "hq": {
+     "value": "Mississauga, Canada",
+     "source": "https://ca.linkedin.com/company/netdynamic-consulting-inc",
+     "date": "2026-12-16",
+     "kind": "Company professional profile",
+     "dateType": "accessed"
+    },
+    "employees": {
+     "value": "51–200 employees; source-reported range, not audited",
+     "source": "https://ca.linkedin.com/company/netdynamic-consulting-inc",
+     "date": "2026-12-16",
+     "kind": "Company professional profile",
+     "dateType": "accessed"
+    },
+    "businessModel": {
+     "value": "NetSuite consulting, implementation and administration in Canada and the US",
+     "source": "https://netdynamicconsulting.com/about",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "oracleProduct": {
+     "value": "Company describes NetSuite implementation and administration services; company profile identifies Alliance Partner status.",
+     "source": "https://netdynamicconsulting.com/",
+     "date": "2026-12-16",
+     "kind": "Company or Oracle customer publication",
+     "dateType": "accessed"
+    },
+    "hiring": {
+     "value": "Public company-profile update advertises hourly offshore NetSuite technical and functional consultants; exact posting date not confirmed.",
+     "source": "https://ca.linkedin.com/company/netdynamic-consulting-inc",
+     "date": "2026-12-16",
+     "kind": "Public professional profile update",
+     "dateType": "accessed"
+    }
+   }
+  }
+ }
+]

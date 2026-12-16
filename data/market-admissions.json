@@ -1,4 +1,69 @@
 {
   "version": 1,
-  "accounts": {}
+  "accounts": {
+    "gachina-landscape-management": {
+      "route": "direct-discovery",
+      "ownership": "unknown",
+      "offshore": "unknown",
+      "headcount": null,
+      "eligibility": "unconfirmed",
+      "identitySource": "https://www.gachina.com/",
+      "marketSource": "https://www.linkedin.com/company/gachina-landscape-management",
+      "relevanceSource": "https://www.netsuite.com/portal/customer-testimonials/gachina-landscape-management-services.shtml",
+      "identity": "Gachina Landscape Management",
+      "marketPresence": "Menlo Park, USA",
+      "commercialRationale": "Ask IT and finance whether collection workflow, field-service integrations and reporting enhancements need external NetSuite capacity. Offer a scoped assessment, not a claim of unresolved pain.",
+      "limitations": "Employer-profile revenue range is indicative and unaudited; fiscal period unspecified. Current NetSuite support contract, offshore policy and budget unconfirmed. 2026 trade interview reports nearly 385 employees.",
+      "observed": "2026-12-16",
+      "admittedId": "gachina-landscape-management"
+    },
+    "azdan": {
+      "route": "partner-discovery",
+      "ownership": "unknown",
+      "offshore": "unknown",
+      "headcount": null,
+      "eligibility": "unconfirmed",
+      "identitySource": "https://www.azdan.com/about",
+      "marketSource": "https://www.linkedin.com/company/azdanba",
+      "relevanceSource": "https://www.azdan.com/netsuite-services",
+      "identity": "Azdan Business Analytics",
+      "marketPresence": "Dubai, UAE",
+      "commercialRationale": "Seek a delivery-lead introduction in Dubai to discuss overflow SuiteScript, integrations or specialist subcontracting on a defined project. Existing regional delivery capability may reduce need.",
+      "limitations": "No confirmed staffing shortage or subcontracting requirement; existing Egypt delivery capability is a competitive factor.",
+      "observed": "2026-12-16",
+      "admittedId": "azdan"
+    },
+    "adtcs": {
+      "route": "partner-discovery",
+      "ownership": "unknown",
+      "offshore": "unknown",
+      "headcount": null,
+      "eligibility": "unconfirmed",
+      "identitySource": "https://adtcs.com/en/about/",
+      "marketSource": "https://www.linkedin.com/company/adtcs",
+      "relevanceSource": "https://adtcs.com/en/solutions/oracle-netsuite/",
+      "identity": "ADTCS — Advanced Techniques Specialized Company",
+      "marketPresence": "Riyadh, Saudi Arabia",
+      "commercialRationale": "Discuss overflow NetSuite technical delivery or integration support with the practice leader; keep outreach limited to Oracle. Saudi localisation and existing regional delivery capability must be respected.",
+      "limitations": "Small partner; actual project volumes, India delivery acceptance and capacity needs unconfirmed.",
+      "observed": "2026-12-16",
+      "admittedId": "adtcs"
+    },
+    "netdynamic-consulting": {
+      "route": "partner-discovery",
+      "ownership": "unknown",
+      "offshore": "unknown",
+      "headcount": null,
+      "eligibility": "unconfirmed",
+      "identitySource": "https://netdynamicconsulting.com/about",
+      "marketSource": "https://ca.linkedin.com/company/netdynamic-consulting-inc",
+      "relevanceSource": "https://netdynamicconsulting.com/",
+      "identity": "NetDynamic Consulting",
+      "marketPresence": "Mississauga, Canada",
+      "commercialRationale": "Ask the practice leadership if hourly offshore technical and functional consultant recruitment can be supported by an India-based delivery partner. Offer specific skills and a trial scope, not a generic staffing pitch.",
+      "limitations": "Public recruitment is evidence of capacity sourcing, not a confirmed subcontracting opportunity. Posting date displayed relatively; no dated trigger points assigned. Existing offshore resources may compete.",
+      "observed": "2026-12-16",
+      "admittedId": "netdynamic-consulting"
+    }
+  }
 }

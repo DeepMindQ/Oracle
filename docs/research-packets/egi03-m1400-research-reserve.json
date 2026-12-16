@@ -1,0 +1,36 @@
+{
+  "status": "not admitted; not counted",
+  "asOf": "2026-12-16",
+  "records": [
+    {
+      "name": "Dermabit Waterproofing Industries",
+      "market": "Saudi Arabia",
+      "source": "https://adtcs.com/en/work/dermabit/",
+      "gap": "Current workforce and revenue evidence required"
+    },
+    {
+      "name": "AFC",
+      "market": "Saudi Arabia",
+      "source": "https://www.crowe.com/ae/insights/erp-implementation-helps-a-company-strategically-redirect",
+      "gap": "Confirm legal identity, current workforce and annual revenue"
+    },
+    {
+      "name": "Magnolia Foods",
+      "market": "USA",
+      "source": "https://www.appsruntheworld.com/customers-database/customers/view/magnolia-foods-united-states",
+      "gap": "Independent confirmation of current revenue and continued NetSuite use"
+    },
+    {
+      "name": "We Are Outpost",
+      "market": "Canada",
+      "source": "https://www.weareoutpost.ca/",
+      "gap": "Partner reserve; pause admission to rebalance direct-to-partner quota"
+    },
+    {
+      "name": "StellarGrade",
+      "market": "Canada",
+      "source": "https://ca.linkedin.com/company/stellargrade",
+      "gap": "Partner reserve; pause admission to rebalance direct-to-partner quota"
+    }
+  ]
+}

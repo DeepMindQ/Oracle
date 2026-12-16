@@ -1,6 +1,47 @@
 {
-  "scope": 0,
+  "scope": 4,
   "asOf": "2026-12-16",
   "definition": "No initial customer records; source evidence required.",
-  "accounts": []
+  "accounts": [
+    {
+      "id": "adtcs",
+      "name": "ADTCS — Advanced Techniques Specialized Company",
+      "industry": "it",
+      "seedSize": "<100",
+      "companyResearchFields": 5,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
+      "id": "azdan",
+      "name": "Azdan Business Analytics",
+      "industry": "it",
+      "seedSize": "100-500",
+      "companyResearchFields": 5,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
+      "id": "gachina-landscape-management",
+      "name": "Gachina Landscape Management",
+      "industry": "realestate",
+      "seedSize": "100-500",
+      "companyResearchFields": 6,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
+      "id": "netdynamic-consulting",
+      "name": "NetDynamic Consulting",
+      "industry": "it",
+      "seedSize": "100-500",
+      "companyResearchFields": 5,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    }
+  ]
 }
