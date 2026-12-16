@@ -82,6 +82,7 @@ function drawerHTML(c){
       ${(c.deep.projects||[]).map(p=>`<div class="deep-row"><span class="microlab">PROJECT</span><span class="deep-txt">${esc(p.what)}${p.when?" · "+esc(p.when):""}</span>${p.src?`<a href="${esc(p.src)}" target="_blank" rel="noopener">src</a>`:""}</div>`).join("")}
     </div>`:""}
     <div id="dr-jump-research" class="dr-section-anchor" tabindex="-1"></div>
+    ${window.OraclePages?window.OraclePages.detail(c):""}
     ${a360Panel(c)}
     <div id="dr-jump-signals" class="dr-section-anchor" tabindex="-1"></div>
     ${bsPanel(c)}
@@ -178,9 +179,10 @@ function drawerHTML(c){
         </div>`).join("")}
       ${people.map((p,i)=>`
         <div class="prow">
-          <div class="pwho"><div class="pname">${esc(p.name)}${p.privateCandidate?' <span class="vlead">Private lead · unverified</span>':""}</div><div class="prole">${esc(p.title||"")}</div>${p.privateCandidate?`<div class="prole">${esc(p.privateEmail)} · ${esc(p.privateMatch)} · ${esc(p.privateRoleStatus)}</div><div class="prole">Source: ${esc(p.privateSource)}${exLink(p.privateRoleSource)?` · <a href="${esc(exLink(p.privateRoleSource))}" target="_blank" rel="noopener">Published role</a>`:""}. Email ownership, deliverability and permission unverified.</div>`:""}</div>
+          <div class="pwho"><div class="pname">${esc(p.name)}${p.privateCandidate?' <span class="vlead">Private lead · unverified</span>':""}</div><div class="prole">${esc(p.title||"")}</div>${window.OraclePages?`<div class="prole">${esc([p.email,p.phone].filter(Boolean).join(" · "))}</div>`:""}${p.privateCandidate?`<div class="prole">${esc(p.privateEmail)} · ${esc(p.privateMatch)} · ${esc(p.privateRoleStatus)}</div><div class="prole">Source: ${esc(p.privateSource)}${exLink(p.privateRoleSource)?` · <a href="${esc(exLink(p.privateRoleSource))}" target="_blank" rel="noopener">Published role</a>`:""}. Email ownership, deliverability and permission unverified.</div>`:""}</div>
           <div class="plink">
             ${p.li?`<a class="icon-btn" href="${esc(bsURL(p.li)||liPeople(c,p.name))}" target="_blank" rel="noopener">in</a>`:""}
+            ${window.OraclePages?`<button type="button" class="ghost-btn" data-edit-person="${i}">Edit</button>`:""}
             <button class="icon-btn" data-delperson="${c.id}" data-i="${i}" title="Remove">✕</button>
           </div>
         </div>`).join("")}
@@ -188,6 +190,9 @@ function drawerHTML(c){
         <div class="field"><input id="ppName" placeholder="Add decision maker name"></div>
         <div class="field"><input id="ppTitle" placeholder="Title"></div>
       </div>
+      ${window.OraclePages?`<div class="two"><div class="field"><input id="ppEmail" type="email" placeholder="Work email"></div><div class="field"><input id="ppPhone" type="tel" placeholder="Phone"></div></div>
+      <div class="field"><input type="url" id="ppProfile" placeholder="LinkedIn profile URL"></div>
+      <div class="field"><input type="url" id="ppSource" placeholder="Contact source URL"></div><input type="hidden" id="ppEdit" value="">`:""}
       <button class="act" id="addPerson" data-id="${c.id}">Add to profile</button>
       <div class="note" style="margin-top:8px">Names are not pre-filled — one click on “in” opens a targeted LinkedIn search with the right titles for this company. Verify every contact before outreach.</div>
       ${c.web?`<div class="emailpat">
@@ -246,6 +251,7 @@ function openDrawer(id,cleared=[]){
   S.drawerId = id;
   dr.innerHTML = drawerHTML(c);
   for(const x of draft){const e=document.getElementById(x.id);if(e){if(x.checked!==undefined)e.checked=x.checked;else e.value=x.value;}}
+  if(window.OraclePages&&document.getElementById("ppEdit")?.value)document.getElementById("addPerson").textContent="Save contact";
   dr.classList.add("open");
   dr.scrollTop=scroll;
   document.getElementById("drawerScrim").classList.add("open");
@@ -540,7 +546,7 @@ function doExport(){
 function backupObject(x){return !!x&&typeof x==="object"&&!Array.isArray(x);}
 function validateBackup(p){
  if(!backupObject(p)||!backupObject(p.state))throw Error("Invalid backup envelope");
- const errors=EmphoraSoftIntegrity.errors(p.state,new Set(Object.keys(S.byId)));
+ const errors=EmphoraSoftIntegrity.errors(p.state,new Set([...Object.keys(S.byId),...(window.OraclePages?.candidates.keys()||[])]));
  if(errors.length)throw Error(errors.join("; "));
  if(window.location?.hostname==="oracle-intelligence.growth360.workers.dev"&&EmphoraSoftIntegrity.newPrivate(p.state,S.state))throw Error("Private contact import cannot enter shared CRM.");
  return p.state;
@@ -690,6 +696,7 @@ function drawerAction(t){
     saveState(); openDrawer(id,["actNote"]); render(); return toast("Note logged");
   }
   if(t.id==="addPerson"){
+    if(window.OraclePages)return window.OraclePages.saveContact(id,rec);
     const name = document.getElementById("ppName").value.trim();
     if(!name) return;
     rec.people = rec.people||[];const title=document.getElementById("ppTitle").value.trim();
@@ -736,20 +743,21 @@ function globalAccountResults(query){
  const terms=q.split(" "),matches=[];
  for(const c of S.companies){
   const name=globalNorm(c.n),identity=globalNorm([c.id,c.web].join(" ")),profile=window.ORACLE_INTEL_RESEARCH?.accounts?.[c.id]?.fields||{};
-  const roles=(window.ORACLE_INTEL_EXECUTIVES?.[c.id]||[]).flatMap(p=>[p.name,p.title]);
+  const roles=(window.OraclePages?exPeople(c):window.ORACLE_INTEL_EXECUTIVES?.[c.id]||[]).flatMap(p=>[p.name,p.title]);
   const evidence=globalNorm([c.sub,c.city,INDUSTRIES[c.ind]?.label,c.note,...Object.values(profile).map(x=>x?.value),...roles,...(c.signals||[]).map(x=>x.h)].join(" "));
   const corpus=name+" "+identity+" "+evidence;
   if(!terms.every(t=>corpus.includes(t)))continue;
   const score=name===q?100:name.startsWith(q)?90:name.includes(q)?80:identity.includes(q)?70:terms.every(t=>name.includes(t))?60:terms.every(t=>identity.includes(t))?50:20;
   matches.push({c,score});
  }
+ if(window.OraclePages)matches.push(...window.OraclePages.search(terms));
  return matches.sort((a,b)=>b.score-a.score||a.c.n.localeCompare(b.c.n)||a.c.id.localeCompare(b.c.id));
 }
 function showGlobalSearch(){
  const input=document.getElementById("search"),root=document.getElementById("globalSearchResults");if(!root||!input)return;
  const q=input.value.trim();root.hidden=!q;input.setAttribute("aria-expanded",String(!!q));if(!q){root.innerHTML="";return;}
  const results=globalAccountResults(q);
- root.innerHTML='<div class="gs-head"><strong>All-account search · '+results.length+' match'+(results.length===1?"":"es")+'</strong><button type="button" class="ghost-btn" id="globalSearchClose">Clear search</button></div><p class="gs-note">Across the entire company universe; current workspace filters and qualification rules are unchanged.</p>'+(!results.length?'<p class="gs-note">No matching company or recorded public intelligence. Try another name, website or keyword.</p>':'<div class="gs-list">'+results.slice(0,globalLimit).map(({c})=>'<button type="button" class="gs-result" data-global-open="'+esc(c.id)+'"><strong>'+esc(c.n)+'</strong><small>'+esc(c.city||"UAE")+' · '+esc(mLabel(mQ(c)))+' · '+esc(c.web||c.sub||"")+'</small></button>').join("")+'</div>')+(results.length>globalLimit?'<button type="button" class="ghost-btn" id="globalSearchMore">Show '+Math.min(30,results.length-globalLimit)+' more</button>':"");
+ root.innerHTML='<div class="gs-head"><strong>All-account search · '+results.length+' match'+(results.length===1?"":"es")+'</strong><button type="button" class="ghost-btn" id="globalSearchClose">Clear search</button></div><p class="gs-note">Across the entire company universe; current workspace filters and qualification rules are unchanged.</p>'+(!results.length?'<p class="gs-note">No matching company or recorded public intelligence. Try another name, website or keyword.</p>':'<div class="gs-list">'+results.slice(0,globalLimit).map(({c,discovery})=>'<button type="button" class="gs-result" '+(discovery?'data-promote':'data-global-open')+'="'+esc(c.id)+'"><strong>'+esc(c.n)+'</strong><small>'+(discovery?'Add to CRM · ':'')+esc(c.city||"UAE")+' · '+esc(mLabel(mQ(c)))+' · '+esc(c.web||c.sub||"")+'</small></button>').join("")+'</div>')+(results.length>globalLimit?'<button type="button" class="ghost-btn" id="globalSearchMore">Show '+Math.min(30,results.length-globalLimit)+' more</button>':"");
 }
 function clearGlobalSearch(){clearTimeout(_qT);const input=document.getElementById("search"),root=document.getElementById("globalSearchResults");if(input){input.value="";input.setAttribute("aria-expanded","false");}if(root){root.hidden=true;root.innerHTML="";}globalLimit=30;S.filters.q="";}
 document.getElementById("search").addEventListener("input",()=>{clearTimeout(_qT);globalLimit=30;_qT=setTimeout(showGlobalSearch,120);});

@@ -36,7 +36,7 @@ const base=process.env.P1_BASE_URL||'http://127.0.0.1:8765';
     assert.deepEqual(errors,[],'Browser errors at '+viewport.width);
     console.log('PASS empty workspace: '+views.length+' views at '+viewport.width+'×'+viewport.height+'; no application JS errors');
    } finally{await context.close();}
-   await require("./pages-workspace.cjs")(browser,viewport);
   }
+  await require("./pages-demo-browser.cjs")(browser);
  }finally{await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

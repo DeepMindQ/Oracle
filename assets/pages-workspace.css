@@ -1,0 +1,35 @@
+/* Adjustments for the complete navigation and browser-local controls. */
+#sidebar .nav-btn {line-height:1.35;white-space:normal}
+#sidebar .rebuild-tag {text-transform:none;font:500 12px Inter,system-ui,sans-serif;letter-spacing:0}
+#oracle-overview {grid-template-columns:repeat(4,minmax(0,1fr));margin:16px 0}
+#oracle-overview .m-kpi {min-width:0;justify-content:space-between;color:#183047}
+#oracle-overview .m-kpi strong {font-size:25px}
+#viewRoot .chart-card [data-promote] {float:right;margin:0 0 8px 10px}
+#viewRoot .chart-card {overflow-wrap:anywhere}
+#m-person-company {max-width:100%}
+#viewRoot [placeholder="Search imported accounts"] {border:1px solid #d6d6d6;border-radius:7px;padding:10px;background:white;min-width:0}
+.tb-title-row {flex-wrap:wrap}
+#viewRoot, #main, #viewFilters, .tb-left, .tb-right, .search-wrap {min-width:0}
+#topbar {flex-shrink:0}
+#search {width:min(260px,100%)}
+@media(max-width:960px){
+  #app {flex-direction:row}
+  #sidebar,#nav {flex-direction:column;align-items:stretch}
+  #sidebar {overflow-x:hidden;border-right:1px solid #dce5ec}
+  #sidebar .brand,#sidebar .rebuild-tag {flex-shrink:0}
+  #nav {width:100%}
+  #oracle-overview {grid-template-columns:repeat(2,minmax(0,1fr))}
+  #topbar {gap:8px;padding:10px 14px}
+  #managementNav .management-label {display:none}
+}
+@media(max-width:700px){
+  .tb-left h1 {font-size:16px}
+  .tb-counts {display:none}
+  .search-wrap {flex:1 1 140px}
+  #search {width:100%}
+  #managementNav .mgmt-nav-btn {font-size:11px;padding:6px;min-height:36px}
+  #managementNav .management-links {width:100%}
+  #viewRoot {overflow-wrap:anywhere}
+  #viewRoot .m-filter select {min-width:0;max-width:100%}
+  #drawer .dr-head {max-height:42dvh;overflow:auto}
+}
