@@ -215,6 +215,235 @@ window.SEED_COMPANIES = [
   }
  },
  {
+  "id": "aesg",
+  "n": "AESG",
+  "ind": "industrial",
+  "sub": "International engineering, sustainability consultancy and advisory services",
+  "seg": "ICP",
+  "city": "London",
+  "size": "100-500",
+  "hq": "UK",
+  "conf": "med",
+  "tech": 2,
+  "web": "aesg.com",
+  "note": "Discovery hypothesis: Seek a Dubai finance or enterprise applications introduction through the newly opened regional headquarters. Discuss intercompany reporting and project financial integrations only where current support scope allows.",
+  "swept": "2026-12-16",
+  "src": "ae07-admission",
+  "oracle": {
+   "market": "UK",
+   "segment": "nonIT",
+   "headcountMin": 201,
+   "headcountMax": 500,
+   "relevance": "netsuite-existing",
+   "services": [
+    "S02",
+    "S06",
+    "S08",
+    "S09"
+   ],
+   "offshore": "unknown",
+   "evidence": {
+    "market": {
+     "value": "London, UK",
+     "source": "https://www.linkedin.com/company/aesg/",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "core": {
+     "value": "International engineering, sustainability consultancy and advisory services",
+     "source": "https://aesg.com/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "headcount": {
+     "value": "201–500 employees; source-reported LinkedIn range",
+     "source": "https://www.linkedin.com/company/aesg/",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "technology": {
+     "value": "Azdan documents OneWorld consolidation for seven entities, including UAE, Saudi Arabia, UK and Singapore.",
+     "source": "https://www.azdan.com/case-studies/aesg",
+     "date": "2026-12-16",
+     "kind": "Company or implementation partner publication",
+     "dateType": "accessed"
+    },
+    "professionalProfile": {
+     "value": "https://www.linkedin.com/company/aesg/",
+     "source": "https://www.linkedin.com/company/aesg/",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    }
+   },
+   "research": {
+    "website": {
+     "value": "https://aesg.com",
+     "source": "https://aesg.com/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "hq": {
+     "value": "London, UK",
+     "source": "https://www.linkedin.com/company/aesg/",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "employees": {
+     "value": "201–500 employees; source-reported LinkedIn range",
+     "source": "https://www.linkedin.com/company/aesg/",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "businessModel": {
+     "value": "International engineering, sustainability consultancy and advisory services",
+     "source": "https://aesg.com/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "oracleProduct": {
+     "value": "Azdan documents OneWorld consolidation for seven entities, including UAE, Saudi Arabia, UK and Singapore.",
+     "source": "https://www.azdan.com/case-studies/aesg",
+     "date": "2026-12-16",
+     "kind": "Company or implementation partner publication",
+     "dateType": "accessed"
+    },
+    "implementationPartner": {
+     "value": "Azdan — documented implementation relationship; current contract unknown",
+     "source": "https://www.azdan.com/case-studies/aesg",
+     "date": "2026-12-16",
+     "kind": "Implementation case study",
+     "dateType": "accessed"
+    },
+    "locations": {
+     "value": "New Dubai headquarters announced June 1, 2026; global LinkedIn headquarters is London.",
+     "source": "https://aesg.com/press-room/aesg-inaugurates-new-dubai-headquarters-as-regions-engineering-demands-accelerate/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    }
+   }
+  }
+ },
+ {
+  "id": "al-sharqi-shipping",
+  "n": "Al Sharqi Shipping",
+  "ind": "logistics",
+  "sub": "Freight forwarding, customs brokerage and cross-border logistics",
+  "seg": "ICP",
+  "city": "Dubai",
+  "size": "100-500",
+  "hq": "UAE",
+  "conf": "med",
+  "tech": 2,
+  "web": "alsharqi.co",
+  "note": "Discovery hypothesis: Arrange a Dubai discussion about shipment-to-invoice integration, rate-engine changes and OneWorld support. Existing Vantheon relationship may limit scope; seek complementary work.",
+  "swept": "2026-12-16",
+  "src": "ae07-admission",
+  "oracle": {
+   "market": "UAE",
+   "segment": "nonIT",
+   "headcountMin": 386,
+   "headcountMax": 386,
+   "relevance": "netsuite-existing",
+   "services": [
+    "S02",
+    "S04",
+    "S06",
+    "S08"
+   ],
+   "offshore": "unknown",
+   "evidence": {
+    "market": {
+     "value": "Dubai, UAE",
+     "source": "https://www.linkedin.com/company/al-sharqi-shipping-co-llc",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "core": {
+     "value": "Freight forwarding, customs brokerage and cross-border logistics",
+     "source": "https://www.alsharqi.co/aboutus/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "headcount": {
+     "value": "Approximately 386 worldwide employees in June 2026, according to Revelio Labs; Vantheon reports 350+ globally, whereas the LinkedIn company-size band is 51–200.",
+     "source": "https://www.reveliolabs.com/companies/al-sharqi-shipping/employees",
+     "date": "2026-12-16",
+     "kind": "Workforce intelligence estimate",
+     "dateType": "accessed"
+    },
+    "technology": {
+     "value": "Vantheon case study documents NetSuite OneWorld across UAE, Pakistan and Tanzania with integrated quotation, booking and billing.",
+     "source": "https://vantheon.com/client-stories/al-sharqi-shipping",
+     "date": "2026-12-16",
+     "kind": "Company or implementation partner publication",
+     "dateType": "accessed"
+    },
+    "professionalProfile": {
+     "value": "https://www.linkedin.com/company/al-sharqi-shipping-co-llc",
+     "source": "https://www.linkedin.com/company/al-sharqi-shipping-co-llc",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    }
+   },
+   "research": {
+    "website": {
+     "value": "https://alsharqi.co",
+     "source": "https://www.alsharqi.co/aboutus/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "hq": {
+     "value": "Dubai, UAE",
+     "source": "https://www.linkedin.com/company/al-sharqi-shipping-co-llc",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "employees": {
+     "value": "Approximately 386 worldwide employees in June 2026, according to Revelio Labs; Vantheon reports 350+ globally, whereas the LinkedIn company-size band is 51–200.",
+     "source": "https://www.reveliolabs.com/companies/al-sharqi-shipping/employees",
+     "date": "2026-12-16",
+     "kind": "Workforce intelligence estimate",
+     "dateType": "accessed"
+    },
+    "businessModel": {
+     "value": "Freight forwarding, customs brokerage and cross-border logistics",
+     "source": "https://www.alsharqi.co/aboutus/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "oracleProduct": {
+     "value": "Vantheon case study documents NetSuite OneWorld across UAE, Pakistan and Tanzania with integrated quotation, booking and billing.",
+     "source": "https://vantheon.com/client-stories/al-sharqi-shipping",
+     "date": "2026-12-16",
+     "kind": "Company or implementation partner publication",
+     "dateType": "accessed"
+    },
+    "implementationPartner": {
+     "value": "Vantheon Technologies — documented implementation relationship; current contract unknown",
+     "source": "https://vantheon.com/client-stories/al-sharqi-shipping",
+     "date": "2026-12-16",
+     "kind": "Implementation case study",
+     "dateType": "accessed"
+    }
+   }
+  }
+ },
+ {
   "id": "anine-bing",
   "n": "ANINE BING",
   "ind": "retail",
@@ -326,6 +555,235 @@ window.SEED_COMPANIES = [
   }
  },
  {
+  "id": "arabian-farms",
+  "n": "Arabian Farms",
+  "ind": "industrial",
+  "sub": "Integrated poultry production and distribution across UAE and Saudi Arabia",
+  "seg": "ICP",
+  "city": "Dubai",
+  "size": "500-1000",
+  "hq": "UAE",
+  "conf": "med",
+  "tech": 2,
+  "web": "arabianfarms.com",
+  "note": "Discovery hypothesis: Meet finance and operations in Dubai to explore van-sales integration support, inventory workflows and cross-border reporting; confirm existing partner contract and requirements.",
+  "swept": "2026-12-16",
+  "src": "ae07-admission",
+  "oracle": {
+   "market": "UAE",
+   "segment": "nonIT",
+   "headcountMin": 501,
+   "headcountMax": 1000,
+   "relevance": "netsuite-existing",
+   "services": [
+    "S02",
+    "S04",
+    "S06",
+    "S09"
+   ],
+   "offshore": "unknown",
+   "evidence": {
+    "market": {
+     "value": "Dubai, UAE",
+     "source": "https://www.linkedin.com/company/arabianfarms-saha",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "core": {
+     "value": "Integrated poultry production and distribution across UAE and Saudi Arabia",
+     "source": "https://www.arabianfarms.com/our-company.php",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "headcount": {
+     "value": "501–1000 employees; source-reported LinkedIn range",
+     "source": "https://www.linkedin.com/company/arabianfarms-saha",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "technology": {
+     "value": "Folio3 customer case study documents NetSuite implementation, customisation and van-sales system work.",
+     "source": "https://netsuite.folio3.com/success-stories/arabianfarms-netsuite-success-story/",
+     "date": "2026-12-16",
+     "kind": "Company or implementation partner publication",
+     "dateType": "accessed"
+    },
+    "professionalProfile": {
+     "value": "https://www.linkedin.com/company/arabianfarms-saha",
+     "source": "https://www.linkedin.com/company/arabianfarms-saha",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    }
+   },
+   "research": {
+    "website": {
+     "value": "https://arabianfarms.com",
+     "source": "https://www.arabianfarms.com/our-company.php",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "hq": {
+     "value": "Dubai, UAE",
+     "source": "https://www.linkedin.com/company/arabianfarms-saha",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "employees": {
+     "value": "501–1000 employees; source-reported LinkedIn range",
+     "source": "https://www.linkedin.com/company/arabianfarms-saha",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "businessModel": {
+     "value": "Integrated poultry production and distribution across UAE and Saudi Arabia",
+     "source": "https://www.arabianfarms.com/our-company.php",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "oracleProduct": {
+     "value": "Folio3 customer case study documents NetSuite implementation, customisation and van-sales system work.",
+     "source": "https://netsuite.folio3.com/success-stories/arabianfarms-netsuite-success-story/",
+     "date": "2026-12-16",
+     "kind": "Company or implementation partner publication",
+     "dateType": "accessed"
+    },
+    "implementationPartner": {
+     "value": "Folio3 — documented implementation relationship; current contract unknown",
+     "source": "https://netsuite.folio3.com/success-stories/arabianfarms-netsuite-success-story/",
+     "date": "2026-12-16",
+     "kind": "Implementation case study",
+     "dateType": "accessed"
+    },
+    "locations": {
+     "value": "UAE and Saudi Arabia poultry operations",
+     "source": "https://www.arabianfarms.com/our-company.php",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    }
+   }
+  }
+ },
+ {
+  "id": "avask",
+  "n": "AVASK",
+  "ind": "bfsi",
+  "sub": "Cross-border tax, customs and e-commerce compliance advisory services",
+  "seg": "ICP",
+  "city": "Southampton",
+  "size": "100-500",
+  "hq": "UK",
+  "conf": "med",
+  "tech": 2,
+  "web": "avask.com",
+  "note": "Discovery hypothesis: Explore financial reporting and client-platform integrations with finance leadership, using UAE or KSA operations as a possible introduction. Verify support ownership and privacy constraints.",
+  "swept": "2026-12-16",
+  "src": "ae07-admission",
+  "oracle": {
+   "market": "UK",
+   "segment": "nonIT",
+   "headcountMin": 201,
+   "headcountMax": 500,
+   "relevance": "netsuite-existing",
+   "services": [
+    "S02",
+    "S04",
+    "S06",
+    "S09"
+   ],
+   "offshore": "unknown",
+   "evidence": {
+    "market": {
+     "value": "Southampton, UK",
+     "source": "https://www.linkedin.com/company/avaskgroup",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "core": {
+     "value": "Cross-border tax, customs and e-commerce compliance advisory services",
+     "source": "https://avask.com/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "headcount": {
+     "value": "201–500 employees; source-reported LinkedIn range",
+     "source": "https://www.linkedin.com/company/avaskgroup",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "technology": {
+     "value": "Folio3 documents NetSuite SuiteSuccess Financials First Premium implementation.",
+     "source": "https://netsuite.folio3.com/success-stories/avask/",
+     "date": "2026-12-16",
+     "kind": "Company or implementation partner publication",
+     "dateType": "accessed"
+    },
+    "professionalProfile": {
+     "value": "https://www.linkedin.com/company/avaskgroup",
+     "source": "https://www.linkedin.com/company/avaskgroup",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    }
+   },
+   "research": {
+    "website": {
+     "value": "https://avask.com",
+     "source": "https://avask.com/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "hq": {
+     "value": "Southampton, UK",
+     "source": "https://www.linkedin.com/company/avaskgroup",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "employees": {
+     "value": "201–500 employees; source-reported LinkedIn range",
+     "source": "https://www.linkedin.com/company/avaskgroup",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "businessModel": {
+     "value": "Cross-border tax, customs and e-commerce compliance advisory services",
+     "source": "https://avask.com/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "oracleProduct": {
+     "value": "Folio3 documents NetSuite SuiteSuccess Financials First Premium implementation.",
+     "source": "https://netsuite.folio3.com/success-stories/avask/",
+     "date": "2026-12-16",
+     "kind": "Company or implementation partner publication",
+     "dateType": "accessed"
+    },
+    "implementationPartner": {
+     "value": "Folio3 — documented implementation relationship; current contract unknown",
+     "source": "https://netsuite.folio3.com/success-stories/avask/",
+     "date": "2026-12-16",
+     "kind": "Implementation case study",
+     "dateType": "accessed"
+    }
+   }
+  }
+ },
+ {
   "id": "azdan",
   "n": "Azdan Business Analytics",
   "ind": "it",
@@ -423,6 +881,117 @@ window.SEED_COMPANIES = [
      "source": "https://www.azdan.com/contact",
      "date": "2026-12-16",
      "kind": "Company publication",
+     "dateType": "accessed"
+    }
+   }
+  }
+ },
+ {
+  "id": "camilla-australia",
+  "n": "CAMILLA",
+  "ind": "retail",
+  "sub": "Fashion retail, international boutiques, wholesale and e-commerce",
+  "seg": "ICP",
+  "city": "Alexandria, NSW",
+  "size": "100-500",
+  "hq": "Australia",
+  "conf": "med",
+  "tech": 2,
+  "web": "au.camilla.com",
+  "note": "Discovery hypothesis: Discuss wholesale connector maintenance, international order reconciliation and NetSuite reporting with ERP ownership; confirm current vendor scope.",
+  "swept": "2026-12-16",
+  "src": "ae07-admission",
+  "oracle": {
+   "market": "Australia",
+   "segment": "nonIT",
+   "headcountMin": 201,
+   "headcountMax": 500,
+   "relevance": "netsuite-existing",
+   "services": [
+    "S02",
+    "S04",
+    "S06",
+    "S09"
+   ],
+   "offshore": "unknown",
+   "evidence": {
+    "market": {
+     "value": "Alexandria, NSW, Australia",
+     "source": "https://www.linkedin.com/company/camilla-australia",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "core": {
+     "value": "Fashion retail, international boutiques, wholesale and e-commerce",
+     "source": "https://au.camilla.com/pages/careers",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "headcount": {
+     "value": "201–500 employees; source-reported LinkedIn range",
+     "source": "https://www.linkedin.com/company/camilla-australia",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "technology": {
+     "value": "Folio3 documents JOOR connector integration with Oracle NetSuite ERP for Australian and international accounts.",
+     "source": "https://netsuite.folio3.com/success-stories/camilla-joor-netsuite-integration-success-story/",
+     "date": "2026-12-16",
+     "kind": "Company or implementation partner publication",
+     "dateType": "accessed"
+    },
+    "professionalProfile": {
+     "value": "https://www.linkedin.com/company/camilla-australia",
+     "source": "https://www.linkedin.com/company/camilla-australia",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    }
+   },
+   "research": {
+    "website": {
+     "value": "https://au.camilla.com",
+     "source": "https://au.camilla.com/pages/careers",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "hq": {
+     "value": "Alexandria, NSW, Australia",
+     "source": "https://www.linkedin.com/company/camilla-australia",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "employees": {
+     "value": "201–500 employees; source-reported LinkedIn range",
+     "source": "https://www.linkedin.com/company/camilla-australia",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "businessModel": {
+     "value": "Fashion retail, international boutiques, wholesale and e-commerce",
+     "source": "https://au.camilla.com/pages/careers",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "oracleProduct": {
+     "value": "Folio3 documents JOOR connector integration with Oracle NetSuite ERP for Australian and international accounts.",
+     "source": "https://netsuite.folio3.com/success-stories/camilla-joor-netsuite-integration-success-story/",
+     "date": "2026-12-16",
+     "kind": "Company or implementation partner publication",
+     "dateType": "accessed"
+    },
+    "implementationPartner": {
+     "value": "Folio3 — documented implementation relationship; current contract unknown",
+     "source": "https://netsuite.folio3.com/success-stories/camilla-joor-netsuite-integration-success-story/",
+     "date": "2026-12-16",
+     "kind": "Implementation case study",
      "dateType": "accessed"
     }
    }
@@ -1104,6 +1673,109 @@ window.SEED_COMPANIES = [
   }
  },
  {
+  "id": "ilines-solutions",
+  "n": "iLines Solutions",
+  "ind": "it",
+  "sub": "ERP consulting firm with NetSuite and Odoo practices",
+  "seg": "STAFFING",
+  "city": "Riyadh",
+  "size": "<100",
+  "hq": "Saudi Arabia",
+  "conf": "med",
+  "tech": 2,
+  "web": "ilines.solutions",
+  "note": "Discovery hypothesis: Discuss NetSuite-specific overflow development and integration support; exclude Odoo work, and validate project pipeline and contracting route.",
+  "swept": "2026-12-16",
+  "src": "ae07-admission",
+  "oracle": {
+   "market": "Saudi Arabia",
+   "segment": "oracleIT",
+   "headcountMin": 11,
+   "headcountMax": 50,
+   "relevance": "netsuite-partner",
+   "services": [
+    "S22",
+    "S23",
+    "S25"
+   ],
+   "offshore": "unknown",
+   "evidence": {
+    "market": {
+     "value": "Riyadh, Saudi Arabia",
+     "source": "https://www.linkedin.com/company/ilinessoultions",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "core": {
+     "value": "ERP consulting firm with NetSuite and Odoo practices",
+     "source": "https://www.ilines.solutions/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "headcount": {
+     "value": "11–50 employees; source-reported LinkedIn range",
+     "source": "https://www.linkedin.com/company/ilinessoultions",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "technology": {
+     "value": "Corporate website offers Oracle NetSuite solutions; LinkedIn announces Oracle NetSuite Rookie Partner of the Year 2026.",
+     "source": "https://www.ilines.solutions/oracle-netsuite/",
+     "date": "2026-12-16",
+     "kind": "Company or implementation partner publication",
+     "dateType": "accessed"
+    },
+    "professionalProfile": {
+     "value": "https://www.linkedin.com/company/ilinessoultions",
+     "source": "https://www.linkedin.com/company/ilinessoultions",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    }
+   },
+   "research": {
+    "website": {
+     "value": "https://ilines.solutions",
+     "source": "https://www.ilines.solutions/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "hq": {
+     "value": "Riyadh, Saudi Arabia",
+     "source": "https://www.linkedin.com/company/ilinessoultions",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "employees": {
+     "value": "11–50 employees; source-reported LinkedIn range",
+     "source": "https://www.linkedin.com/company/ilinessoultions",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "businessModel": {
+     "value": "ERP consulting firm with NetSuite and Odoo practices",
+     "source": "https://www.ilines.solutions/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "oracleProduct": {
+     "value": "Corporate website offers Oracle NetSuite solutions; LinkedIn announces Oracle NetSuite Rookie Partner of the Year 2026.",
+     "source": "https://www.ilines.solutions/oracle-netsuite/",
+     "date": "2026-12-16",
+     "kind": "Company or implementation partner publication",
+     "dateType": "accessed"
+    }
+   }
+  }
+ },
+ {
   "id": "ingenius-prep",
   "n": "InGenius Prep",
   "ind": "edu",
@@ -1539,6 +2211,226 @@ window.SEED_COMPANIES = [
   }
  },
  {
+  "id": "new-jersey-performing-arts-center",
+  "n": "New Jersey Performing Arts Center",
+  "ind": "hospitality",
+  "sub": "Nonprofit performing arts venue, events and arts education; hospitality is closest legacy industry classification",
+  "seg": "ICP",
+  "city": "Newark",
+  "size": "100-500",
+  "hq": "USA",
+  "conf": "med",
+  "tech": 2,
+  "web": "njpac.org",
+  "note": "Discovery hypothesis: Investigate finance reporting, ticketing-to-ERP integration and nonprofit support options; establish vendor procurement and funding constraints before proposing work.",
+  "swept": "2026-12-16",
+  "src": "ae07-admission",
+  "oracle": {
+   "market": "USA",
+   "segment": "nonIT",
+   "headcountMin": 201,
+   "headcountMax": 500,
+   "relevance": "netsuite-existing",
+   "services": [
+    "S02",
+    "S06",
+    "S09"
+   ],
+   "offshore": "unknown",
+   "evidence": {
+    "market": {
+     "value": "Newark, USA",
+     "source": "https://www.linkedin.com/company/new-jersey-performing-arts-center",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "core": {
+     "value": "Nonprofit performing arts venue, events and arts education; hospitality is closest legacy industry classification",
+     "source": "https://www.njpac.org/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "headcount": {
+     "value": "201–500 employees; source-reported LinkedIn range",
+     "source": "https://www.linkedin.com/company/new-jersey-performing-arts-center",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "technology": {
+     "value": "Appficiency documents replacement of Microsoft Dynamics SL with NetSuite Social Impact ERP.",
+     "source": "https://appficiency.com/case-study/new-jersey-performing-arts-center-njpac/",
+     "date": "2026-12-16",
+     "kind": "Company or implementation partner publication",
+     "dateType": "accessed"
+    },
+    "professionalProfile": {
+     "value": "https://www.linkedin.com/company/new-jersey-performing-arts-center",
+     "source": "https://www.linkedin.com/company/new-jersey-performing-arts-center",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    }
+   },
+   "research": {
+    "website": {
+     "value": "https://njpac.org",
+     "source": "https://www.njpac.org/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "hq": {
+     "value": "Newark, USA",
+     "source": "https://www.linkedin.com/company/new-jersey-performing-arts-center",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "employees": {
+     "value": "201–500 employees; source-reported LinkedIn range",
+     "source": "https://www.linkedin.com/company/new-jersey-performing-arts-center",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "businessModel": {
+     "value": "Nonprofit performing arts venue, events and arts education; hospitality is closest legacy industry classification",
+     "source": "https://www.njpac.org/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "oracleProduct": {
+     "value": "Appficiency documents replacement of Microsoft Dynamics SL with NetSuite Social Impact ERP.",
+     "source": "https://appficiency.com/case-study/new-jersey-performing-arts-center-njpac/",
+     "date": "2026-12-16",
+     "kind": "Company or implementation partner publication",
+     "dateType": "accessed"
+    },
+    "implementationPartner": {
+     "value": "Appficiency — documented implementation relationship; current contract unknown",
+     "source": "https://appficiency.com/case-study/new-jersey-performing-arts-center-njpac/",
+     "date": "2026-12-16",
+     "kind": "Implementation case study",
+     "dateType": "accessed"
+    }
+   }
+  }
+ },
+ {
+  "id": "sama-systems",
+  "n": "SAMA Systems",
+  "ind": "it",
+  "sub": "Oracle enterprise application implementation, cloud and managed services consulting",
+  "seg": "STAFFING",
+  "city": "Riyadh",
+  "size": "100-500",
+  "hq": "Saudi Arabia",
+  "conf": "med",
+  "tech": 2,
+  "web": "samasystech.com",
+  "note": "Discovery hypothesis: Explore specialist Oracle delivery overflow with Riyadh practice leadership, especially documented NetSuite requirements; confirm exact practice demand and subcontracting approval.",
+  "swept": "2026-12-16",
+  "src": "ae07-admission",
+  "oracle": {
+   "market": "Saudi Arabia",
+   "segment": "oracleIT",
+   "headcountMin": 51,
+   "headcountMax": 200,
+   "relevance": "oracle-partner",
+   "services": [
+    "S22",
+    "S23",
+    "S25"
+   ],
+   "offshore": "unknown",
+   "evidence": {
+    "market": {
+     "value": "Riyadh, Saudi Arabia",
+     "source": "https://www.linkedin.com/company/samasystech",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "core": {
+     "value": "Oracle enterprise application implementation, cloud and managed services consulting",
+     "source": "https://samasystech.com/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "headcount": {
+     "value": "51–200 employees; source-reported LinkedIn range",
+     "source": "https://www.linkedin.com/company/samasystech",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "technology": {
+     "value": "Company LinkedIn explicitly describes Oracle E-Business Suite, Oracle Cloud and NetSuite expertise; corporate site and project announcement document Oracle consulting practice.",
+     "source": "https://www.linkedin.com/company/samasystech",
+     "date": "2026-12-16",
+     "kind": "Company or implementation partner publication",
+     "dateType": "accessed"
+    },
+    "professionalProfile": {
+     "value": "https://www.linkedin.com/company/samasystech",
+     "source": "https://www.linkedin.com/company/samasystech",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    }
+   },
+   "research": {
+    "website": {
+     "value": "https://samasystech.com",
+     "source": "https://samasystech.com/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "hq": {
+     "value": "Riyadh, Saudi Arabia",
+     "source": "https://www.linkedin.com/company/samasystech",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "employees": {
+     "value": "51–200 employees; source-reported LinkedIn range",
+     "source": "https://www.linkedin.com/company/samasystech",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "businessModel": {
+     "value": "Oracle enterprise application implementation, cloud and managed services consulting",
+     "source": "https://samasystech.com/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "oracleProduct": {
+     "value": "Company LinkedIn explicitly describes Oracle E-Business Suite, Oracle Cloud and NetSuite expertise; corporate site and project announcement document Oracle consulting practice.",
+     "source": "https://www.linkedin.com/company/samasystech",
+     "date": "2026-12-16",
+     "kind": "Company or implementation partner publication",
+     "dateType": "accessed"
+    },
+    "locations": {
+     "value": "Riyadh headquarters and regional operations.",
+     "source": "https://samasystech.com/contact/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    }
+   }
+  }
+ },
+ {
   "id": "solas-marine-services",
   "n": "Solas Marine Services Group",
   "ind": "energy",
@@ -1644,6 +2536,116 @@ window.SEED_COMPANIES = [
      "source": "https://vantheon.com/client-stories/solas-marine-services",
      "date": "2026-12-16",
      "kind": "Customer/partner publication",
+     "dateType": "accessed"
+    }
+   }
+  }
+ },
+ {
+  "id": "sportsmed-physical-therapy",
+  "n": "SportsMed Physical Therapy",
+  "ind": "health",
+  "sub": "Multi-clinic outpatient physical therapy services in New Jersey and Connecticut",
+  "seg": "ICP",
+  "city": "Glen Rock",
+  "size": "500-1000",
+  "hq": "USA",
+  "conf": "med",
+  "tech": 2,
+  "web": "spineandsportsmed.com",
+  "note": "Discovery hypothesis: Offer finance-only NetSuite reporting and planning integration support for clinic expansion; confirm incumbent support and healthcare data-access constraints.",
+  "swept": "2026-12-16",
+  "src": "ae07-admission",
+  "oracle": {
+   "market": "USA",
+   "segment": "nonIT",
+   "headcountMin": 501,
+   "headcountMax": 1000,
+   "relevance": "netsuite-existing",
+   "services": [
+    "S02",
+    "S06",
+    "S09"
+   ],
+   "offshore": "unknown",
+   "evidence": {
+    "market": {
+     "value": "Glen Rock, USA",
+     "source": "https://www.linkedin.com/company/sportsmedphysicaltherapy",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "core": {
+     "value": "Multi-clinic outpatient physical therapy services in New Jersey and Connecticut",
+     "source": "https://spineandsportsmed.com/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "headcount": {
+     "value": "501–1000 employees; source-reported LinkedIn range",
+     "source": "https://www.linkedin.com/company/sportsmedphysicaltherapy",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "technology": {
+     "value": "Appficiency documents existing NetSuite ERP as financial system of record and integrated NetSuite Planning & Budgeting deployment.",
+     "source": "https://appficiency.com/case-study/sportsmed-physical-therapy/",
+     "date": "2026-12-16",
+     "kind": "Company or implementation partner publication",
+     "dateType": "accessed"
+    },
+    "professionalProfile": {
+     "value": "https://www.linkedin.com/company/sportsmedphysicaltherapy",
+     "source": "https://www.linkedin.com/company/sportsmedphysicaltherapy",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    }
+   },
+   "research": {
+    "website": {
+     "value": "https://spineandsportsmed.com",
+     "source": "https://spineandsportsmed.com/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "hq": {
+     "value": "Glen Rock, USA",
+     "source": "https://www.linkedin.com/company/sportsmedphysicaltherapy",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "employees": {
+     "value": "501–1000 employees; source-reported LinkedIn range",
+     "source": "https://www.linkedin.com/company/sportsmedphysicaltherapy",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "businessModel": {
+     "value": "Multi-clinic outpatient physical therapy services in New Jersey and Connecticut",
+     "source": "https://spineandsportsmed.com/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "oracleProduct": {
+     "value": "Appficiency documents existing NetSuite ERP as financial system of record and integrated NetSuite Planning & Budgeting deployment.",
+     "source": "https://appficiency.com/case-study/sportsmed-physical-therapy/",
+     "date": "2026-12-16",
+     "kind": "Company or implementation partner publication",
+     "dateType": "accessed"
+    },
+    "implementationPartner": {
+     "value": "Appficiency — documented implementation relationship; current contract unknown",
+     "source": "https://appficiency.com/case-study/sportsmed-physical-therapy/",
+     "date": "2026-12-16",
+     "kind": "Implementation case study",
      "dateType": "accessed"
     }
    }
@@ -1856,6 +2858,109 @@ window.SEED_COMPANIES = [
     "oracleProduct": {
      "value": "Company announcement documents entry into NetSuite Solution Provider Program; LinkedIn describes project staffing and implementation services.",
      "source": "https://stellargrade.com/stellargrade-joins-netsuite-solution-provider-program/",
+     "date": "2026-12-16",
+     "kind": "Company or implementation partner publication",
+     "dateType": "accessed"
+    }
+   }
+  }
+ },
+ {
+  "id": "suiteteq",
+  "n": "SuiteTeQ LLC",
+  "ind": "it",
+  "sub": "Oracle NetSuite ERP implementation, customisation and consulting",
+  "seg": "STAFFING",
+  "city": "Dubai",
+  "size": "<100",
+  "hq": "UAE",
+  "conf": "med",
+  "tech": 2,
+  "web": "suiteteq.com",
+  "note": "Discovery hypothesis: Arrange a local meeting with delivery leadership to explore supplemental SuiteScript and integration expertise, subject to actual project demand and offshore policy.",
+  "swept": "2026-12-16",
+  "src": "ae07-admission",
+  "oracle": {
+   "market": "UAE",
+   "segment": "oracleIT",
+   "headcountMin": 11,
+   "headcountMax": 50,
+   "relevance": "netsuite-partner",
+   "services": [
+    "S22",
+    "S23",
+    "S25"
+   ],
+   "offshore": "unknown",
+   "evidence": {
+    "market": {
+     "value": "Dubai, UAE",
+     "source": "https://www.linkedin.com/company/suiteteq-llc",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "core": {
+     "value": "Oracle NetSuite ERP implementation, customisation and consulting",
+     "source": "https://suiteteq.com/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "headcount": {
+     "value": "11–50 employees; source-reported LinkedIn range",
+     "source": "https://www.linkedin.com/company/suiteteq-llc",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "technology": {
+     "value": "Corporate site identifies customised Oracle NetSuite solutions; LinkedIn documents ERP consulting, Oracle NetSuite and UAE headquarters.",
+     "source": "https://suiteteq.com/",
+     "date": "2026-12-16",
+     "kind": "Company or implementation partner publication",
+     "dateType": "accessed"
+    },
+    "professionalProfile": {
+     "value": "https://www.linkedin.com/company/suiteteq-llc",
+     "source": "https://www.linkedin.com/company/suiteteq-llc",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    }
+   },
+   "research": {
+    "website": {
+     "value": "https://suiteteq.com",
+     "source": "https://suiteteq.com/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "hq": {
+     "value": "Dubai, UAE",
+     "source": "https://www.linkedin.com/company/suiteteq-llc",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "employees": {
+     "value": "11–50 employees; source-reported LinkedIn range",
+     "source": "https://www.linkedin.com/company/suiteteq-llc",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "businessModel": {
+     "value": "Oracle NetSuite ERP implementation, customisation and consulting",
+     "source": "https://suiteteq.com/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "oracleProduct": {
+     "value": "Corporate site identifies customised Oracle NetSuite solutions; LinkedIn documents ERP consulting, Oracle NetSuite and UAE headquarters.",
+     "source": "https://suiteteq.com/",
      "date": "2026-12-16",
      "kind": "Company or implementation partner publication",
      "dateType": "accessed"

@@ -1,5 +1,5 @@
 {
-  "scope": 20,
+  "scope": 30,
   "asOf": "2026-12-16",
   "definition": "No initial customer records; source evidence required.",
   "accounts": [
@@ -24,9 +24,49 @@
       "status": "partial-evidence"
     },
     {
+      "id": "aesg",
+      "name": "AESG",
+      "industry": "industrial",
+      "seedSize": "100-500",
+      "companyResearchFields": 6,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
+      "id": "al-sharqi-shipping",
+      "name": "Al Sharqi Shipping",
+      "industry": "logistics",
+      "seedSize": "100-500",
+      "companyResearchFields": 6,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
       "id": "anine-bing",
       "name": "ANINE BING",
       "industry": "retail",
+      "seedSize": "100-500",
+      "companyResearchFields": 6,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
+      "id": "arabian-farms",
+      "name": "Arabian Farms",
+      "industry": "industrial",
+      "seedSize": "500-1000",
+      "companyResearchFields": 6,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
+      "id": "avask",
+      "name": "AVASK",
+      "industry": "bfsi",
       "seedSize": "100-500",
       "companyResearchFields": 6,
       "legacyContacts": 0,
@@ -39,6 +79,16 @@
       "industry": "it",
       "seedSize": "100-500",
       "companyResearchFields": 5,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
+      "id": "camilla-australia",
+      "name": "CAMILLA",
+      "industry": "retail",
+      "seedSize": "100-500",
+      "companyResearchFields": 6,
       "legacyContacts": 0,
       "reviewedContacts": 0,
       "status": "partial-evidence"
@@ -104,6 +154,16 @@
       "status": "partial-evidence"
     },
     {
+      "id": "ilines-solutions",
+      "name": "iLines Solutions",
+      "industry": "it",
+      "seedSize": "<100",
+      "companyResearchFields": 5,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
       "id": "ingenius-prep",
       "name": "InGenius Prep",
       "industry": "edu",
@@ -144,9 +204,39 @@
       "status": "partial-evidence"
     },
     {
+      "id": "new-jersey-performing-arts-center",
+      "name": "New Jersey Performing Arts Center",
+      "industry": "hospitality",
+      "seedSize": "100-500",
+      "companyResearchFields": 6,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
+      "id": "sama-systems",
+      "name": "SAMA Systems",
+      "industry": "it",
+      "seedSize": "100-500",
+      "companyResearchFields": 5,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
       "id": "solas-marine-services",
       "name": "Solas Marine Services Group",
       "industry": "energy",
+      "seedSize": "500-1000",
+      "companyResearchFields": 6,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
+      "id": "sportsmed-physical-therapy",
+      "name": "SportsMed Physical Therapy",
+      "industry": "health",
       "seedSize": "500-1000",
       "companyResearchFields": 6,
       "legacyContacts": 0,
@@ -166,6 +256,16 @@
     {
       "id": "stellargrade",
       "name": "StellarGrade",
+      "industry": "it",
+      "seedSize": "<100",
+      "companyResearchFields": 5,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
+      "id": "suiteteq",
+      "name": "SuiteTeQ LLC",
       "industry": "it",
       "seedSize": "<100",
       "companyResearchFields": 5,
