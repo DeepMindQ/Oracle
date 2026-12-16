@@ -21,8 +21,8 @@ assert.equal(a({ind:"it",seg:"STAFFING",oracle:{...o,segment:"oracleIT",headcoun
 assert.equal(a({ind:"industrial",seg:"ICP"}).admitted,false);
 console.log("PASS Mission 1400 policy parity, 25 services, 60 evidence attributes, geography, route, size, scoring, staleness and exclusions");
 
-assert.equal(a({...c,oracle:{...o,revenueMinUSD:19000000}}).admitted,false);
-assert.equal(a({...c,oracle:{...o,revenueMaxUSD:300000001}}).admitted,false);
+assert.equal(a({...c,oracle:{...o,revenueMinUSD:19000000}}).admitted,true);
+assert.equal(a({...c,oracle:{...o,revenueMaxUSD:300000001}}).admitted,true);
 assert.equal(a({...c,oracle:{...o,evidence:{...e,revenue:undefined}}}).admitted,false);
 assert.equal(a({...c,oracle:{...o,relevance:"oracle-existing"}}).admitted,false);
 assert.equal(a({...c,oracle:{...o,services:["S13"]}}).admitted,false);
@@ -37,3 +37,6 @@ assert.equal(plan.markets.reduce((sum,r)=>sum+r.nonIT,0),980);
 assert.equal(plan.markets.reduce((sum,r)=>sum+r.oracleIT,0),420);
 assert.equal(plan.markets.filter(r=>r.region==="Middle East").reduce((sum,r)=>sum+r.total,0),560);
 assert.equal(plan.markets.filter(r=>r.region==="North America").reduce((sum,r)=>sum+r.total,0),560);
+
+assert.equal(a({...c,oracle:{...o,revenueMinUSD:null,revenueMaxUSD:null,evidence:{...e,revenue:undefined}}}).admitted,true);
+assert.equal(a({...c,oracle:{...o,revenueMinUSD:-1}}).admitted,false);

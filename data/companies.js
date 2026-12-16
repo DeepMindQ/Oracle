@@ -207,6 +207,339 @@ window.SEED_COMPANIES = [
   }
  },
  {
+  "id": "dayim-equipment-rental",
+  "n": "Dayim Equipment Rental",
+  "ind": "industrial",
+  "sub": "Industrial and construction equipment rental across the GCC",
+  "seg": "ICP",
+  "city": "Al Khobar",
+  "size": "100-500",
+  "hq": "Saudi Arabia",
+  "conf": "med",
+  "tech": 2,
+  "web": "dayimrentals.com",
+  "note": "Discovery hypothesis: Discuss support for rental billing logic, asset lifecycle, OneWorld reporting and integrations with finance or IT; establish incumbent contract boundaries.",
+  "swept": "2026-12-16",
+  "src": "ae07-admission",
+  "oracle": {
+   "market": "Saudi Arabia",
+   "segment": "nonIT",
+   "headcountMin": 201,
+   "headcountMax": 500,
+   "relevance": "netsuite-existing",
+   "services": [
+    "S02",
+    "S05",
+    "S06",
+    "S08",
+    "S09"
+   ],
+   "offshore": "unknown",
+   "evidence": {
+    "market": {
+     "value": "Al Khobar, Saudi Arabia",
+     "source": "https://sa.linkedin.com/company/dayim-equipment-rental",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "core": {
+     "value": "Industrial and construction equipment rental across the GCC",
+     "source": "https://www.dayimrentals.com/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "headcount": {
+     "value": "201–500 employees; source-reported band",
+     "source": "https://sa.linkedin.com/company/dayim-equipment-rental",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "technology": {
+     "value": "Implementation case study documents NetSuite OneWorld and a NetSuite-based rental management platform across GCC entities.",
+     "source": "https://vantheon.com/client-stories/dayim-equipment-rental-uses-best-equipment-rental-software",
+     "date": "2026-12-16",
+     "kind": "Oracle or implementation partner customer publication",
+     "dateType": "accessed"
+    },
+    "professionalProfile": {
+     "value": "https://sa.linkedin.com/company/dayim-equipment-rental",
+     "source": "https://sa.linkedin.com/company/dayim-equipment-rental",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    }
+   },
+   "research": {
+    "website": {
+     "value": "https://dayimrentals.com",
+     "source": "https://www.dayimrentals.com/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "hq": {
+     "value": "Al Khobar, Saudi Arabia",
+     "source": "https://sa.linkedin.com/company/dayim-equipment-rental",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "employees": {
+     "value": "201–500 employees; source-reported band",
+     "source": "https://sa.linkedin.com/company/dayim-equipment-rental",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "businessModel": {
+     "value": "Industrial and construction equipment rental across the GCC",
+     "source": "https://www.dayimrentals.com/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "oracleProduct": {
+     "value": "Implementation case study documents NetSuite OneWorld and a NetSuite-based rental management platform across GCC entities.",
+     "source": "https://vantheon.com/client-stories/dayim-equipment-rental-uses-best-equipment-rental-software",
+     "date": "2026-12-16",
+     "kind": "Oracle or implementation partner customer publication",
+     "dateType": "accessed"
+    },
+    "implementationPartner": {
+     "value": "Vantheon/KPI implementation case study",
+     "source": "https://vantheon.com/client-stories/dayim-equipment-rental-uses-best-equipment-rental-software",
+     "date": "2026-12-16",
+     "kind": "Customer/partner publication",
+     "dateType": "accessed"
+    }
+   }
+  }
+ },
+ {
+  "id": "dominion-diagnostics",
+  "n": "Dominion Diagnostics",
+  "ind": "health",
+  "sub": "Clinical laboratory testing and diagnostic services",
+  "seg": "ICP",
+  "city": "North Kingstown",
+  "size": "100-500",
+  "hq": "USA",
+  "conf": "med",
+  "tech": 2,
+  "web": "domdiag.com",
+  "note": "Discovery hypothesis: Explore non-clinical ERP report development and inventory workflow enhancements. Confirm healthcare data access and offshore compliance boundaries first.",
+  "swept": "2026-12-16",
+  "src": "ae07-admission",
+  "oracle": {
+   "market": "USA",
+   "segment": "nonIT",
+   "headcountMin": 201,
+   "headcountMax": 500,
+   "relevance": "netsuite-existing",
+   "services": [
+    "S02",
+    "S04",
+    "S09"
+   ],
+   "offshore": "unknown",
+   "evidence": {
+    "market": {
+     "value": "North Kingstown, USA",
+     "source": "https://www.linkedin.com/company/domdiag",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "core": {
+     "value": "Clinical laboratory testing and diagnostic services",
+     "source": "https://domdiag.com/careers/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "headcount": {
+     "value": "201–500 employees; source-reported band",
+     "source": "https://www.linkedin.com/company/domdiag",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "technology": {
+     "value": "Oracle case study documents NetSuite finance and inventory, barcode scanning and ACS-assisted reporting and customisations.",
+     "source": "https://www.netsuite.com/portal/customer-testimonials/dominion-diagnostics-healthcare.shtml",
+     "date": "2026-12-16",
+     "kind": "Oracle or implementation partner customer publication",
+     "dateType": "accessed"
+    },
+    "professionalProfile": {
+     "value": "https://www.linkedin.com/company/domdiag",
+     "source": "https://www.linkedin.com/company/domdiag",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    }
+   },
+   "research": {
+    "website": {
+     "value": "https://domdiag.com",
+     "source": "https://domdiag.com/careers/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "hq": {
+     "value": "North Kingstown, USA",
+     "source": "https://www.linkedin.com/company/domdiag",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "employees": {
+     "value": "201–500 employees; source-reported band",
+     "source": "https://www.linkedin.com/company/domdiag",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "businessModel": {
+     "value": "Clinical laboratory testing and diagnostic services",
+     "source": "https://domdiag.com/careers/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "oracleProduct": {
+     "value": "Oracle case study documents NetSuite finance and inventory, barcode scanning and ACS-assisted reporting and customisations.",
+     "source": "https://www.netsuite.com/portal/customer-testimonials/dominion-diagnostics-healthcare.shtml",
+     "date": "2026-12-16",
+     "kind": "Oracle or implementation partner customer publication",
+     "dateType": "accessed"
+    },
+    "implementationPartner": {
+     "value": "NetSuite Advanced Customer Support",
+     "source": "https://www.netsuite.com/portal/customer-testimonials/dominion-diagnostics-healthcare.shtml",
+     "date": "2026-12-16",
+     "kind": "Customer/partner publication",
+     "dateType": "accessed"
+    }
+   }
+  }
+ },
+ {
+  "id": "frankston-packaging",
+  "n": "Frankston Packaging Company",
+  "ind": "industrial",
+  "sub": "Custom folding cartons, flexible packaging and labels manufacturing",
+  "seg": "ICP",
+  "city": "Frankston",
+  "size": "100-500",
+  "hq": "USA",
+  "conf": "med",
+  "tech": 2,
+  "web": "frankstonpackaging.com",
+  "note": "Discovery hypothesis: Investigate manufacturing reporting, integration and customisation needs with ERP ownership and finance; check incumbent service scope.",
+  "swept": "2026-12-16",
+  "src": "ae07-admission",
+  "oracle": {
+   "market": "USA",
+   "segment": "nonIT",
+   "headcountMin": 201,
+   "headcountMax": 500,
+   "relevance": "netsuite-existing",
+   "services": [
+    "S02",
+    "S04",
+    "S06",
+    "S09"
+   ],
+   "offshore": "unknown",
+   "evidence": {
+    "market": {
+     "value": "Frankston, USA",
+     "source": "https://www.linkedin.com/company/frankstonpackaging",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "core": {
+     "value": "Custom folding cartons, flexible packaging and labels manufacturing",
+     "source": "https://frankstonpackaging.com/our-company/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "headcount": {
+     "value": "201–500 employees; source-reported band",
+     "source": "https://netsuite.folio3.com/success-stories/frankston-packaging/",
+     "date": "2026-12-16",
+     "kind": "Implementation partner case study",
+     "dateType": "accessed"
+    },
+    "technology": {
+     "value": "Folio3 customer case study identifies Frankston Packaging as a NetSuite implementation customer and reports 201–500 employees.",
+     "source": "https://netsuite.folio3.com/success-stories/frankston-packaging/",
+     "date": "2026-12-16",
+     "kind": "Oracle or implementation partner customer publication",
+     "dateType": "accessed"
+    },
+    "professionalProfile": {
+     "value": "https://www.linkedin.com/company/frankstonpackaging",
+     "source": "https://www.linkedin.com/company/frankstonpackaging",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    }
+   },
+   "research": {
+    "website": {
+     "value": "https://frankstonpackaging.com",
+     "source": "https://frankstonpackaging.com/our-company/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "hq": {
+     "value": "Frankston, USA",
+     "source": "https://www.linkedin.com/company/frankstonpackaging",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "employees": {
+     "value": "201–500 employees; source-reported band",
+     "source": "https://netsuite.folio3.com/success-stories/frankston-packaging/",
+     "date": "2026-12-16",
+     "kind": "Implementation partner case study",
+     "dateType": "accessed"
+    },
+    "businessModel": {
+     "value": "Custom folding cartons, flexible packaging and labels manufacturing",
+     "source": "https://frankstonpackaging.com/our-company/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "oracleProduct": {
+     "value": "Folio3 customer case study identifies Frankston Packaging as a NetSuite implementation customer and reports 201–500 employees.",
+     "source": "https://netsuite.folio3.com/success-stories/frankston-packaging/",
+     "date": "2026-12-16",
+     "kind": "Oracle or implementation partner customer publication",
+     "dateType": "accessed"
+    },
+    "implementationPartner": {
+     "value": "Folio3 implementation partner",
+     "source": "https://netsuite.folio3.com/success-stories/frankston-packaging/",
+     "date": "2026-12-16",
+     "kind": "Customer/partner publication",
+     "dateType": "accessed"
+    }
+   }
+  }
+ },
+ {
   "id": "gachina-landscape-management",
   "n": "Gachina Landscape Management",
   "ind": "realestate",
@@ -327,6 +660,227 @@ window.SEED_COMPANIES = [
   }
  },
  {
+  "id": "natures-emporium",
+  "n": "Nature’s Emporium",
+  "ind": "retail",
+  "sub": "Natural and organic grocery retail across Ontario",
+  "seg": "ICP",
+  "city": "Newmarket",
+  "size": "100-500",
+  "hq": "Canada",
+  "conf": "med",
+  "tech": 2,
+  "web": "naturesemporium.com",
+  "note": "Discovery hypothesis: Offer a scoped retail integration and inventory reporting discussion, without displacing existing ACS or implementation support.",
+  "swept": "2026-12-16",
+  "src": "ae07-admission",
+  "oracle": {
+   "market": "Canada",
+   "segment": "nonIT",
+   "headcountMin": 201,
+   "headcountMax": 500,
+   "relevance": "netsuite-existing",
+   "services": [
+    "S02",
+    "S06",
+    "S09"
+   ],
+   "offshore": "unknown",
+   "evidence": {
+    "market": {
+     "value": "Newmarket, Canada",
+     "source": "https://www.linkedin.com/company/natures-emporium",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "core": {
+     "value": "Natural and organic grocery retail across Ontario",
+     "source": "https://www.naturesemporium.com/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "headcount": {
+     "value": "201–500 employees; source-reported band",
+     "source": "https://www.linkedin.com/company/natures-emporium",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "technology": {
+     "value": "NetSuite customer video published October 2, 2026 documents ERP, WMS, demand planning and Advanced Customer Support for inventory replenishment.",
+     "source": "https://www.youtube.com/watch?v=AiREgQCUE_E",
+     "date": "2026-12-16",
+     "kind": "Oracle or implementation partner customer publication",
+     "dateType": "accessed"
+    },
+    "professionalProfile": {
+     "value": "https://www.linkedin.com/company/natures-emporium",
+     "source": "https://www.linkedin.com/company/natures-emporium",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    }
+   },
+   "research": {
+    "website": {
+     "value": "https://naturesemporium.com",
+     "source": "https://www.naturesemporium.com/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "hq": {
+     "value": "Newmarket, Canada",
+     "source": "https://www.linkedin.com/company/natures-emporium",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "employees": {
+     "value": "201–500 employees; source-reported band",
+     "source": "https://www.linkedin.com/company/natures-emporium",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "businessModel": {
+     "value": "Natural and organic grocery retail across Ontario",
+     "source": "https://www.naturesemporium.com/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "oracleProduct": {
+     "value": "NetSuite customer video published October 2, 2026 documents ERP, WMS, demand planning and Advanced Customer Support for inventory replenishment.",
+     "source": "https://www.youtube.com/watch?v=AiREgQCUE_E",
+     "date": "2026-12-16",
+     "kind": "Oracle or implementation partner customer publication",
+     "dateType": "accessed"
+    },
+    "implementationPartner": {
+     "value": "NetSuite Advanced Customer Support; Elim Solutions publicly announced relationship",
+     "source": "https://www.linkedin.com/posts/elim-solutions_elimsolutions-theelimway-netsuitepartner-activity-7440766873819918336-bNRb",
+     "date": "2026-12-16",
+     "kind": "Customer/partner publication",
+     "dateType": "accessed"
+    }
+   }
+  }
+ },
+ {
+  "id": "nelco-worldwide",
+  "n": "NELCO Worldwide",
+  "ind": "industrial",
+  "sub": "Radiation shielding design, manufacturing and specialty construction services",
+  "seg": "ICP",
+  "city": "Burlington",
+  "size": "100-500",
+  "hq": "USA",
+  "conf": "med",
+  "tech": 2,
+  "web": "nelcoworldwide.com",
+  "note": "Discovery hypothesis: Explore project costing, WIP reporting and workflow optimisation, subject to incumbent agreement and confirmed requirements.",
+  "swept": "2026-12-16",
+  "src": "ae07-admission",
+  "oracle": {
+   "market": "USA",
+   "segment": "nonIT",
+   "headcountMin": 201,
+   "headcountMax": 500,
+   "relevance": "netsuite-existing",
+   "services": [
+    "S02",
+    "S04",
+    "S06",
+    "S09"
+   ],
+   "offshore": "unknown",
+   "evidence": {
+    "market": {
+     "value": "Burlington, USA",
+     "source": "https://www.linkedin.com/company/nelco-2",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "core": {
+     "value": "Radiation shielding design, manufacturing and specialty construction services",
+     "source": "https://www.nelcoworldwide.com/about-nelco/who-we-are/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "headcount": {
+     "value": "201–500 employees; source-reported band",
+     "source": "https://appficiency.com/case-study/nelco/",
+     "date": "2026-12-16",
+     "kind": "Implementation partner case study",
+     "dateType": "accessed"
+    },
+    "technology": {
+     "value": "Appficiency case study reports unified NetSuite replacing legacy systems, including WIP tracking, multi-jurisdiction tax and financial visibility; 201–500 employees.",
+     "source": "https://appficiency.com/case-study/nelco/",
+     "date": "2026-12-16",
+     "kind": "Oracle or implementation partner customer publication",
+     "dateType": "accessed"
+    },
+    "professionalProfile": {
+     "value": "https://www.linkedin.com/company/nelco-2",
+     "source": "https://www.linkedin.com/company/nelco-2",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    }
+   },
+   "research": {
+    "website": {
+     "value": "https://nelcoworldwide.com",
+     "source": "https://www.nelcoworldwide.com/about-nelco/who-we-are/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "hq": {
+     "value": "Burlington, USA",
+     "source": "https://www.linkedin.com/company/nelco-2",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "employees": {
+     "value": "201–500 employees; source-reported band",
+     "source": "https://appficiency.com/case-study/nelco/",
+     "date": "2026-12-16",
+     "kind": "Implementation partner case study",
+     "dateType": "accessed"
+    },
+    "businessModel": {
+     "value": "Radiation shielding design, manufacturing and specialty construction services",
+     "source": "https://www.nelcoworldwide.com/about-nelco/who-we-are/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "oracleProduct": {
+     "value": "Appficiency case study reports unified NetSuite replacing legacy systems, including WIP tracking, multi-jurisdiction tax and financial visibility; 201–500 employees.",
+     "source": "https://appficiency.com/case-study/nelco/",
+     "date": "2026-12-16",
+     "kind": "Oracle or implementation partner customer publication",
+     "dateType": "accessed"
+    },
+    "implementationPartner": {
+     "value": "Appficiency implementation partner",
+     "source": "https://appficiency.com/case-study/nelco/",
+     "date": "2026-12-16",
+     "kind": "Customer/partner publication",
+     "dateType": "accessed"
+    }
+   }
+  }
+ },
+ {
   "id": "netdynamic-consulting",
   "n": "NetDynamic Consulting",
   "ind": "it",
@@ -424,6 +978,117 @@ window.SEED_COMPANIES = [
      "source": "https://ca.linkedin.com/company/netdynamic-consulting-inc",
      "date": "2026-12-16",
      "kind": "Public professional profile update",
+     "dateType": "accessed"
+    }
+   }
+  }
+ },
+ {
+  "id": "solas-marine-services",
+  "n": "Solas Marine Services Group",
+  "ind": "energy",
+  "sub": "Marine safety equipment, inspection and maintenance services for maritime and oil and gas industries",
+  "seg": "ICP",
+  "city": "Dubai",
+  "size": "500-1000",
+  "hq": "UAE",
+  "conf": "med",
+  "tech": 2,
+  "web": "solasmarine.com",
+  "note": "Discovery hypothesis: Seek an onsite discussion about support for multi-country service workflows, contract lifecycle and integrations; verify current support arrangements.",
+  "swept": "2026-12-16",
+  "src": "ae07-admission",
+  "oracle": {
+   "market": "UAE",
+   "segment": "nonIT",
+   "headcountMin": 501,
+   "headcountMax": 1000,
+   "relevance": "netsuite-existing",
+   "services": [
+    "S02",
+    "S05",
+    "S06",
+    "S08"
+   ],
+   "offshore": "unknown",
+   "evidence": {
+    "market": {
+     "value": "Dubai, UAE",
+     "source": "https://www.linkedin.com/company/solas-marine-services",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "core": {
+     "value": "Marine safety equipment, inspection and maintenance services for maritime and oil and gas industries",
+     "source": "https://solasmarine.com/about/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "headcount": {
+     "value": "501–1000 employees; source-reported band",
+     "source": "https://www.linkedin.com/company/solas-marine-services",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "technology": {
+     "value": "Implementation case study describes NetSuite OneWorld and maintenance agreement lifecycle management for the group.",
+     "source": "https://vantheon.com/client-stories/solas-marine-services",
+     "date": "2026-12-16",
+     "kind": "Oracle or implementation partner customer publication",
+     "dateType": "accessed"
+    },
+    "professionalProfile": {
+     "value": "https://www.linkedin.com/company/solas-marine-services",
+     "source": "https://www.linkedin.com/company/solas-marine-services",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    }
+   },
+   "research": {
+    "website": {
+     "value": "https://solasmarine.com",
+     "source": "https://solasmarine.com/about/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "hq": {
+     "value": "Dubai, UAE",
+     "source": "https://www.linkedin.com/company/solas-marine-services",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "employees": {
+     "value": "501–1000 employees; source-reported band",
+     "source": "https://www.linkedin.com/company/solas-marine-services",
+     "date": "2026-12-16",
+     "kind": "Company LinkedIn profile",
+     "dateType": "accessed"
+    },
+    "businessModel": {
+     "value": "Marine safety equipment, inspection and maintenance services for maritime and oil and gas industries",
+     "source": "https://solasmarine.com/about/",
+     "date": "2026-12-16",
+     "kind": "Company publication",
+     "dateType": "accessed"
+    },
+    "oracleProduct": {
+     "value": "Implementation case study describes NetSuite OneWorld and maintenance agreement lifecycle management for the group.",
+     "source": "https://vantheon.com/client-stories/solas-marine-services",
+     "date": "2026-12-16",
+     "kind": "Oracle or implementation partner customer publication",
+     "dateType": "accessed"
+    },
+    "implementationPartner": {
+     "value": "Vantheon implementation case study",
+     "source": "https://vantheon.com/client-stories/solas-marine-services",
+     "date": "2026-12-16",
+     "kind": "Customer/partner publication",
      "dateType": "accessed"
     }
    }

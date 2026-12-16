@@ -1,5 +1,5 @@
 {
-  "version": "EGI03-netSuite-first-v2",
+  "version": "EGI03-NetSuite-discovery-v3",
   "target": 1400,
   "segments": {
     "nonIT": 980,
@@ -314,7 +314,8 @@
   "revenueUSD": {
     "nonIT": {
       "min": 20000000,
-      "max": 300000000
+      "max": 300000000,
+      "mode": "preferred-not-gate"
     }
   },
   "directServiceIds": [
@@ -346,7 +347,7 @@
     "integration-project",
     "support-backlog"
   ],
-  "directCustomerRule": "Existing NetSuite installation; source-recorded headcount and annual revenue range fully within ICP. Unknown or overlapping ranges are research-only. No generic IT, migration-only or other ERP campaign.",
+  "directCustomerRule": "Source-backed existing NetSuite adoption, identity, market and headcount. USD 20M–300M annual revenue is a preferred commercial band, not a discovery admission gate. Unknown or out-of-band revenue is disclosed and prioritised for later qualification. No generic IT or migration-only campaign.",
   "softwareSaaS": "Separate end-user discovery reserve pending reconciliation with the approved 980 non-IT quota; never classify software product firms as Oracle delivery partners.",
   "partnerRule": "Oracle-only delivery services; NetSuite-first, broader Oracle delivery subject to verified specialization and client capability.",
   "regionalTargets": [
@@ -371,5 +372,6 @@
       "total": 40
     }
   ],
-  "allocationStatus": "Planning targets, not verified addressable market or booked pipeline. No relaxation of admission gates to fill quotas."
+  "allocationStatus": "Planning targets, not verified addressable market or booked pipeline. No relaxation of admission gates to fill quotas.",
+  "discoveryStandard": "Record actual company website, verified company LinkedIn where available, Oracle evidence URL, company size, relevant news or case study, service hypothesis and limitations. No fabricated facts. Research admission is not commercial qualification."
 }

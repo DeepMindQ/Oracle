@@ -13,3 +13,7 @@ Supersedes previous broad direct ICP. 385 non-IT existing NetSuite end users, 10
 ## Mission 1400 expansion — 16 December 2026
 
 The current outbound policy supersedes the earlier Mission 550 quota while preserving the stricter NetSuite installed-base, workforce and annual revenue gates. Target: 1,400 accounts, 980 direct and 420 Oracle delivery partners. Planning allocation: 560 Middle East, 560 North America, 140 UK/Europe, 100 Australia/NZ, 40 Singapore/Malaysia. Country-group targets are research planning estimates, not validated addressable market. See docs/mission-1400-plan.json. Empty and synthetic CI datasets are isolated from actual repository records. The prior ten-account packet remains staged for requalification, not counted towards the universe; no quota padding, no fabricated revenue, and no production deployment.
+
+## Discovery-first clarification
+
+Revenue USD 20M–300M is preferred, not mandatory for named-account discovery. Preserve workforce, market and existing NetSuite/Oracle partner evidence gates. If numeric revenue is recorded it must have a source and valid positive range. Research admissions must not be represented as confirmed sales opportunities. Deep financial and stakeholder enrichment follows agreement; company website, LinkedIn and Oracle case-study evidence take priority.

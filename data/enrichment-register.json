@@ -1,5 +1,5 @@
 {
-  "scope": 4,
+  "scope": 10,
   "asOf": "2026-12-16",
   "definition": "No initial customer records; source evidence required.",
   "accounts": [
@@ -24,9 +24,59 @@
       "status": "partial-evidence"
     },
     {
+      "id": "dayim-equipment-rental",
+      "name": "Dayim Equipment Rental",
+      "industry": "industrial",
+      "seedSize": "100-500",
+      "companyResearchFields": 6,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
+      "id": "dominion-diagnostics",
+      "name": "Dominion Diagnostics",
+      "industry": "health",
+      "seedSize": "100-500",
+      "companyResearchFields": 6,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
+      "id": "frankston-packaging",
+      "name": "Frankston Packaging Company",
+      "industry": "industrial",
+      "seedSize": "100-500",
+      "companyResearchFields": 6,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
       "id": "gachina-landscape-management",
       "name": "Gachina Landscape Management",
       "industry": "realestate",
+      "seedSize": "100-500",
+      "companyResearchFields": 6,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
+      "id": "natures-emporium",
+      "name": "Nature’s Emporium",
+      "industry": "retail",
+      "seedSize": "100-500",
+      "companyResearchFields": 6,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
+      "id": "nelco-worldwide",
+      "name": "NELCO Worldwide",
+      "industry": "industrial",
       "seedSize": "100-500",
       "companyResearchFields": 6,
       "legacyContacts": 0,
@@ -39,6 +89,16 @@
       "industry": "it",
       "seedSize": "100-500",
       "companyResearchFields": 5,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
+      "id": "solas-marine-services",
+      "name": "Solas Marine Services Group",
+      "industry": "energy",
+      "seedSize": "500-1000",
+      "companyResearchFields": 6,
       "legacyContacts": 0,
       "reviewedContacts": 0,
       "status": "partial-evidence"

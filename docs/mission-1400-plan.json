@@ -1,5 +1,5 @@
 {
-  "version": "EGI03-netSuite-first-v2",
+  "version": "EGI03-NetSuite-discovery-v3",
   "status": "research-plan-not-actual-accounts",
   "target": 1400,
   "segments": {
@@ -192,5 +192,7 @@
       "total": 40
     }
   ],
-  "allocationStatus": "Planning targets, not verified addressable market or booked pipeline. No relaxation of admission gates to fill quotas."
+  "allocationStatus": "Planning targets, not verified addressable market or booked pipeline. No relaxation of admission gates to fill quotas.",
+  "revenuePolicy": "Preferred band only; unknown and out-of-band revenues remain visible research gaps. No fabricated estimates.",
+  "discoveryStandard": "Record actual company website, verified company LinkedIn where available, Oracle evidence URL, company size, relevant news or case study, service hypothesis and limitations. No fabricated facts. Research admission is not commercial qualification."
 }

@@ -73,12 +73,14 @@ class MarketUniverse(unittest.TestCase):
         b=self.candidate("beta");b["company"]["oracle"]["headcountMax"]=1501;cases.append(b)
         b=self.candidate("beta");b["company"]["oracle"]["evidence"].pop("technology");cases.append(b)
         b=self.candidate("beta");b["company"]["oracle"]["evidence"].pop("revenue");cases.append(b)
-        b=self.candidate("beta");b["company"]["oracle"]["revenueMinUSD"]=19999999;cases.append(b)
+        b=self.candidate("beta");b["company"]["oracle"]["revenueMinUSD"]=-1;cases.append(b)
         b=self.candidate("beta");b["company"]["oracle"]["relevance"]="erp-migration";cases.append(b)
         for b in cases:
             with self.subTest(candidate=b):
                 with self.assertRaises(ValueError):checked_changes(self.root,b)
         self.assertEqual(validate(self.root)["admitted"],len(load(ROOT,LEDGER)["accounts"])+1)
+    def test_admit_unknown_revenue(self):
+        c=self.candidate('unknown-revenue'); o=c['company']['oracle']; o.pop('revenueMinUSD'); o.pop('revenueMaxUSD'); o['evidence'].pop('revenue'); self.apply(c); self.assertIn(c['company']['id'],load(self.root,LEDGER)['accounts'])
     def test_reject_baseline_removal_and_stale_assets(self):
         companies=load(self.root,COMP)
         (self.root/COMP).write_text(json.dumps(companies[1:]))

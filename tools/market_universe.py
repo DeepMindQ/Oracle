@@ -102,7 +102,8 @@ def check_oracle(company):
     require(all(source_field(v) for v in e.values()),"Every Oracle evidence claim needs source, date, type and value")
     if segment=="nonIT":
         rev=policy["revenueUSD"]["nonIT"]; rlo,rhi=o.get("revenueMinUSD"),o.get("revenueMaxUSD")
-        require(type(rlo) is int and type(rhi) is int and rev["min"]<=rlo<=rhi<=rev["max"] and "revenue" in e,"Direct account requires sourced annual revenue range within USD 20M–300M")
+        if rlo is not None or rhi is not None:
+            require(type(rlo) is int and type(rhi) is int and 0<rlo<=rhi and "revenue" in e,"Reported revenue requires a valid sourced range; unknown revenue may be omitted")
     if "trigger" in e:
         require(e["trigger"].get("triggerType") in policy["triggerTypes"] and date(e["trigger"].get("eventDate")),"Dated relevant buying signal required")
     ids=o.get("services")

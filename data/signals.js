@@ -5,15 +5,19 @@ window.SEED_META = {
  "version": "3.1.3",
  "builtAt": "2026-12-16T14:37:30+00:00",
  "buildDate": "2026-12-16",
- "total": 4,
+ "total": 10,
  "signals": 0,
  "companiesWithSignals": 0,
  "industries": {
+  "energy": 1,
+  "health": 1,
+  "industrial": 3,
   "it": 3,
-  "realestate": 1
+  "realestate": 1,
+  "retail": 1
  },
  "segments": {
-  "ICP": 1,
+  "ICP": 7,
   "STAFFING": 3
  },
  "sweep": "three-hour scheduled Google/Bing sweep + curated research drops"
