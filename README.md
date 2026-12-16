@@ -1,6 +1,6 @@
-# EmphoraSoft Growth Intelligence — Mission 1400
+# EmphoraSoft Growth Intelligence
 
-Private independent engineering snapshot. Production datasets begin empty. This is a local engineering candidate, not an accepted production deployment. Existing market and service rules intentionally remain unchanged until the next phase.
+Private independent engineering snapshot. Oracle discovery and canonical research are maintained separately. GitHub Pages opens the full functional workspace with browser-local CRM, not shared cloud synchronization. The authenticated Worker remains separate and is not provisioned. All imported evidence remains unchanged. This is a local engineering candidate, not an accepted production deployment. Existing market and service rules intentionally remain unchanged until the next phase.
 
 ## Verify
 

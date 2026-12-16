@@ -2,6 +2,7 @@
 "use strict";
 const CV=(()=>{
  let rows=[],opened=false,busy=false,restoring=false,query="",limit=50,timeout=null,epoch=0,reauth=false;
+ const pagesLocal=()=>window.ORACLE_PAGES_LOCAL===true;
  const workerHost=()=>window.location.hostname==="oracle-intelligence.growth360.workers.dev";
  const format="oracle-intel-contact-vault-v2",iterations=1000000;
  function bytes(s){
@@ -49,11 +50,13 @@ const CV=(()=>{
   const a=filtered();return '<p class="m-muted">'+a.length+' matching contacts · '+Math.min(limit,a.length)+' displayed</p>'+a.slice(0,limit).map(x=>record(x,true)).join("")+(a.length>limit?'<button type="button" class="act" data-cv-action="more">Show 50 more</button>':'');
  }
  function panel(c){
+  if(pagesLocal())return '<section class="iq"><h3>Contact directory</h3><p class="m-muted">Manage account contacts in the browser-local CRM. The encrypted shared directory is available only in the authenticated workspace.</p></section>';
   if(!opened)return '<section class="iq"><h3>Private UAE contacts</h3><p class="m-muted">Unlock the application to see shared contacts.</p>'+'</section>';
   const a=rows.filter(x=>x.cid===c.id);
   return '<section class="iq" data-cv-private><h3>Private UAE contacts <span class="val">'+a.length+' candidates</span></h3><p class="m-muted">User-supplied, unverified contact details; confirm identity, role, permission and buying authority before outreach.</p>'+a.map(x=>record(x,false)).join("")+(a.length?"":'<p class="m-muted">No matched records in this encrypted package.</p>')+'</section>';
  }
  function desk(){
+  if(pagesLocal())return '<section class="chart-card"><h3>Contact directory</h3><p class="m-muted">Account contacts and CRM activity are saved in this browser. Shared encrypted contacts require the authenticated workspace.</p></section>';
   if(!opened)return '<section class="chart-card"><h3>Shared UAE contact vault</h3><p>Unlock the application to see shared contacts.</p>'+'</section>';
   return '<section class="chart-card" data-cv-private><h3>Shared UAE contact vault <span class="val">'+rows.length+' candidates</span></h3><p class="m-muted">Unverified supplied contacts; private read-only directory. Decrypted data clears from memory on lock or refresh; a valid session can restore access. Shared CRM activity uses cloud storage when the sync indicator confirms it.</p>'+'<label class="field">Search private contacts<input id="cvSearch" type="search" autocomplete="off" placeholder="Company, name, title, email or phone" value="'+esc(query)+'"></label><div id="cvResults">'+results()+'</div></section>';
  }
@@ -138,6 +141,15 @@ const CV=(()=>{
  document.addEventListener("submit",e=>{if(e.target.id==="cvForm")return submit(e);});
  document.addEventListener("pointerdown",touch);document.addEventListener("keydown",touch);
  document.addEventListener("DOMContentLoaded",async()=>{
+  if(pagesLocal()){
+   gate(false);
+   document.getElementById("cvSide").style.display="none";
+   const status=document.getElementById("sharedStatus");
+   status.textContent="Browser-local CRM · not synced across users";
+   status.title="Use Export and Import to back up or move your work. No shared cloud storage on GitHub Pages.";
+   render();
+   return;
+  }
   if(!workerHost())return;
   restoring=true;const b=document.getElementById("cvSubmit"),msg=document.getElementById("cvMessage");b.disabled=true;msg.textContent="Restoring secure session…";
   try{
@@ -150,8 +162,8 @@ const CV=(()=>{
   }catch{msg.textContent="Session restoration unavailable. Sign in again.";}
   finally{restoring=false;b.disabled=false;}
  });
- window.addEventListener("pagehide",()=>lock(false));
- window.addEventListener("pageshow",e=>{if(e.persisted){if(workerHost())window.location.reload();else lock(true);}});
+ window.addEventListener("pagehide",()=>{if(!pagesLocal())lock(false);});
+ window.addEventListener("pageshow",e=>{if(e.persisted&&!pagesLocal()){if(workerHost())window.location.reload();else lock(true);}});
  return Object.freeze({panel,desk,decrypt,linked,expire});
 })();
 function cvPanel(c){return CV.panel(c);}
