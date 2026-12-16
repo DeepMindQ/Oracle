@@ -84,6 +84,32 @@ def namekey(x):
 def source_field(f):
     return isinstance(f,dict) and nonempty(f.get("value")) and https(f.get("source")) and date(f.get("date")) and nonempty(f.get("kind")) and f.get("dateType") in {"accessed","published","event"}
 
+
+def check_oracle(company):
+    policy=json.loads((ROOT/"data/oracle-policy.json").read_text())
+    o=company.get("oracle")
+    require(isinstance(o,dict),"Oracle ICP record required")
+    segment=o.get("segment"); limits=policy["size"].get(segment)
+    require(limits is not None,"Invalid Oracle ICP segment")
+    require((segment=="oracleIT" and company["ind"]=="it" and company["seg"]=="STAFFING") or (segment=="nonIT" and company["ind"] not in {"it","gov"} and company["seg"]=="ICP"),"Segment and industry mismatch")
+    require(o.get("market") in policy["markets"],"Outside Mission 550 geography")
+    require(nonempty(company.get("city")) and nonempty(company.get("hq")),"Operating city and HQ required")
+    lo,hi=o.get("headcountMin"),o.get("headcountMax")
+    require(type(lo) is int and type(hi) is int and limits["min"]<=lo<=hi<=limits["max"],"Evidence-backed headcount range outside ICP")
+    require(o.get("relevance") in policy["relevance"][segment],"Invalid Oracle relevance route")
+    e=o.get("evidence")
+    require(isinstance(e,dict) and {"market","core","headcount","technology"}<=set(e),"Market, core, workforce and Oracle relevance evidence required")
+    require(all(source_field(v) for v in e.values()),"Every Oracle evidence claim needs source, date, type and value")
+    ids=o.get("services")
+    allowed={s["id"] for s in policy["services"] if (int(s["id"][1:])>=22)==(segment=="oracleIT")}
+    require(isinstance(ids,list) and bool(ids) and all(i in allowed for i in ids) and len(ids)==len(set(ids)),"Relevant unique service IDs required")
+    require(o.get("offshore","unknown") in {"unknown","yes"},"Offshore prohibition blocks admission")
+    require(o.get("offshore")!="yes" or "offshore" in e,"Offshore suitability requires evidence")
+    require(o.get("deliveryConfirmed") in {None,False} or (o.get("deliveryConfirmed") is True and "delivery" in e),"Delivery confirmation needs evidence")
+    research=o.get("research",{})
+    keys={k for group in policy["groups"].values() for k in group}
+    require(isinstance(research,dict) and set(research)<=keys and all(source_field(v) for v in research.values()),"Invalid 60-attribute Oracle research record")
+
 def check_candidate(company, evidence, fields, existing):
     require(isinstance(company,dict) and isinstance(evidence,dict) and isinstance(fields,dict),"Candidate must contain company, evidence and fields objects")
     cid=company.get("id")
@@ -91,22 +117,23 @@ def check_candidate(company, evidence, fields, existing):
     require(nonempty(company.get("n")) and nonempty(company.get("sub")),"Name and business description required")
     require(company.get("ind") in INDUSTRIES-{"gov"},"Government or unsupported industry: research-only, not admission")
     require(company.get("seg") in {"ICP","STAFFING"} and (company["ind"]!="it" or company["seg"]=="STAFFING"),"Invalid customer/partner segment")
-    require(company.get("city") in EMIRATES and nonempty(company.get("hq")),"Verified UAE operating location and HQ classification required")
+    check_oracle(company)
     require(company.get("size") in SIZES and company.get("conf") in {"low","med","high"} and type(company.get("tech")) is int and 1<=company["tech"]<=3,"Invalid existing schema classification")
     require(nonempty(company.get("web")) and https("https://"+domain(company["web"])) and domain(company["web"])==company["web"].lower().removeprefix("www."),"Use canonical corporate hostname, no path")
     require(evidence.get("route") in {"direct-discovery","partner-discovery","research-only"},"Admission route must be an unqualified discovery route")
     require(company["ind"]!="it" or evidence["route"]!="direct-discovery","IT service providers must be partner/research only")
+    require(company["ind"]=="it" or evidence["route"]!="partner-discovery","Direct customer cannot enter partner worklist")
     require(evidence.get("ownership") in {"private","unknown"},"Public/government or invalid ownership classification")
     require(evidence.get("offshore") in {"unknown","yes"},"Explicit offshore prohibition blocks admission")
     n=evidence.get("headcount")
     require(n is None or type(n) is int and 0<n<10000,"Invalid headcount or excluded 10,000+ organization")
     require(evidence.get("eligibility")=="unconfirmed","Desk research cannot certify customer eligibility")
-    for k in ("identitySource","uaeSource","relevanceSource"):
+    for k in ("identitySource","marketSource","relevanceSource"):
         require(https(evidence.get(k)),k+" must be an HTTPS source")
-    for k in ("identity","uaePresence","commercialRationale","limitations"):
+    for k in ("identity","marketPresence","commercialRationale","limitations"):
         require(nonempty(evidence.get(k)),k+" is required")
     require(date(evidence.get("observed")),"Valid observation date required")
-    require({"overview","business","locations"}<=set(fields) and set(fields)<=FIELDS,"Source-backed identity, business and UAE location fields required")
+    require({"overview","business","locations"}<=set(fields) and set(fields)<=FIELDS,"Source-backed identity, business and operating location fields required")
     require(all(source_field(f) for f in fields.values()),"Every new profile field requires value, HTTPS source, date, kind and dateType")
     require(evidence["ownership"]!="private" or "ownership" in fields,"Private ownership classification requires evidence field")
     require(n is None or "headcount" in fields,"Exact headcount requires evidence field")

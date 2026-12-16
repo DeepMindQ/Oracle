@@ -31,6 +31,7 @@ jobs:
         run: |
           cd "$RUNNER_TEMP/oracle-fixtures"
           node tests/qualification.test.cjs
+          node tests/oracle-icp.test.cjs
           node tests/workspace.test.cjs
           node tests/shared-presentation.test.cjs
           node tests/contact-vault.test.cjs

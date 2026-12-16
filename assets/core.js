@@ -21,9 +21,9 @@ const SIZE_LABEL = {"5000+":"5,000+ staff","1000-5000":"1,000–5,000","500-1000
 
 /* EmphoraSoft offer ladder */
 const LADDER = [
-  {key:"aug", label:"Staff augmentation", desc:"2–10 embedded engineers"},
-  {key:"pod", label:"Offshore pod", desc:"5–15 FTE, pod lead"},
-  {key:"project", label:"Project delivery", desc:"AI · data · cloud · security"},
+  {key:"aug", label:"Staff augmentation", desc:"Dedicated Oracle specialists; availability to confirm"},
+  {key:"pod", label:"Offshore pod", desc:"Offshore Oracle delivery team; scope to confirm"},
+  {key:"project", label:"Project delivery", desc:"Oracle / NetSuite project delivery"},
   {key:"consult", label:"Consulting", desc:"advisory & architecture"},
 ];
 const PROOF = "Client-approved capability evidence required before outreach.";
@@ -208,6 +208,7 @@ function momentum(c, fit, sig){
 
 /* ---------- Offer IQ ---------- */
 function offersFor(c, sig){
+  if(typeof oracleMappedServices==='function'&&c.oracle){return oracleMappedServices(c).map(s=>({key:s.practice==='Partner delivery'?'aug':'project',label:s.name,desc:'Discovery hypothesis; delivery capability and requirement unconfirmed'}));}
   const types = signalsOf(c.id).map(s=>s.type);
   let keys = [];
   for(const t of types){ (SIGNAL_OFFER[t]||[]).forEach(k=>{ if(!keys.includes(k)) keys.push(k); }); }
@@ -395,6 +396,7 @@ const SIGNAL_PITCH = {
   cyber: {t:"Security response & hardening", cap:"Cyber", w:"Incident or pressure opens the door to a 6-8 week security assessment and hardening sprint."},
 };
 function pitchAreas(c){
+  if(typeof oracleMappedServices==='function'&&c.oracle){return oracleMappedServices(c).slice(0,5).map(s=>({t:s.name,cap:s.practice==='Partner delivery'?'Staffing':'Apps',w:'Verify customer requirement, sponsor, scope and offshore feasibility.'}));}
   let list = [];
   for(const s of (c.signals||[])){
     const p = SIGNAL_PITCH[s.type];
@@ -406,20 +408,21 @@ function pitchAreas(c){
 }
 /* ---------- EmphoraSoft Match: capability flavours × client ---------- */
 const FLAVOURS = {
-  AI:       {label:"AI",        oracleIntel:"Fraud & risk models, forecasting, GenAI assistants, decision ML",
+  AI:       {label:"AI",        oracleIntel:"Oracle Analytics and reporting; delivery capability to confirm",
              proof:"Client-approved reference required."},
-  Data:     {label:"Data",      oracleIntel:"Pipelines & governance, ERP/EMR integration, RPA, claims automation",
+  Data:     {label:"Data",      oracleIntel:"Oracle integrations, migration and financial reporting; scope to confirm",
              proof:"Client-approved reference required."},
-  Cloud:    {label:"Cloud",     oracleIntel:"Migration, sovereign cloud, platform engineering, SRE & FinOps",
+  Cloud:    {label:"Cloud",     oracleIntel:"Oracle Cloud Infrastructure; scope to confirm",
              proof:"Client-approved reference required."},
-  Cyber:    {label:"Cyber",     oracleIntel:"SOC monitoring, VAPT, zero-trust, compliance & audit readiness",
+  Cyber:    {label:"Cyber",     oracleIntel:"Legacy category; not a confirmed Oracle service offering",
              proof:"Client-approved reference required."},
-  Apps:     {label:"Apps",      oracleIntel:"Web & mobile products, portals, e-commerce, customer platforms",
+  Apps:     {label:"Apps",      oracleIntel:"Oracle and NetSuite implementation, support and customisation",
              proof:"Client-approved reference required."},
-  Staffing: {label:"Staffing", oracleIntel:"Offshore pods & staff augmentation from India — 2–15 FTE, 2–4 week starts",
+  Staffing: {label:"Staffing", oracleIntel:"Offshore Oracle delivery from India; staffing and timing to confirm",
              proof:"Client-approved reference required."},
 };
 function flavoursFor(c){
+  if(typeof oracleMappedServices==='function'&&c.oracle){return oracleMappedServices(c).slice(0,5).map(s=>({key:s.practice==='Partner delivery'?'Staffing':'Apps',label:s.practice,why:'Source-recorded Oracle relevance; requirement unconfirmed',pitch:s.name,src:'oracle',oracleIntel:s.name,proof:'Client-approved delivery capability required.'}));}
   const out = {}, order = [];
   const add = (key, why, pitch, src) => {
     if(!FLAVOURS[key] || out[key]) return;

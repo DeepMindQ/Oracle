@@ -3,7 +3,7 @@
 import json
 from deep_intelligence import build, ROOT
 def projection(rows):
-    keys=("cid","route","discoveryLeads","discoveryScore","commercialReadiness","researchPriority","businessIntelligence","technologyIntelligence","access","gaps","nextAction")
+    keys=("cid","oracleResearch","route","discoveryLeads","discoveryScore","commercialReadiness","researchPriority","businessIntelligence","technologyIntelligence","access","gaps","nextAction")
     return {r["cid"]:{k:r[k] for k in keys} for r in rows}
 def main():
     data=projection(build())

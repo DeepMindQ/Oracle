@@ -48,6 +48,7 @@ def build(root=ROOT,today=None):
     plans=read(root,"revenue-intelligence.json")["plans"]
     events=read(root,"oracle-intel-intelligence.json")["events"]
     rows=[]
+    policy=json.loads((ROOT/"data/oracle-policy.json").read_text())
     for c in read(root,"companies.json"):
         cid=c["id"]
         fields={k:v for k,v in profiles.get(cid,{}).get("fields",{}).items() if isinstance(v,dict) and text(v.get("value")) and valid_url(v.get("source")) and valid_date(v.get("date"),today)}
@@ -70,7 +71,13 @@ def build(root=ROOT,today=None):
         research=0 if excluded else len(gaps)*3+(4 if not fields else 0)
         discovery_leads=discovery(fields,excluded)
         discovery_score=len(discovery_leads)*3+int("growth" in fields)+int("contracting" in fields) if not excluded else 0
-        rows.append(dict(discoveryLeads=discovery_leads,discoveryScore=discovery_score,technologyIntelligence=analyse_technology(fields,access),businessIntelligence=analyse(fields,today),access=access,commercialReadiness=readiness,researchPriority=research,cid=cid,name=c["n"],route=route,priorityScore=score,level=level,dimensions=dims,stakeholders=roles,events=triggers,hypotheses=hypotheses,gaps=gaps,qualification="unconfirmed",nextAction="Verify "+gaps[0] if gaps else "Revalidate source status and seek customer confirmation"))
+        if c.get("oracle"):
+            o=c["oracle"];e=o.get("evidence",{}).get("technology",{})
+            allowed={s["id"]:s for s in policy["services"] if (int(s["id"][1:])>=22)==(o.get("segment")=="oracleIT")}
+            eligible=not excluded and o.get("market") in policy["markets"] and o.get("relevance") in policy["relevance"].get(o.get("segment"),[]) and o.get("offshore")!="no" and valid_url(e.get("source")) and valid_date(e.get("date"),today)
+            discovery_leads=[dict(theme=allowed[i]["practice"],offer=allowed[i]["name"]+" — discovery hypothesis",question="Is there a current requirement, accessible sponsor, approved scope and feasible offshore delivery for "+allowed[i]["name"]+"?",field="oracle.technology",evidence=e) for i in o.get("services",[]) if eligible and i in allowed]
+            discovery_score=len(discovery_leads)*3
+        rows.append(dict(oracleResearch=c.get("oracle",{}),discoveryLeads=discovery_leads,discoveryScore=discovery_score,technologyIntelligence=analyse_technology(fields,access),businessIntelligence=analyse(fields,today),access=access,commercialReadiness=readiness,researchPriority=research,cid=cid,name=c["n"],route=route,priorityScore=score,level=level,dimensions=dims,stakeholders=roles,events=triggers,hypotheses=hypotheses,gaps=gaps,qualification="unconfirmed",nextAction="Verify "+gaps[0] if gaps else "Revalidate source status and seek customer confirmation"))
     return sorted(rows,key=lambda r:(r["route"]=="research-only",-r["priorityScore"],r["cid"]))
 def stakeholder_access(roles,hypotheses,today):
     result=[]

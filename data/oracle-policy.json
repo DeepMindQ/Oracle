@@ -1,0 +1,299 @@
+{
+  "version": "EGI02.2",
+  "target": 550,
+  "segments": {
+    "nonIT": 385,
+    "oracleIT": 165
+  },
+  "markets": [
+    "USA",
+    "UAE",
+    "Saudi Arabia",
+    "Canada",
+    "Singapore",
+    "Malaysia",
+    "UK",
+    "Australia",
+    "Qatar",
+    "Oman",
+    "Kuwait",
+    "Bahrain"
+  ],
+  "size": {
+    "nonIT": {
+      "min": 50,
+      "max": 5000,
+      "preferred": [
+        101,
+        500
+      ]
+    },
+    "oracleIT": {
+      "min": 10,
+      "max": 1000,
+      "preferred": [
+        51,
+        250
+      ]
+    }
+  },
+  "relevance": {
+    "nonIT": [
+      "netsuite-existing",
+      "oracle-existing",
+      "erp-migration"
+    ],
+    "oracleIT": [
+      "netsuite-partner",
+      "oracle-partner",
+      "oracle-staffing"
+    ]
+  },
+  "weights": {
+    "technology": 25,
+    "access": 20,
+    "trigger": 20,
+    "offshore": 15,
+    "stakeholder": 10,
+    "delivery": 10
+  },
+  "services": [
+    {
+      "id": "S01",
+      "name": "NetSuite implementation",
+      "practice": "NetSuite",
+      "deliveryStatus": "confirmation-required"
+    },
+    {
+      "id": "S02",
+      "name": "NetSuite managed application support",
+      "practice": "NetSuite",
+      "deliveryStatus": "confirmation-required"
+    },
+    {
+      "id": "S03",
+      "name": "NetSuite implementation rescue",
+      "practice": "NetSuite",
+      "deliveryStatus": "confirmation-required"
+    },
+    {
+      "id": "S04",
+      "name": "SuiteScript development",
+      "practice": "NetSuite",
+      "deliveryStatus": "confirmation-required"
+    },
+    {
+      "id": "S05",
+      "name": "SuiteFlow automation",
+      "practice": "NetSuite",
+      "deliveryStatus": "confirmation-required"
+    },
+    {
+      "id": "S06",
+      "name": "SuiteTalk / API integration",
+      "practice": "NetSuite",
+      "deliveryStatus": "confirmation-required"
+    },
+    {
+      "id": "S07",
+      "name": "SuiteCommerce",
+      "practice": "NetSuite",
+      "deliveryStatus": "confirmation-required"
+    },
+    {
+      "id": "S08",
+      "name": "NetSuite OneWorld",
+      "practice": "NetSuite",
+      "deliveryStatus": "confirmation-required"
+    },
+    {
+      "id": "S09",
+      "name": "NetSuite financial reporting",
+      "practice": "NetSuite",
+      "deliveryStatus": "confirmation-required"
+    },
+    {
+      "id": "S10",
+      "name": "NetSuite data migration",
+      "practice": "NetSuite",
+      "deliveryStatus": "confirmation-required"
+    },
+    {
+      "id": "S11",
+      "name": "SuiteApps development",
+      "practice": "NetSuite",
+      "deliveryStatus": "confirmation-required"
+    },
+    {
+      "id": "S12",
+      "name": "NetSuite functional consulting",
+      "practice": "NetSuite",
+      "deliveryStatus": "confirmation-required"
+    },
+    {
+      "id": "S13",
+      "name": "Oracle Fusion ERP",
+      "practice": "Oracle",
+      "deliveryStatus": "confirmation-required"
+    },
+    {
+      "id": "S14",
+      "name": "Oracle Fusion HCM",
+      "practice": "Oracle",
+      "deliveryStatus": "confirmation-required"
+    },
+    {
+      "id": "S15",
+      "name": "Oracle Fusion SCM",
+      "practice": "Oracle",
+      "deliveryStatus": "confirmation-required"
+    },
+    {
+      "id": "S16",
+      "name": "Oracle EPM",
+      "practice": "Oracle",
+      "deliveryStatus": "confirmation-required"
+    },
+    {
+      "id": "S17",
+      "name": "Oracle Integration Cloud",
+      "practice": "Oracle",
+      "deliveryStatus": "confirmation-required"
+    },
+    {
+      "id": "S18",
+      "name": "Oracle E-Business Suite",
+      "practice": "Oracle",
+      "deliveryStatus": "confirmation-required"
+    },
+    {
+      "id": "S19",
+      "name": "Oracle Database / APEX",
+      "practice": "Oracle",
+      "deliveryStatus": "confirmation-required"
+    },
+    {
+      "id": "S20",
+      "name": "Oracle Cloud Infrastructure",
+      "practice": "Oracle",
+      "deliveryStatus": "confirmation-required"
+    },
+    {
+      "id": "S21",
+      "name": "Oracle Analytics",
+      "practice": "Oracle",
+      "deliveryStatus": "confirmation-required"
+    },
+    {
+      "id": "S22",
+      "name": "Dedicated offshore Oracle consultants",
+      "practice": "Partner delivery",
+      "deliveryStatus": "confirmation-required"
+    },
+    {
+      "id": "S23",
+      "name": "White-label Oracle implementation",
+      "practice": "Partner delivery",
+      "deliveryStatus": "confirmation-required"
+    },
+    {
+      "id": "S24",
+      "name": "Offshore Oracle managed support",
+      "practice": "Partner delivery",
+      "deliveryStatus": "confirmation-required"
+    },
+    {
+      "id": "S25",
+      "name": "Project-based Oracle technical subcontracting",
+      "practice": "Partner delivery",
+      "deliveryStatus": "confirmation-required"
+    }
+  ],
+  "groups": {
+    "corporate": [
+      "legalName",
+      "website",
+      "hq",
+      "ownership",
+      "incorporation"
+    ],
+    "scale": [
+      "employees",
+      "revenue",
+      "locations",
+      "subsidiaries",
+      "growth"
+    ],
+    "business": [
+      "products",
+      "customers",
+      "businessModel",
+      "processes",
+      "markets"
+    ],
+    "financial": [
+      "revenueTrend",
+      "profitability",
+      "funding",
+      "financialPressure",
+      "investment"
+    ],
+    "oracle": [
+      "oracleProduct",
+      "oracleModules",
+      "oracleVersion",
+      "implementationDate",
+      "deploymentStatus"
+    ],
+    "technology": [
+      "otherERP",
+      "crm",
+      "integrations",
+      "cloud",
+      "legacySystems"
+    ],
+    "vendors": [
+      "implementationPartner",
+      "supportVendor",
+      "outsourcingPartner",
+      "contractEvidence",
+      "vendorDependency"
+    ],
+    "signals": [
+      "hiring",
+      "expansion",
+      "acquisitions",
+      "transformation",
+      "erpProject"
+    ],
+    "stakeholders": [
+      "executiveSponsor",
+      "technologyLeader",
+      "financeLeader",
+      "applicationOwner",
+      "procurement"
+    ],
+    "offshore": [
+      "remoteDelivery",
+      "existingOutsourcing",
+      "compliance",
+      "timeZone",
+      "localPresence"
+    ],
+    "commercial": [
+      "serviceOpportunity",
+      "scope",
+      "scenarioValue",
+      "competition",
+      "barriers"
+    ],
+    "sales": [
+      "entryStrategy",
+      "firstContact",
+      "discoveryQuestions",
+      "nextAction",
+      "priority"
+    ]
+  },
+  "deliveryStatus": "Service catalogue is proposed; no capability is confirmed without client approval."
+}

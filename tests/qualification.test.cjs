@@ -1,7 +1,8 @@
 const assert=require("node:assert/strict");
 const fs=require("node:fs");
 const {qualify}=require("../assets/qualification.js");
-const c={ind:"logistics",size:"100-500",web:"example.com"};
+const evidence=Object.fromEntries(["market","core","headcount","technology"].map(k=>[k,{value:"Synthetic "+k,source:"https://example.test/evidence",date:"2026-12-01"}]));
+const c={ind:"logistics",seg:"ICP",size:"100-500",web:"example.com",oracle:{market:"UAE",segment:"nonIT",headcountMin:101,headcountMax:250,relevance:"netsuite-existing",services:["S02"],evidence}};
 const q={ownership:"private",core:"non-it",headcount:250,evidence:"Source and discovery record",offshore:"yes",requirement:"yes",buyer:"yes",procurement:"yes",cycle:"yes",growth:"yes",complexity:"yes",recurring:"yes"};
 assert.equal(qualify(c).route,"research");
 assert.equal(qualify(c,q).route,"direct");
@@ -14,7 +15,7 @@ assert.equal(qualify(c,{...q,headcount:10000}).route,"archive");
 assert.equal(qualify(c,{...q,headcount:5000,requirement:"unknown"}).route,"research");
 assert.equal(qualify(c,{...q,offshore:"unknown"}).route,"research");
 assert.equal(qualify(c,{...q,offshore:"no"}).route,"archive");
-assert.equal(qualify(c,{...q,core:"it"}).route,"partner");
+assert.equal(qualify({...c,ind:"it",seg:"STAFFING",oracle:{...c.oracle,segment:"oracleIT",relevance:"netsuite-partner",services:["S22"]}},{...q,core:"it"}).route,"partner");
 assert.equal(qualify(c,{...q,evidence:""}).route,"research");
 assert.equal(qualify(c,{...q,buyer:"unknown"}).quick,false);
 const data=JSON.parse(fs.readFileSync("data/companies.json","utf8"));

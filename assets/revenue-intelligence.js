@@ -41,6 +41,7 @@ function p2Evidence(c){
 function p2Discovery(c){
  const fields=p2Evidence(c),eligible=riEligible(c),leads=[];
  const model=window.ORACLE_INTEL_P2_MODEL?.[c.id];
+ if(c.oracle){const mapped=eligible?oracleDiscoveryLeads(c):[];return {c,eligible,fields,leads:mapped,score:mapped.length*3,model,status:mapped.length?"Oracle discovery hypothesis — demand unconfirmed":"Research only"};}
  if(model)return {c,eligible,fields,leads:eligible&&model.route!=="research-only"?model.discoveryLeads:[],score:eligible&&model.route!=="research-only"?model.discoveryScore:0,model,status:eligible&&model.route!=="research-only"?"Discovery hypothesis — demand unconfirmed":"Research only"};
  if(eligible)for(const [theme,pattern,offer,question] of P2_DISCOVERY){
   const entry=["process","technology","growth","business"].map(k=>[k,fields[k]]).find(([k,v])=>v&&pattern.test(v.value)&&!/^\s*(no |not |unknown)/i.test(v.value));
