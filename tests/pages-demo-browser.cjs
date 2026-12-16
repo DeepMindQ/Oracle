@@ -17,24 +17,30 @@ module.exports=async function pagesDemoJourney(browser){
    });
    try{await page.goto("https://deepmindq.github.io/Oracle/");}catch(e){if(!/ERR_ABORTED|interrupted|cancelled/i.test(String(e)))throw e;}
    await page.waitForURL("**/Oracle/demo.html");
-   await page.getByRole("heading",{name:"Oracle market discovery"}).waitFor();
+   await page.getByRole("heading",{name:"Global Oracle Growth Intelligence"}).waitFor();
+   if(width<700)await page.getByRole("button",{name:"Toggle navigation"}).click();
+   await page.locator('#nav [data-view="discovery"]').click();
+   await page.locator('#viewRoot #pd-q').waitFor();
    assert.equal(await page.locator("#cvGate,#importFile,#sharedSync").count(),0);
    await page.getByRole("button",{name:"Show demo shortlist"}).click();
    assert.equal(await page.locator("#viewRoot article").count(),25);
    await page.locator("#viewRoot article button").first().click();
-   await page.getByRole("button",{name:"Close account"}).waitFor();
+   await page.getByRole("dialog").getByRole("button",{name:"Close",exact:true}).waitFor();
    assert.equal(await page.getByText("Full source record").count(),0);
    assert.equal(await page.getByText("Named Decision Maker:").count(),0);
-   await page.getByRole("button",{name:"Close account"}).click();
+   await page.getByRole("dialog").getByRole("button",{name:"Close",exact:true}).click();
    await page.getByRole("button",{name:"Show all discovery"}).click();
-   await page.getByRole("searchbox",{name:"Search imported accounts"}).fill("Brasforma");
+   await page.locator("#pd-q").fill("Brasforma");
    assert.equal(await page.locator("#viewRoot article").count(),1);
    if(width<700)await page.getByRole("button",{name:"Toggle navigation"}).click();
-   await page.getByRole("button",{name:"Company Universe"}).click();
+   await page.locator('#nav [data-view="direct"]').click();
+   await page.locator('#nav [data-view="direct"][aria-current="page"]').waitFor({state:"attached"});
+   while(await page.locator("#matches [data-more]").count())await page.locator("#matches [data-more]").click();
    assert.equal(await page.locator("#viewRoot article").count(),canonical.length);
    assert.equal(await page.evaluate(()=>window.__demoStorageCalls||0),0);
    assert.deepEqual(violations,[]);
-   assert(requests.includes("data/discovery-stage1.json")&&requests.includes("data/discovery-stage2.json"));
+   assert(requests.includes("assets/pages-market.json"));
+   assert(!requests.some(p=>/^data\/.*\.json$/.test(p)),"Demo must not fetch raw sources");
    console.log("PASS Pages read-only demo "+width+"px: redirect, 25 review candidates, search, detail privacy, canonical universe, no vault or CRM calls/storage");
   }finally{await context.close();}
  }
