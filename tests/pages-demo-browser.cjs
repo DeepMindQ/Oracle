@@ -1,41 +1,53 @@
 const assert=require("node:assert/strict"),fs=require("node:fs"),path=require("node:path");
-module.exports=async function pagesDemoJourney(browser){
+module.exports=async function pagesWorkspaceJourney(browser){
  const root=process.env.GITHUB_WORKSPACE||path.resolve(__dirname,"..");
  const canonical=JSON.parse(fs.readFileSync(path.join(root,"data/companies.json"),"utf8"));
  for(const width of [1440,390]){
   const context=await browser.newContext({viewport:{width,height:900}});
   try{
-   const page=await context.newPage(),requests=[],violations=[];
-   await page.addInitScript(()=>{for(const key of ["getItem","setItem","removeItem","clear"]){const original=Storage.prototype[key];Storage.prototype[key]=function(...args){window.__demoStorageCalls=(window.__demoStorageCalls||0)+1;return original.apply(this,args);};}});
+   const page=await context.newPage(),violations=[],errors=[];
+   page.on("pageerror",e=>errors.push(String(e)));
    await page.route("**/*",async route=>{
     const u=new URL(route.request().url());if(u.hostname!=="deepmindq.github.io")return route.abort();
-    const rel=u.pathname.replace(/^\/Oracle\//,"")||"index.html";requests.push(rel);
-    if(route.request().method()!=="GET"||/contact-vault\.json|\/api\/|\/__auth\//.test(rel)){violations.push(rel);return route.abort();}
+    const rel=u.pathname.replace(/^\/Oracle\//,"")||"index.html";
+    if(route.request().method()!=="GET"||/contact-vault\.json|^api\/|^__auth\//.test(rel)){violations.push(rel);return route.abort();}
     const file=path.resolve(root,rel);
     if(file.startsWith(root+path.sep)&&fs.existsSync(file)&&fs.statSync(file).isFile())return route.fulfill({path:file});
     return route.fulfill({status:404,body:"Not found"});
    });
-   try{await page.goto("https://deepmindq.github.io/Oracle/");}catch(e){if(!/ERR_ABORTED|interrupted|cancelled/i.test(String(e)))throw e;}
-   await page.waitForURL("**/Oracle/demo.html");
-   await page.getByRole("heading",{name:"Oracle market discovery"}).waitFor();
-   assert.equal(await page.locator("#cvGate,#importFile,#sharedSync").count(),0);
-   await page.getByRole("button",{name:"Show demo shortlist"}).click();
-   assert.equal(await page.locator("#viewRoot article").count(),25);
-   await page.locator("#viewRoot article button").first().click();
-   await page.getByRole("button",{name:"Close account"}).waitFor();
-   assert.equal(await page.getByText("Full source record").count(),0);
-   assert.equal(await page.getByText("Named Decision Maker:").count(),0);
-   await page.getByRole("button",{name:"Close account"}).click();
-   await page.getByRole("button",{name:"Show all discovery"}).click();
-   await page.getByRole("searchbox",{name:"Search imported accounts"}).fill("Brasforma");
-   assert.equal(await page.locator("#viewRoot article").count(),1);
-   if(width<700)await page.getByRole("button",{name:"Toggle navigation"}).click();
-   await page.getByRole("button",{name:"Company Universe"}).click();
-   assert.equal(await page.locator("#viewRoot article").count(),canonical.length);
-   assert.equal(await page.evaluate(()=>window.__demoStorageCalls||0),0);
-   assert.deepEqual(violations,[]);
-   assert(requests.includes("data/discovery-stage1.json")&&requests.includes("data/discovery-stage2.json"));
-   console.log("PASS Pages read-only demo "+width+"px: redirect, 25 review candidates, search, detail privacy, canonical universe, no vault or CRM calls/storage");
+   await page.goto("https://deepmindq.github.io/Oracle/");
+   await page.locator("#app").waitFor({state:"visible"});
+   assert(!page.url().includes("demo.html"));
+   assert.equal(await page.locator("#cvGate").isVisible(),false);
+   assert.equal(await page.locator("#sharedSync").isVisible(),false);
+   assert.match(await page.locator("#sharedStatus").textContent(),/Browser-local CRM/);
+   assert.equal(await page.evaluate(()=>S.companies.length),canonical.length);
+   const views=await page.locator("#nav [data-view],#managementNav [data-view]").evaluateAll(ns=>ns.map(n=>n.dataset.view));
+   assert(views.length>=22);
+   for(const view of views){
+    const management=["forecast","executive"].includes(view);
+    const button=page.locator((management?"#managementNav":"#nav")+' [data-view="'+view+'"]');
+    if(width<700&&!management&&!await page.locator("#app").evaluate(el=>el.classList.contains("m-sidebar-open")))await page.locator("#m-menu").click();
+    await button.click();
+    await page.waitForFunction(v=>S.view===v,view);
+    assert((await page.locator("#viewRoot").innerText()).trim().length>0,view);
+    if(view==="research"&&await page.locator("#modalRoot #mClose").isVisible())await page.locator("#modalRoot #mClose").click();
+   }
+   const discovery=page.locator('#nav [data-view="discovery"]');
+   if(width<700&&!await page.locator("#app").evaluate(el=>el.classList.contains("m-sidebar-open")))await page.locator("#m-menu").click();
+   await discovery.click();await page.getByRole("heading",{name:"Oracle market discovery"}).waitFor();
+   await page.getByRole("button",{name:"Show demo shortlist"}).click();assert.equal(await page.locator("#viewRoot article").count(),25);
+   const account=canonical[0];assert(account);
+   await page.locator("#search").fill(account.n);
+   await page.locator('[data-global-open="'+account.id+'"]').click();
+   await page.locator("#drawer.open").waitFor();
+   await page.locator("#drNotes").fill("Oracle local acceptance note");
+   await page.locator("#saveCrm").click();
+   assert.match(await page.evaluate(id=>JSON.stringify(S.state.companies[id]),account.id),/Oracle local acceptance note/);
+   await page.reload();await page.locator("#app").waitFor({state:"visible"});
+   assert.match(await page.evaluate(id=>JSON.stringify(S.state.companies[id]),account.id),/Oracle local acceptance note/);
+   assert.deepEqual(violations,[]);assert.deepEqual(errors,[]);
+   console.log("PASS Pages functional workspace "+width+"px: all modules, discovery, local CRM save/reload, no shared authentication or vault calls");
   }finally{await context.close();}
  }
 };
