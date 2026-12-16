@@ -1,14 +1,34 @@
 {
-  "scope": 10,
+  "scope": 20,
   "asOf": "2026-12-16",
   "definition": "No initial customer records; source evidence required.",
   "accounts": [
+    {
+      "id": "aa-medical",
+      "name": "AA Medical",
+      "industry": "health",
+      "seedSize": "100-500",
+      "companyResearchFields": 6,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
     {
       "id": "adtcs",
       "name": "ADTCS — Advanced Techniques Specialized Company",
       "industry": "it",
       "seedSize": "<100",
       "companyResearchFields": 5,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
+      "id": "anine-bing",
+      "name": "ANINE BING",
+      "industry": "retail",
+      "seedSize": "100-500",
+      "companyResearchFields": 6,
       "legacyContacts": 0,
       "reviewedContacts": 0,
       "status": "partial-evidence"
@@ -64,6 +84,36 @@
       "status": "partial-evidence"
     },
     {
+      "id": "hero-experiences-group",
+      "name": "Hero Experiences Group",
+      "industry": "hospitality",
+      "seedSize": "100-500",
+      "companyResearchFields": 6,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
+      "id": "hh-development",
+      "name": "H&H Development",
+      "industry": "realestate",
+      "seedSize": "500-1000",
+      "companyResearchFields": 6,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
+      "id": "ingenius-prep",
+      "name": "InGenius Prep",
+      "industry": "edu",
+      "seedSize": "100-500",
+      "companyResearchFields": 6,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
       "id": "natures-emporium",
       "name": "Nature’s Emporium",
       "industry": "retail",
@@ -99,6 +149,56 @@
       "industry": "energy",
       "seedSize": "500-1000",
       "companyResearchFields": 6,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
+      "id": "sprinturf",
+      "name": "SPRINTURF",
+      "industry": "industrial",
+      "seedSize": "100-500",
+      "companyResearchFields": 6,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
+      "id": "stellargrade",
+      "name": "StellarGrade",
+      "industry": "it",
+      "seedSize": "<100",
+      "companyResearchFields": 5,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
+      "id": "thermo-design-engineering",
+      "name": "Thermo Design Engineering",
+      "industry": "energy",
+      "seedSize": "500-1000",
+      "companyResearchFields": 6,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
+      "id": "vantheon-technologies",
+      "name": "Vantheon Technologies",
+      "industry": "it",
+      "seedSize": "100-500",
+      "companyResearchFields": 5,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
+      "id": "we-are-outpost",
+      "name": "We Are Outpost, Inc.",
+      "industry": "it",
+      "seedSize": "<100",
+      "companyResearchFields": 5,
       "legacyContacts": 0,
       "reviewedContacts": 0,
       "status": "partial-evidence"

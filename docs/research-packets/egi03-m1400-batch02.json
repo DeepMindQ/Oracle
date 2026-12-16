@@ -1,0 +1,1718 @@
+{
+  "status": "source-recorded discovery; financial and commercial qualification pending",
+  "asOf": "2026-12-16",
+  "batch": {
+    "nonIT": 7,
+    "oracleIT": 3
+  },
+  "candidates": [
+    {
+      "company": {
+        "id": "hh-development",
+        "n": "H&H Development",
+        "ind": "realestate",
+        "sub": "Real estate development, property and facilities management",
+        "seg": "ICP",
+        "city": "Dubai",
+        "size": "500-1000",
+        "hq": "UAE",
+        "conf": "med",
+        "tech": 2,
+        "web": "h-h.ae",
+        "note": "Discovery hypothesis: Meet finance and enterprise applications leadership in Dubai; discuss post-go-live support for tenancy contracts, group consolidation and property-system integrations. Confirm incumbent scope.",
+        "swept": "2026-12-16",
+        "src": "ae07-admission",
+        "oracle": {
+          "market": "UAE",
+          "segment": "nonIT",
+          "headcountMin": 501,
+          "headcountMax": 1000,
+          "relevance": "netsuite-existing",
+          "services": [
+            "S02",
+            "S06",
+            "S08",
+            "S09"
+          ],
+          "offshore": "unknown",
+          "evidence": {
+            "market": {
+              "value": "Dubai, UAE",
+              "source": "https://www.linkedin.com/company/hhdevelopmentllc",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "core": {
+              "value": "Real estate development, property and facilities management",
+              "source": "https://www.h-h.ae/development",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "headcount": {
+              "value": "501–1000 employees; company LinkedIn band, not audited",
+              "source": "https://www.linkedin.com/company/hhdevelopmentllc",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "technology": {
+              "value": "Folio3 documents NetSuite replacing Yardi across eight entities, with Propertese integration and consolidated reporting.",
+              "source": "https://netsuite.folio3.com/success-stories/hh-development/",
+              "date": "2026-12-16",
+              "kind": "Company or implementation partner publication",
+              "dateType": "accessed"
+            },
+            "professionalProfile": {
+              "value": "https://www.linkedin.com/company/hhdevelopmentllc",
+              "source": "https://www.linkedin.com/company/hhdevelopmentllc",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            }
+          },
+          "research": {
+            "website": {
+              "value": "https://h-h.ae",
+              "source": "https://www.h-h.ae/development",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "hq": {
+              "value": "Dubai, UAE",
+              "source": "https://www.linkedin.com/company/hhdevelopmentllc",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "employees": {
+              "value": "501–1000 employees; company LinkedIn band, not audited",
+              "source": "https://www.linkedin.com/company/hhdevelopmentllc",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "businessModel": {
+              "value": "Real estate development, property and facilities management",
+              "source": "https://www.h-h.ae/development",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "oracleProduct": {
+              "value": "Folio3 documents NetSuite replacing Yardi across eight entities, with Propertese integration and consolidated reporting.",
+              "source": "https://netsuite.folio3.com/success-stories/hh-development/",
+              "date": "2026-12-16",
+              "kind": "Company or implementation partner publication",
+              "dateType": "accessed"
+            },
+            "implementationPartner": {
+              "value": "Folio3 — documented implementation relationship; current contract unknown",
+              "source": "https://netsuite.folio3.com/success-stories/hh-development/",
+              "date": "2026-12-16",
+              "kind": "Implementation partner case study",
+              "dateType": "accessed"
+            }
+          }
+        }
+      },
+      "evidence": {
+        "route": "direct-discovery",
+        "ownership": "unknown",
+        "offshore": "unknown",
+        "headcount": null,
+        "eligibility": "unconfirmed",
+        "identitySource": "https://www.h-h.ae/development",
+        "marketSource": "https://www.linkedin.com/company/hhdevelopmentllc",
+        "relevanceSource": "https://netsuite.folio3.com/success-stories/hh-development/",
+        "identity": "H&H Development",
+        "marketPresence": "Dubai, UAE",
+        "commercialRationale": "Meet finance and enterprise applications leadership in Dubai; discuss post-go-live support for tenancy contracts, group consolidation and property-system integrations. Confirm incumbent scope.",
+        "limitations": "Workforce band is source-reported. Revenue, current contract, customer demand, decision authority, budget and offshore subcontracting acceptance are unconfirmed. Case study or practice announcement establishes documented Oracle relevance, not current buying intent.",
+        "observed": "2026-12-16",
+        "admittedId": "hh-development"
+      },
+      "fields": {
+        "overview": {
+          "value": "H&H Development — Real estate development, property and facilities management",
+          "source": "https://www.h-h.ae/development",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "business": {
+          "value": "Real estate development, property and facilities management",
+          "source": "https://www.h-h.ae/development",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "locations": {
+          "value": "Dubai, UAE",
+          "source": "https://www.linkedin.com/company/hhdevelopmentllc",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "headcount": {
+          "value": "501–1000 employees; company LinkedIn band, not audited",
+          "source": "https://www.linkedin.com/company/hhdevelopmentllc",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "technology": {
+          "value": "Folio3 documents NetSuite replacing Yardi across eight entities, with Propertese integration and consolidated reporting.",
+          "source": "https://netsuite.folio3.com/success-stories/hh-development/",
+          "date": "2026-12-16",
+          "kind": "Company or implementation partner publication",
+          "dateType": "accessed"
+        },
+        "vendors": {
+          "value": "Folio3 — documented implementation relationship; current contract unknown",
+          "source": "https://netsuite.folio3.com/success-stories/hh-development/",
+          "date": "2026-12-16",
+          "kind": "Implementation partner case study",
+          "dateType": "accessed"
+        }
+      }
+    },
+    {
+      "company": {
+        "id": "hero-experiences-group",
+        "n": "Hero Experiences Group",
+        "ind": "hospitality",
+        "sub": "Tourism experiences and adventure hospitality in UAE and Saudi Arabia",
+        "seg": "ICP",
+        "city": "Dubai",
+        "size": "100-500",
+        "hq": "UAE",
+        "conf": "med",
+        "tech": 2,
+        "web": "hero-experiences.com",
+        "note": "Discovery hypothesis: Request Dubai finance discovery meeting about supporting subsidiary reporting, booking-to-finance integration and saved-search improvements. Validate current requirements.",
+        "swept": "2026-12-16",
+        "src": "ae07-admission",
+        "oracle": {
+          "market": "UAE",
+          "segment": "nonIT",
+          "headcountMin": 201,
+          "headcountMax": 500,
+          "relevance": "netsuite-existing",
+          "services": [
+            "S02",
+            "S05",
+            "S06",
+            "S09"
+          ],
+          "offshore": "unknown",
+          "evidence": {
+            "market": {
+              "value": "Dubai, UAE",
+              "source": "https://www.linkedin.com/company/hero-experiences-group-of-companies",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "core": {
+              "value": "Tourism experiences and adventure hospitality in UAE and Saudi Arabia",
+              "source": "https://www.hero-experiences.com/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "headcount": {
+              "value": "201–500 employees; company LinkedIn band, not audited",
+              "source": "https://www.linkedin.com/company/hero-experiences-group-of-companies",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "technology": {
+              "value": "Folio3 documents implementing NetSuite for group subsidiaries, financial accounting, purchasing, saved searches and reporting.",
+              "source": "https://netsuite.folio3.com/success-stories/hero-experiences-group/",
+              "date": "2026-12-16",
+              "kind": "Company or implementation partner publication",
+              "dateType": "accessed"
+            },
+            "professionalProfile": {
+              "value": "https://www.linkedin.com/company/hero-experiences-group-of-companies",
+              "source": "https://www.linkedin.com/company/hero-experiences-group-of-companies",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            }
+          },
+          "research": {
+            "website": {
+              "value": "https://hero-experiences.com",
+              "source": "https://www.hero-experiences.com/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "hq": {
+              "value": "Dubai, UAE",
+              "source": "https://www.linkedin.com/company/hero-experiences-group-of-companies",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "employees": {
+              "value": "201–500 employees; company LinkedIn band, not audited",
+              "source": "https://www.linkedin.com/company/hero-experiences-group-of-companies",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "businessModel": {
+              "value": "Tourism experiences and adventure hospitality in UAE and Saudi Arabia",
+              "source": "https://www.hero-experiences.com/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "oracleProduct": {
+              "value": "Folio3 documents implementing NetSuite for group subsidiaries, financial accounting, purchasing, saved searches and reporting.",
+              "source": "https://netsuite.folio3.com/success-stories/hero-experiences-group/",
+              "date": "2026-12-16",
+              "kind": "Company or implementation partner publication",
+              "dateType": "accessed"
+            },
+            "implementationPartner": {
+              "value": "Folio3 — documented implementation relationship; current contract unknown",
+              "source": "https://netsuite.folio3.com/success-stories/hero-experiences-group/",
+              "date": "2026-12-16",
+              "kind": "Implementation partner case study",
+              "dateType": "accessed"
+            }
+          }
+        }
+      },
+      "evidence": {
+        "route": "direct-discovery",
+        "ownership": "unknown",
+        "offshore": "unknown",
+        "headcount": null,
+        "eligibility": "unconfirmed",
+        "identitySource": "https://www.hero-experiences.com/",
+        "marketSource": "https://www.linkedin.com/company/hero-experiences-group-of-companies",
+        "relevanceSource": "https://netsuite.folio3.com/success-stories/hero-experiences-group/",
+        "identity": "Hero Experiences Group",
+        "marketPresence": "Dubai, UAE",
+        "commercialRationale": "Request Dubai finance discovery meeting about supporting subsidiary reporting, booking-to-finance integration and saved-search improvements. Validate current requirements.",
+        "limitations": "Workforce band is source-reported. Revenue, current contract, customer demand, decision authority, budget and offshore subcontracting acceptance are unconfirmed. Case study or practice announcement establishes documented Oracle relevance, not current buying intent.",
+        "observed": "2026-12-16",
+        "admittedId": "hero-experiences-group"
+      },
+      "fields": {
+        "overview": {
+          "value": "Hero Experiences Group — Tourism experiences and adventure hospitality in UAE and Saudi Arabia",
+          "source": "https://www.hero-experiences.com/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "business": {
+          "value": "Tourism experiences and adventure hospitality in UAE and Saudi Arabia",
+          "source": "https://www.hero-experiences.com/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "locations": {
+          "value": "Dubai, UAE",
+          "source": "https://www.linkedin.com/company/hero-experiences-group-of-companies",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "headcount": {
+          "value": "201–500 employees; company LinkedIn band, not audited",
+          "source": "https://www.linkedin.com/company/hero-experiences-group-of-companies",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "technology": {
+          "value": "Folio3 documents implementing NetSuite for group subsidiaries, financial accounting, purchasing, saved searches and reporting.",
+          "source": "https://netsuite.folio3.com/success-stories/hero-experiences-group/",
+          "date": "2026-12-16",
+          "kind": "Company or implementation partner publication",
+          "dateType": "accessed"
+        },
+        "vendors": {
+          "value": "Folio3 — documented implementation relationship; current contract unknown",
+          "source": "https://netsuite.folio3.com/success-stories/hero-experiences-group/",
+          "date": "2026-12-16",
+          "kind": "Implementation partner case study",
+          "dateType": "accessed"
+        }
+      }
+    },
+    {
+      "company": {
+        "id": "thermo-design-engineering",
+        "n": "Thermo Design Engineering",
+        "ind": "energy",
+        "sub": "Engineering, fabrication and construction of energy processing facilities",
+        "seg": "ICP",
+        "city": "Edmonton",
+        "size": "500-1000",
+        "hq": "Canada",
+        "conf": "med",
+        "tech": 2,
+        "web": "thermodesign.com",
+        "note": "Discovery hypothesis: Use Dubai operation as a possible introduction to Edmonton finance and ERP ownership. Explore WIP, engineering project reporting and cross-border consolidation support; incumbent contract and local access unknown.",
+        "swept": "2026-12-16",
+        "src": "ae07-admission",
+        "oracle": {
+          "market": "Canada",
+          "segment": "nonIT",
+          "headcountMin": 501,
+          "headcountMax": 1000,
+          "relevance": "netsuite-existing",
+          "services": [
+            "S02",
+            "S04",
+            "S06",
+            "S08",
+            "S09"
+          ],
+          "offshore": "unknown",
+          "evidence": {
+            "market": {
+              "value": "Edmonton, Canada",
+              "source": "https://www.linkedin.com/company/thermodesign-engineering-ltd",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "core": {
+              "value": "Engineering, fabrication and construction of energy processing facilities",
+              "source": "https://thermodesign.com/en/about/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "headcount": {
+              "value": "501–1000 employees; company LinkedIn band, not audited",
+              "source": "https://www.linkedin.com/company/thermodesign-engineering-ltd",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "technology": {
+              "value": "Appficiency documents consolidating Canadian, Dubai, Bahrain and Cyprus subsidiaries into NetSuite. LinkedIn reports 501–1,000 employees; case study reports an earlier 201–500 range.",
+              "source": "https://appficiency.com/case-study/thermo-design-engineering/",
+              "date": "2026-12-16",
+              "kind": "Company or implementation partner publication",
+              "dateType": "accessed"
+            },
+            "professionalProfile": {
+              "value": "https://www.linkedin.com/company/thermodesign-engineering-ltd",
+              "source": "https://www.linkedin.com/company/thermodesign-engineering-ltd",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            }
+          },
+          "research": {
+            "website": {
+              "value": "https://thermodesign.com",
+              "source": "https://thermodesign.com/en/about/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "hq": {
+              "value": "Edmonton, Canada",
+              "source": "https://www.linkedin.com/company/thermodesign-engineering-ltd",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "employees": {
+              "value": "501–1000 employees; company LinkedIn band, not audited",
+              "source": "https://www.linkedin.com/company/thermodesign-engineering-ltd",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "businessModel": {
+              "value": "Engineering, fabrication and construction of energy processing facilities",
+              "source": "https://thermodesign.com/en/about/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "oracleProduct": {
+              "value": "Appficiency documents consolidating Canadian, Dubai, Bahrain and Cyprus subsidiaries into NetSuite. LinkedIn reports 501–1,000 employees; case study reports an earlier 201–500 range.",
+              "source": "https://appficiency.com/case-study/thermo-design-engineering/",
+              "date": "2026-12-16",
+              "kind": "Company or implementation partner publication",
+              "dateType": "accessed"
+            },
+            "implementationPartner": {
+              "value": "Appficiency — documented implementation relationship; current contract unknown",
+              "source": "https://appficiency.com/case-study/thermo-design-engineering/",
+              "date": "2026-12-16",
+              "kind": "Implementation partner case study",
+              "dateType": "accessed"
+            }
+          }
+        }
+      },
+      "evidence": {
+        "route": "direct-discovery",
+        "ownership": "unknown",
+        "offshore": "unknown",
+        "headcount": null,
+        "eligibility": "unconfirmed",
+        "identitySource": "https://thermodesign.com/en/about/",
+        "marketSource": "https://www.linkedin.com/company/thermodesign-engineering-ltd",
+        "relevanceSource": "https://appficiency.com/case-study/thermo-design-engineering/",
+        "identity": "Thermo Design Engineering",
+        "marketPresence": "Edmonton, Canada",
+        "commercialRationale": "Use Dubai operation as a possible introduction to Edmonton finance and ERP ownership. Explore WIP, engineering project reporting and cross-border consolidation support; incumbent contract and local access unknown.",
+        "limitations": "Workforce band is source-reported. Revenue, current contract, customer demand, decision authority, budget and offshore subcontracting acceptance are unconfirmed. Case study or practice announcement establishes documented Oracle relevance, not current buying intent.",
+        "observed": "2026-12-16",
+        "admittedId": "thermo-design-engineering"
+      },
+      "fields": {
+        "overview": {
+          "value": "Thermo Design Engineering — Engineering, fabrication and construction of energy processing facilities",
+          "source": "https://thermodesign.com/en/about/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "business": {
+          "value": "Engineering, fabrication and construction of energy processing facilities",
+          "source": "https://thermodesign.com/en/about/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "locations": {
+          "value": "Edmonton, Canada",
+          "source": "https://www.linkedin.com/company/thermodesign-engineering-ltd",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "headcount": {
+          "value": "501–1000 employees; company LinkedIn band, not audited",
+          "source": "https://www.linkedin.com/company/thermodesign-engineering-ltd",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "technology": {
+          "value": "Appficiency documents consolidating Canadian, Dubai, Bahrain and Cyprus subsidiaries into NetSuite. LinkedIn reports 501–1,000 employees; case study reports an earlier 201–500 range.",
+          "source": "https://appficiency.com/case-study/thermo-design-engineering/",
+          "date": "2026-12-16",
+          "kind": "Company or implementation partner publication",
+          "dateType": "accessed"
+        },
+        "vendors": {
+          "value": "Appficiency — documented implementation relationship; current contract unknown",
+          "source": "https://appficiency.com/case-study/thermo-design-engineering/",
+          "date": "2026-12-16",
+          "kind": "Implementation partner case study",
+          "dateType": "accessed"
+        }
+      }
+    },
+    {
+      "company": {
+        "id": "sprinturf",
+        "n": "SPRINTURF",
+        "ind": "industrial",
+        "sub": "Synthetic turf manufacturing, field design and installation",
+        "seg": "ICP",
+        "city": "Daniel Island",
+        "size": "100-500",
+        "hq": "USA",
+        "conf": "med",
+        "tech": 2,
+        "web": "sprinturf.com",
+        "note": "Discovery hypothesis: Approach manufacturing ERP and finance owners with a scoped production costing, workflow and reporting support review. Confirm active environment and backlog.",
+        "swept": "2026-12-16",
+        "src": "ae07-admission",
+        "oracle": {
+          "market": "USA",
+          "segment": "nonIT",
+          "headcountMin": 201,
+          "headcountMax": 500,
+          "relevance": "netsuite-existing",
+          "services": [
+            "S02",
+            "S04",
+            "S05",
+            "S09"
+          ],
+          "offshore": "unknown",
+          "evidence": {
+            "market": {
+              "value": "Daniel Island, USA",
+              "source": "https://www.linkedin.com/company/sprinturf/",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "core": {
+              "value": "Synthetic turf manufacturing, field design and installation",
+              "source": "https://www.sprinturf.com/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "headcount": {
+              "value": "201–500 employees; company LinkedIn band, not audited",
+              "source": "https://www.linkedin.com/company/sprinturf/",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "technology": {
+              "value": "Folio3 documents SuiteSuccess Manufacturing Premium implementation and customisations.",
+              "source": "https://netsuite.folio3.com/success-stories/sprinturf/",
+              "date": "2026-12-16",
+              "kind": "Company or implementation partner publication",
+              "dateType": "accessed"
+            },
+            "professionalProfile": {
+              "value": "https://www.linkedin.com/company/sprinturf/",
+              "source": "https://www.linkedin.com/company/sprinturf/",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            }
+          },
+          "research": {
+            "website": {
+              "value": "https://sprinturf.com",
+              "source": "https://www.sprinturf.com/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "hq": {
+              "value": "Daniel Island, USA",
+              "source": "https://www.linkedin.com/company/sprinturf/",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "employees": {
+              "value": "201–500 employees; company LinkedIn band, not audited",
+              "source": "https://www.linkedin.com/company/sprinturf/",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "businessModel": {
+              "value": "Synthetic turf manufacturing, field design and installation",
+              "source": "https://www.sprinturf.com/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "oracleProduct": {
+              "value": "Folio3 documents SuiteSuccess Manufacturing Premium implementation and customisations.",
+              "source": "https://netsuite.folio3.com/success-stories/sprinturf/",
+              "date": "2026-12-16",
+              "kind": "Company or implementation partner publication",
+              "dateType": "accessed"
+            },
+            "implementationPartner": {
+              "value": "Folio3 — documented implementation relationship; current contract unknown",
+              "source": "https://netsuite.folio3.com/success-stories/sprinturf/",
+              "date": "2026-12-16",
+              "kind": "Implementation partner case study",
+              "dateType": "accessed"
+            }
+          }
+        }
+      },
+      "evidence": {
+        "route": "direct-discovery",
+        "ownership": "unknown",
+        "offshore": "unknown",
+        "headcount": null,
+        "eligibility": "unconfirmed",
+        "identitySource": "https://www.sprinturf.com/",
+        "marketSource": "https://www.linkedin.com/company/sprinturf/",
+        "relevanceSource": "https://netsuite.folio3.com/success-stories/sprinturf/",
+        "identity": "SPRINTURF",
+        "marketPresence": "Daniel Island, USA",
+        "commercialRationale": "Approach manufacturing ERP and finance owners with a scoped production costing, workflow and reporting support review. Confirm active environment and backlog.",
+        "limitations": "Workforce band is source-reported. Revenue, current contract, customer demand, decision authority, budget and offshore subcontracting acceptance are unconfirmed. Case study or practice announcement establishes documented Oracle relevance, not current buying intent.",
+        "observed": "2026-12-16",
+        "admittedId": "sprinturf"
+      },
+      "fields": {
+        "overview": {
+          "value": "SPRINTURF — Synthetic turf manufacturing, field design and installation",
+          "source": "https://www.sprinturf.com/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "business": {
+          "value": "Synthetic turf manufacturing, field design and installation",
+          "source": "https://www.sprinturf.com/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "locations": {
+          "value": "Daniel Island, USA",
+          "source": "https://www.linkedin.com/company/sprinturf/",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "headcount": {
+          "value": "201–500 employees; company LinkedIn band, not audited",
+          "source": "https://www.linkedin.com/company/sprinturf/",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "technology": {
+          "value": "Folio3 documents SuiteSuccess Manufacturing Premium implementation and customisations.",
+          "source": "https://netsuite.folio3.com/success-stories/sprinturf/",
+          "date": "2026-12-16",
+          "kind": "Company or implementation partner publication",
+          "dateType": "accessed"
+        },
+        "vendors": {
+          "value": "Folio3 — documented implementation relationship; current contract unknown",
+          "source": "https://netsuite.folio3.com/success-stories/sprinturf/",
+          "date": "2026-12-16",
+          "kind": "Implementation partner case study",
+          "dateType": "accessed"
+        }
+      }
+    },
+    {
+      "company": {
+        "id": "anine-bing",
+        "n": "ANINE BING",
+        "ind": "retail",
+        "sub": "International apparel, footwear and accessories retailer",
+        "seg": "ICP",
+        "city": "Los Angeles",
+        "size": "100-500",
+        "hq": "USA",
+        "conf": "med",
+        "tech": 2,
+        "web": "aninebing.com",
+        "note": "Discovery hypothesis: Offer a targeted discussion on wholesale order reconciliation, JOOR connector support and multi-currency reporting with finance and applications leadership. Confirm scope and vendor boundaries.",
+        "swept": "2026-12-16",
+        "src": "ae07-admission",
+        "oracle": {
+          "market": "USA",
+          "segment": "nonIT",
+          "headcountMin": 201,
+          "headcountMax": 500,
+          "relevance": "netsuite-existing",
+          "services": [
+            "S02",
+            "S04",
+            "S06",
+            "S09"
+          ],
+          "offshore": "unknown",
+          "evidence": {
+            "market": {
+              "value": "Los Angeles, USA",
+              "source": "https://www.linkedin.com/company/aninebing",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "core": {
+              "value": "International apparel, footwear and accessories retailer",
+              "source": "https://www.aninebing.com/en-tv/policies/privacy-policy",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "headcount": {
+              "value": "201–500 employees; company LinkedIn band, not audited",
+              "source": "https://www.linkedin.com/company/aninebing",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "technology": {
+              "value": "Folio3 describes integrating JOOR wholesale accounts with the existing NetSuite ERP. LinkedIn identifies Los Angeles and Paris headquarters and a team exceeding 250.",
+              "source": "https://netsuite.folio3.com/success-stories/anine-bing-netsuite-joor-success-story/",
+              "date": "2026-12-16",
+              "kind": "Company or implementation partner publication",
+              "dateType": "accessed"
+            },
+            "professionalProfile": {
+              "value": "https://www.linkedin.com/company/aninebing",
+              "source": "https://www.linkedin.com/company/aninebing",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            }
+          },
+          "research": {
+            "website": {
+              "value": "https://aninebing.com",
+              "source": "https://www.aninebing.com/en-tv/policies/privacy-policy",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "hq": {
+              "value": "Los Angeles, USA",
+              "source": "https://www.linkedin.com/company/aninebing",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "employees": {
+              "value": "201–500 employees; company LinkedIn band, not audited",
+              "source": "https://www.linkedin.com/company/aninebing",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "businessModel": {
+              "value": "International apparel, footwear and accessories retailer",
+              "source": "https://www.aninebing.com/en-tv/policies/privacy-policy",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "oracleProduct": {
+              "value": "Folio3 describes integrating JOOR wholesale accounts with the existing NetSuite ERP. LinkedIn identifies Los Angeles and Paris headquarters and a team exceeding 250.",
+              "source": "https://netsuite.folio3.com/success-stories/anine-bing-netsuite-joor-success-story/",
+              "date": "2026-12-16",
+              "kind": "Company or implementation partner publication",
+              "dateType": "accessed"
+            },
+            "implementationPartner": {
+              "value": "Folio3 — documented implementation relationship; current contract unknown",
+              "source": "https://netsuite.folio3.com/success-stories/anine-bing-netsuite-joor-success-story/",
+              "date": "2026-12-16",
+              "kind": "Implementation partner case study",
+              "dateType": "accessed"
+            }
+          }
+        }
+      },
+      "evidence": {
+        "route": "direct-discovery",
+        "ownership": "unknown",
+        "offshore": "unknown",
+        "headcount": null,
+        "eligibility": "unconfirmed",
+        "identitySource": "https://www.aninebing.com/en-tv/policies/privacy-policy",
+        "marketSource": "https://www.linkedin.com/company/aninebing",
+        "relevanceSource": "https://netsuite.folio3.com/success-stories/anine-bing-netsuite-joor-success-story/",
+        "identity": "ANINE BING",
+        "marketPresence": "Los Angeles, USA",
+        "commercialRationale": "Offer a targeted discussion on wholesale order reconciliation, JOOR connector support and multi-currency reporting with finance and applications leadership. Confirm scope and vendor boundaries.",
+        "limitations": "Workforce band is source-reported. Revenue, current contract, customer demand, decision authority, budget and offshore subcontracting acceptance are unconfirmed. Case study or practice announcement establishes documented Oracle relevance, not current buying intent.",
+        "observed": "2026-12-16",
+        "admittedId": "anine-bing"
+      },
+      "fields": {
+        "overview": {
+          "value": "ANINE BING — International apparel, footwear and accessories retailer",
+          "source": "https://www.aninebing.com/en-tv/policies/privacy-policy",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "business": {
+          "value": "International apparel, footwear and accessories retailer",
+          "source": "https://www.aninebing.com/en-tv/policies/privacy-policy",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "locations": {
+          "value": "Los Angeles, USA",
+          "source": "https://www.linkedin.com/company/aninebing",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "headcount": {
+          "value": "201–500 employees; company LinkedIn band, not audited",
+          "source": "https://www.linkedin.com/company/aninebing",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "technology": {
+          "value": "Folio3 describes integrating JOOR wholesale accounts with the existing NetSuite ERP. LinkedIn identifies Los Angeles and Paris headquarters and a team exceeding 250.",
+          "source": "https://netsuite.folio3.com/success-stories/anine-bing-netsuite-joor-success-story/",
+          "date": "2026-12-16",
+          "kind": "Company or implementation partner publication",
+          "dateType": "accessed"
+        },
+        "vendors": {
+          "value": "Folio3 — documented implementation relationship; current contract unknown",
+          "source": "https://netsuite.folio3.com/success-stories/anine-bing-netsuite-joor-success-story/",
+          "date": "2026-12-16",
+          "kind": "Implementation partner case study",
+          "dateType": "accessed"
+        }
+      }
+    },
+    {
+      "company": {
+        "id": "aa-medical",
+        "n": "AA Medical",
+        "ind": "health",
+        "sub": "Distribution and resale of surgical and medical equipment",
+        "seg": "ICP",
+        "city": "Mokena",
+        "size": "100-500",
+        "hq": "USA",
+        "conf": "med",
+        "tech": 2,
+        "web": "aamedicalstore.com",
+        "note": "Discovery hypothesis: Explore catalogue, marketplace and inventory reconciliation with ERP and finance leadership. Focus on nonclinical operational data and verify compliance boundaries.",
+        "swept": "2026-12-16",
+        "src": "ae07-admission",
+        "oracle": {
+          "market": "USA",
+          "segment": "nonIT",
+          "headcountMin": 201,
+          "headcountMax": 500,
+          "relevance": "netsuite-existing",
+          "services": [
+            "S02",
+            "S04",
+            "S06",
+            "S09"
+          ],
+          "offshore": "unknown",
+          "evidence": {
+            "market": {
+              "value": "Mokena, USA",
+              "source": "https://www.linkedin.com/company/the-aa-medical",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "core": {
+              "value": "Distribution and resale of surgical and medical equipment",
+              "source": "https://www.aamedicalstore.com/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "headcount": {
+              "value": "201–500 employees; company LinkedIn band, not audited",
+              "source": "https://www.linkedin.com/company/the-aa-medical",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "technology": {
+              "value": "Folio3 documents integrating AA Medical eBay merchant account with its NetSuite ERP. Company storefront confirms medical equipment business despite LinkedIn industry taxonomy of software development.",
+              "source": "https://netsuite.folio3.com/success-stories/aa-medical/",
+              "date": "2026-12-16",
+              "kind": "Company or implementation partner publication",
+              "dateType": "accessed"
+            },
+            "professionalProfile": {
+              "value": "https://www.linkedin.com/company/the-aa-medical",
+              "source": "https://www.linkedin.com/company/the-aa-medical",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            }
+          },
+          "research": {
+            "website": {
+              "value": "https://aamedicalstore.com",
+              "source": "https://www.aamedicalstore.com/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "hq": {
+              "value": "Mokena, USA",
+              "source": "https://www.linkedin.com/company/the-aa-medical",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "employees": {
+              "value": "201–500 employees; company LinkedIn band, not audited",
+              "source": "https://www.linkedin.com/company/the-aa-medical",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "businessModel": {
+              "value": "Distribution and resale of surgical and medical equipment",
+              "source": "https://www.aamedicalstore.com/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "oracleProduct": {
+              "value": "Folio3 documents integrating AA Medical eBay merchant account with its NetSuite ERP. Company storefront confirms medical equipment business despite LinkedIn industry taxonomy of software development.",
+              "source": "https://netsuite.folio3.com/success-stories/aa-medical/",
+              "date": "2026-12-16",
+              "kind": "Company or implementation partner publication",
+              "dateType": "accessed"
+            },
+            "implementationPartner": {
+              "value": "Folio3 — documented implementation relationship; current contract unknown",
+              "source": "https://netsuite.folio3.com/success-stories/aa-medical/",
+              "date": "2026-12-16",
+              "kind": "Implementation partner case study",
+              "dateType": "accessed"
+            }
+          }
+        }
+      },
+      "evidence": {
+        "route": "direct-discovery",
+        "ownership": "unknown",
+        "offshore": "unknown",
+        "headcount": null,
+        "eligibility": "unconfirmed",
+        "identitySource": "https://www.aamedicalstore.com/",
+        "marketSource": "https://www.linkedin.com/company/the-aa-medical",
+        "relevanceSource": "https://netsuite.folio3.com/success-stories/aa-medical/",
+        "identity": "AA Medical",
+        "marketPresence": "Mokena, USA",
+        "commercialRationale": "Explore catalogue, marketplace and inventory reconciliation with ERP and finance leadership. Focus on nonclinical operational data and verify compliance boundaries.",
+        "limitations": "Workforce band is source-reported. Revenue, current contract, customer demand, decision authority, budget and offshore subcontracting acceptance are unconfirmed. Case study or practice announcement establishes documented Oracle relevance, not current buying intent.",
+        "observed": "2026-12-16",
+        "admittedId": "aa-medical"
+      },
+      "fields": {
+        "overview": {
+          "value": "AA Medical — Distribution and resale of surgical and medical equipment",
+          "source": "https://www.aamedicalstore.com/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "business": {
+          "value": "Distribution and resale of surgical and medical equipment",
+          "source": "https://www.aamedicalstore.com/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "locations": {
+          "value": "Mokena, USA",
+          "source": "https://www.linkedin.com/company/the-aa-medical",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "headcount": {
+          "value": "201–500 employees; company LinkedIn band, not audited",
+          "source": "https://www.linkedin.com/company/the-aa-medical",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "technology": {
+          "value": "Folio3 documents integrating AA Medical eBay merchant account with its NetSuite ERP. Company storefront confirms medical equipment business despite LinkedIn industry taxonomy of software development.",
+          "source": "https://netsuite.folio3.com/success-stories/aa-medical/",
+          "date": "2026-12-16",
+          "kind": "Company or implementation partner publication",
+          "dateType": "accessed"
+        },
+        "vendors": {
+          "value": "Folio3 — documented implementation relationship; current contract unknown",
+          "source": "https://netsuite.folio3.com/success-stories/aa-medical/",
+          "date": "2026-12-16",
+          "kind": "Implementation partner case study",
+          "dateType": "accessed"
+        }
+      }
+    },
+    {
+      "company": {
+        "id": "ingenius-prep",
+        "n": "InGenius Prep",
+        "ind": "edu",
+        "sub": "Education admissions counselling and student advisory services",
+        "seg": "ICP",
+        "city": "New Haven",
+        "size": "100-500",
+        "hq": "USA",
+        "conf": "med",
+        "tech": 2,
+        "web": "ingeniusprep.com",
+        "note": "Discovery hypothesis: Discuss CRM-to-finance integration upkeep and revenue-recognition reporting with finance and ERP ownership; confirm privacy, current partner and support scope.",
+        "swept": "2026-12-16",
+        "src": "ae07-admission",
+        "oracle": {
+          "market": "USA",
+          "segment": "nonIT",
+          "headcountMin": 201,
+          "headcountMax": 500,
+          "relevance": "netsuite-existing",
+          "services": [
+            "S02",
+            "S06",
+            "S08",
+            "S09"
+          ],
+          "offshore": "unknown",
+          "evidence": {
+            "market": {
+              "value": "New Haven, USA",
+              "source": "https://www.linkedin.com/company/ingenius-prep",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "core": {
+              "value": "Education admissions counselling and student advisory services",
+              "source": "https://ingeniusprep.com/our-approach/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "headcount": {
+              "value": "201–500 employees; company LinkedIn band, not audited",
+              "source": "https://www.linkedin.com/company/ingenius-prep",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "technology": {
+              "value": "Folio3 documents NetSuite SuiteSuccess Financials, OneWorld, custom HubSpot integration and automated revenue recognition.",
+              "source": "https://netsuite.folio3.com/success-stories/ingenius-prep-implementation/",
+              "date": "2026-12-16",
+              "kind": "Company or implementation partner publication",
+              "dateType": "accessed"
+            },
+            "professionalProfile": {
+              "value": "https://www.linkedin.com/company/ingenius-prep",
+              "source": "https://www.linkedin.com/company/ingenius-prep",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            }
+          },
+          "research": {
+            "website": {
+              "value": "https://ingeniusprep.com",
+              "source": "https://ingeniusprep.com/our-approach/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "hq": {
+              "value": "New Haven, USA",
+              "source": "https://www.linkedin.com/company/ingenius-prep",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "employees": {
+              "value": "201–500 employees; company LinkedIn band, not audited",
+              "source": "https://www.linkedin.com/company/ingenius-prep",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "businessModel": {
+              "value": "Education admissions counselling and student advisory services",
+              "source": "https://ingeniusprep.com/our-approach/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "oracleProduct": {
+              "value": "Folio3 documents NetSuite SuiteSuccess Financials, OneWorld, custom HubSpot integration and automated revenue recognition.",
+              "source": "https://netsuite.folio3.com/success-stories/ingenius-prep-implementation/",
+              "date": "2026-12-16",
+              "kind": "Company or implementation partner publication",
+              "dateType": "accessed"
+            },
+            "implementationPartner": {
+              "value": "Folio3 — documented implementation relationship; current contract unknown",
+              "source": "https://netsuite.folio3.com/success-stories/ingenius-prep-implementation/",
+              "date": "2026-12-16",
+              "kind": "Implementation partner case study",
+              "dateType": "accessed"
+            }
+          }
+        }
+      },
+      "evidence": {
+        "route": "direct-discovery",
+        "ownership": "unknown",
+        "offshore": "unknown",
+        "headcount": null,
+        "eligibility": "unconfirmed",
+        "identitySource": "https://ingeniusprep.com/our-approach/",
+        "marketSource": "https://www.linkedin.com/company/ingenius-prep",
+        "relevanceSource": "https://netsuite.folio3.com/success-stories/ingenius-prep-implementation/",
+        "identity": "InGenius Prep",
+        "marketPresence": "New Haven, USA",
+        "commercialRationale": "Discuss CRM-to-finance integration upkeep and revenue-recognition reporting with finance and ERP ownership; confirm privacy, current partner and support scope.",
+        "limitations": "Workforce band is source-reported. Revenue, current contract, customer demand, decision authority, budget and offshore subcontracting acceptance are unconfirmed. Case study or practice announcement establishes documented Oracle relevance, not current buying intent.",
+        "observed": "2026-12-16",
+        "admittedId": "ingenius-prep"
+      },
+      "fields": {
+        "overview": {
+          "value": "InGenius Prep — Education admissions counselling and student advisory services",
+          "source": "https://ingeniusprep.com/our-approach/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "business": {
+          "value": "Education admissions counselling and student advisory services",
+          "source": "https://ingeniusprep.com/our-approach/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "locations": {
+          "value": "New Haven, USA",
+          "source": "https://www.linkedin.com/company/ingenius-prep",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "headcount": {
+          "value": "201–500 employees; company LinkedIn band, not audited",
+          "source": "https://www.linkedin.com/company/ingenius-prep",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "technology": {
+          "value": "Folio3 documents NetSuite SuiteSuccess Financials, OneWorld, custom HubSpot integration and automated revenue recognition.",
+          "source": "https://netsuite.folio3.com/success-stories/ingenius-prep-implementation/",
+          "date": "2026-12-16",
+          "kind": "Company or implementation partner publication",
+          "dateType": "accessed"
+        },
+        "vendors": {
+          "value": "Folio3 — documented implementation relationship; current contract unknown",
+          "source": "https://netsuite.folio3.com/success-stories/ingenius-prep-implementation/",
+          "date": "2026-12-16",
+          "kind": "Implementation partner case study",
+          "dateType": "accessed"
+        }
+      }
+    },
+    {
+      "company": {
+        "id": "vantheon-technologies",
+        "n": "Vantheon Technologies",
+        "ind": "it",
+        "sub": "NetSuite implementation, customisation and integration consultancy with vertical SuiteApps",
+        "seg": "STAFFING",
+        "city": "Dubai",
+        "size": "100-500",
+        "hq": "UAE",
+        "conf": "med",
+        "tech": 2,
+        "web": "vantheon.com",
+        "note": "Discovery hypothesis: Seek a Dubai practice-leader meeting on specialist overflow and complex integration work. Its existing Mangaluru team reduces the generic offshore staffing proposition; offer complementary skills only.",
+        "swept": "2026-12-16",
+        "src": "ae07-admission",
+        "oracle": {
+          "market": "UAE",
+          "segment": "oracleIT",
+          "headcountMin": 51,
+          "headcountMax": 200,
+          "relevance": "netsuite-partner",
+          "services": [
+            "S22",
+            "S23",
+            "S25"
+          ],
+          "offshore": "unknown",
+          "evidence": {
+            "market": {
+              "value": "Dubai, UAE",
+              "source": "https://www.linkedin.com/company/vantheon-technologies/",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "core": {
+              "value": "NetSuite implementation, customisation and integration consultancy with vertical SuiteApps",
+              "source": "https://vantheon.com/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "headcount": {
+              "value": "51–200 employees; company LinkedIn band, not audited",
+              "source": "https://www.linkedin.com/company/vantheon-technologies/",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "technology": {
+              "value": "Company LinkedIn and implementation case studies document NetSuite expertise, UAE headquarters and Saudi and India offices.",
+              "source": "https://vantheon.com/client-stories/al-sharqi-shipping",
+              "date": "2026-12-16",
+              "kind": "Company or implementation partner publication",
+              "dateType": "accessed"
+            },
+            "professionalProfile": {
+              "value": "https://www.linkedin.com/company/vantheon-technologies/",
+              "source": "https://www.linkedin.com/company/vantheon-technologies/",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            }
+          },
+          "research": {
+            "website": {
+              "value": "https://vantheon.com",
+              "source": "https://vantheon.com/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "hq": {
+              "value": "Dubai, UAE",
+              "source": "https://www.linkedin.com/company/vantheon-technologies/",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "employees": {
+              "value": "51–200 employees; company LinkedIn band, not audited",
+              "source": "https://www.linkedin.com/company/vantheon-technologies/",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "businessModel": {
+              "value": "NetSuite implementation, customisation and integration consultancy with vertical SuiteApps",
+              "source": "https://vantheon.com/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "oracleProduct": {
+              "value": "Company LinkedIn and implementation case studies document NetSuite expertise, UAE headquarters and Saudi and India offices.",
+              "source": "https://vantheon.com/client-stories/al-sharqi-shipping",
+              "date": "2026-12-16",
+              "kind": "Company or implementation partner publication",
+              "dateType": "accessed"
+            }
+          }
+        }
+      },
+      "evidence": {
+        "route": "partner-discovery",
+        "ownership": "unknown",
+        "offshore": "unknown",
+        "headcount": null,
+        "eligibility": "unconfirmed",
+        "identitySource": "https://vantheon.com/",
+        "marketSource": "https://www.linkedin.com/company/vantheon-technologies/",
+        "relevanceSource": "https://vantheon.com/client-stories/al-sharqi-shipping",
+        "identity": "Vantheon Technologies",
+        "marketPresence": "Dubai, UAE",
+        "commercialRationale": "Seek a Dubai practice-leader meeting on specialist overflow and complex integration work. Its existing Mangaluru team reduces the generic offshore staffing proposition; offer complementary skills only.",
+        "limitations": "Workforce band is source-reported. Revenue, current contract, customer demand, decision authority, budget and offshore subcontracting acceptance are unconfirmed. Case study or practice announcement establishes documented Oracle relevance, not current buying intent.",
+        "observed": "2026-12-16",
+        "admittedId": "vantheon-technologies"
+      },
+      "fields": {
+        "overview": {
+          "value": "Vantheon Technologies — NetSuite implementation, customisation and integration consultancy with vertical SuiteApps",
+          "source": "https://vantheon.com/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "business": {
+          "value": "NetSuite implementation, customisation and integration consultancy with vertical SuiteApps",
+          "source": "https://vantheon.com/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "locations": {
+          "value": "Dubai, UAE",
+          "source": "https://www.linkedin.com/company/vantheon-technologies/",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "headcount": {
+          "value": "51–200 employees; company LinkedIn band, not audited",
+          "source": "https://www.linkedin.com/company/vantheon-technologies/",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "technology": {
+          "value": "Company LinkedIn and implementation case studies document NetSuite expertise, UAE headquarters and Saudi and India offices.",
+          "source": "https://vantheon.com/client-stories/al-sharqi-shipping",
+          "date": "2026-12-16",
+          "kind": "Company or implementation partner publication",
+          "dateType": "accessed"
+        }
+      }
+    },
+    {
+      "company": {
+        "id": "we-are-outpost",
+        "n": "We Are Outpost, Inc.",
+        "ind": "it",
+        "sub": "NetSuite technical and functional consulting, supplementary resources and development",
+        "seg": "STAFFING",
+        "city": "Toronto",
+        "size": "<100",
+        "hq": "Canada",
+        "conf": "med",
+        "tech": 2,
+        "web": "weareoutpost.ca",
+        "note": "Discovery hypothesis: Explore a small white-label SuiteScript or integration engagement with the founder or delivery lead; verify subcontracting willingness and project volume.",
+        "swept": "2026-12-16",
+        "src": "ae07-admission",
+        "oracle": {
+          "market": "Canada",
+          "segment": "oracleIT",
+          "headcountMin": 11,
+          "headcountMax": 50,
+          "relevance": "netsuite-partner",
+          "services": [
+            "S22",
+            "S23",
+            "S25"
+          ],
+          "offshore": "unknown",
+          "evidence": {
+            "market": {
+              "value": "Toronto, Canada",
+              "source": "https://ca.linkedin.com/company/weareoutpost",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "core": {
+              "value": "NetSuite technical and functional consulting, supplementary resources and development",
+              "source": "https://www.weareoutpost.ca/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "headcount": {
+              "value": "11–50 employees; company LinkedIn band, not audited",
+              "source": "https://ca.linkedin.com/company/weareoutpost",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "technology": {
+              "value": "Corporate site and LinkedIn explicitly describe NetSuite development and functional consulting.",
+              "source": "https://www.weareoutpost.ca/",
+              "date": "2026-12-16",
+              "kind": "Company or implementation partner publication",
+              "dateType": "accessed"
+            },
+            "professionalProfile": {
+              "value": "https://ca.linkedin.com/company/weareoutpost",
+              "source": "https://ca.linkedin.com/company/weareoutpost",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            }
+          },
+          "research": {
+            "website": {
+              "value": "https://weareoutpost.ca",
+              "source": "https://www.weareoutpost.ca/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "hq": {
+              "value": "Toronto, Canada",
+              "source": "https://ca.linkedin.com/company/weareoutpost",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "employees": {
+              "value": "11–50 employees; company LinkedIn band, not audited",
+              "source": "https://ca.linkedin.com/company/weareoutpost",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "businessModel": {
+              "value": "NetSuite technical and functional consulting, supplementary resources and development",
+              "source": "https://www.weareoutpost.ca/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "oracleProduct": {
+              "value": "Corporate site and LinkedIn explicitly describe NetSuite development and functional consulting.",
+              "source": "https://www.weareoutpost.ca/",
+              "date": "2026-12-16",
+              "kind": "Company or implementation partner publication",
+              "dateType": "accessed"
+            }
+          }
+        }
+      },
+      "evidence": {
+        "route": "partner-discovery",
+        "ownership": "unknown",
+        "offshore": "unknown",
+        "headcount": null,
+        "eligibility": "unconfirmed",
+        "identitySource": "https://www.weareoutpost.ca/",
+        "marketSource": "https://ca.linkedin.com/company/weareoutpost",
+        "relevanceSource": "https://www.weareoutpost.ca/",
+        "identity": "We Are Outpost, Inc.",
+        "marketPresence": "Toronto, Canada",
+        "commercialRationale": "Explore a small white-label SuiteScript or integration engagement with the founder or delivery lead; verify subcontracting willingness and project volume.",
+        "limitations": "Workforce band is source-reported. Revenue, current contract, customer demand, decision authority, budget and offshore subcontracting acceptance are unconfirmed. Case study or practice announcement establishes documented Oracle relevance, not current buying intent.",
+        "observed": "2026-12-16",
+        "admittedId": "we-are-outpost"
+      },
+      "fields": {
+        "overview": {
+          "value": "We Are Outpost, Inc. — NetSuite technical and functional consulting, supplementary resources and development",
+          "source": "https://www.weareoutpost.ca/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "business": {
+          "value": "NetSuite technical and functional consulting, supplementary resources and development",
+          "source": "https://www.weareoutpost.ca/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "locations": {
+          "value": "Toronto, Canada",
+          "source": "https://ca.linkedin.com/company/weareoutpost",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "headcount": {
+          "value": "11–50 employees; company LinkedIn band, not audited",
+          "source": "https://ca.linkedin.com/company/weareoutpost",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "technology": {
+          "value": "Corporate site and LinkedIn explicitly describe NetSuite development and functional consulting.",
+          "source": "https://www.weareoutpost.ca/",
+          "date": "2026-12-16",
+          "kind": "Company or implementation partner publication",
+          "dateType": "accessed"
+        }
+      }
+    },
+    {
+      "company": {
+        "id": "stellargrade",
+        "n": "StellarGrade",
+        "ind": "it",
+        "sub": "NetSuite implementation, optimisation and project staffing consultancy",
+        "seg": "STAFFING",
+        "city": "Montreal",
+        "size": "<100",
+        "hq": "Canada",
+        "conf": "med",
+        "tech": 2,
+        "web": "stellargrade.com",
+        "note": "Discovery hypothesis: Discuss supplementary technical capacity for Canadian projects with practice leadership, especially specialist scripting and integrations. Confirm bilingual requirements and offshore acceptance.",
+        "swept": "2026-12-16",
+        "src": "ae07-admission",
+        "oracle": {
+          "market": "Canada",
+          "segment": "oracleIT",
+          "headcountMin": 11,
+          "headcountMax": 50,
+          "relevance": "netsuite-partner",
+          "services": [
+            "S22",
+            "S23",
+            "S25"
+          ],
+          "offshore": "unknown",
+          "evidence": {
+            "market": {
+              "value": "Montreal, Canada",
+              "source": "https://ca.linkedin.com/company/stellargrade",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "core": {
+              "value": "NetSuite implementation, optimisation and project staffing consultancy",
+              "source": "https://stellargrade.com/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "headcount": {
+              "value": "11–50 employees; company LinkedIn band, not audited",
+              "source": "https://ca.linkedin.com/company/stellargrade",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "technology": {
+              "value": "Company announcement documents entry into NetSuite Solution Provider Program; LinkedIn describes project staffing and implementation services.",
+              "source": "https://stellargrade.com/stellargrade-joins-netsuite-solution-provider-program/",
+              "date": "2026-12-16",
+              "kind": "Company or implementation partner publication",
+              "dateType": "accessed"
+            },
+            "professionalProfile": {
+              "value": "https://ca.linkedin.com/company/stellargrade",
+              "source": "https://ca.linkedin.com/company/stellargrade",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            }
+          },
+          "research": {
+            "website": {
+              "value": "https://stellargrade.com",
+              "source": "https://stellargrade.com/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "hq": {
+              "value": "Montreal, Canada",
+              "source": "https://ca.linkedin.com/company/stellargrade",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "employees": {
+              "value": "11–50 employees; company LinkedIn band, not audited",
+              "source": "https://ca.linkedin.com/company/stellargrade",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "businessModel": {
+              "value": "NetSuite implementation, optimisation and project staffing consultancy",
+              "source": "https://stellargrade.com/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "oracleProduct": {
+              "value": "Company announcement documents entry into NetSuite Solution Provider Program; LinkedIn describes project staffing and implementation services.",
+              "source": "https://stellargrade.com/stellargrade-joins-netsuite-solution-provider-program/",
+              "date": "2026-12-16",
+              "kind": "Company or implementation partner publication",
+              "dateType": "accessed"
+            }
+          }
+        }
+      },
+      "evidence": {
+        "route": "partner-discovery",
+        "ownership": "unknown",
+        "offshore": "unknown",
+        "headcount": null,
+        "eligibility": "unconfirmed",
+        "identitySource": "https://stellargrade.com/",
+        "marketSource": "https://ca.linkedin.com/company/stellargrade",
+        "relevanceSource": "https://stellargrade.com/stellargrade-joins-netsuite-solution-provider-program/",
+        "identity": "StellarGrade",
+        "marketPresence": "Montreal, Canada",
+        "commercialRationale": "Discuss supplementary technical capacity for Canadian projects with practice leadership, especially specialist scripting and integrations. Confirm bilingual requirements and offshore acceptance.",
+        "limitations": "Workforce band is source-reported. Revenue, current contract, customer demand, decision authority, budget and offshore subcontracting acceptance are unconfirmed. Case study or practice announcement establishes documented Oracle relevance, not current buying intent.",
+        "observed": "2026-12-16",
+        "admittedId": "stellargrade"
+      },
+      "fields": {
+        "overview": {
+          "value": "StellarGrade — NetSuite implementation, optimisation and project staffing consultancy",
+          "source": "https://stellargrade.com/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "business": {
+          "value": "NetSuite implementation, optimisation and project staffing consultancy",
+          "source": "https://stellargrade.com/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "locations": {
+          "value": "Montreal, Canada",
+          "source": "https://ca.linkedin.com/company/stellargrade",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "headcount": {
+          "value": "11–50 employees; company LinkedIn band, not audited",
+          "source": "https://ca.linkedin.com/company/stellargrade",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "technology": {
+          "value": "Company announcement documents entry into NetSuite Solution Provider Program; LinkedIn describes project staffing and implementation services.",
+          "source": "https://stellargrade.com/stellargrade-joins-netsuite-solution-provider-program/",
+          "date": "2026-12-16",
+          "kind": "Company or implementation partner publication",
+          "dateType": "accessed"
+        }
+      }
+    }
+  ],
+  "reserve": [
+    {
+      "name": "Chocolala",
+      "source": "https://www.linkedin.com/company/chocolala-llc",
+      "reason": "Current LinkedIn range 1,001–5,000 exceeds admission ceiling; historical case study reports lower count."
+    },
+    {
+      "name": "Roasting House Saudi Arabia",
+      "source": "https://www.azdan.com/case-studies/the-roasting-house",
+      "reason": "LinkedIn 51–200 band overlaps minimum; verify workforce."
+    },
+    {
+      "name": "Dermabit",
+      "source": "https://adtcs.com/en/work/dermabit/",
+      "reason": "NetSuite evidenced; verify exact corporate LinkedIn identity."
+    },
+    {
+      "name": "Saudi Health Services",
+      "source": "https://www.linkedin.com/company/saudi-health-services-company-ltd",
+      "reason": "Profile workforce band 11–50; excluded from direct ICP."
+    }
+  ]
+}
