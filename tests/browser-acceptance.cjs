@@ -440,6 +440,7 @@ async function expansionJourney(browser){
    console.log("PASS Chromium viewport "+viewport.width+"x"+viewport.height+" · "+views.length+" views and company drawer");
    await context.close();
   }
+  await require('./pages-demo-browser.cjs')(browser);
   await expansionJourney(browser);
  }finally{await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});
