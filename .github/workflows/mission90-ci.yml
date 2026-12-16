@@ -19,11 +19,15 @@ jobs:
       - name: Syntax checks
         run: |
           for file in assets/*.js; do node --check "$file"; done
-      - name: Validate empty production datasets and build
+      - name: Validate actual repository datasets and build
         run: |
           python3 tests/data-integrity.py
           python3 tests/fc-research-integrity.py
           python3 tests/cloudflare-assets.py
+      - name: Validate independent empty workspace
+        run: |
+          python3 tools/prepare_test_workspace.py "$RUNNER_TEMP/oracle-empty" empty
+          cd "$RUNNER_TEMP/oracle-empty"
           node tests/empty-render.test.cjs
       - name: Prepare disposable synthetic workspace
         run: python3 tools/prepare_test_workspace.py "$RUNNER_TEMP/oracle-fixtures"
@@ -69,8 +73,10 @@ jobs:
           cd "$RUNNER_TEMP/oracle-fixtures"
           npm install --no-save --package-lock=false playwright@1.51.1
           npx playwright install --with-deps chromium
-      - name: Empty production workspace browser acceptance
+      - name: Isolated empty workspace browser acceptance
         run: |
+          python3 tools/prepare_test_workspace.py "$RUNNER_TEMP/oracle-empty" empty
+          cd "$RUNNER_TEMP/oracle-empty"
           NODE_PATH="$RUNNER_TEMP/oracle-fixtures/node_modules" python3 -m http.server 8766 --bind 127.0.0.1 > /tmp/oracle-empty-http.log 2>&1 &
           for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8766/ >/dev/null && break; sleep 1; done
           NODE_PATH="$RUNNER_TEMP/oracle-fixtures/node_modules" P1_BASE_URL=http://127.0.0.1:8766 node tests/empty-workspace.cjs

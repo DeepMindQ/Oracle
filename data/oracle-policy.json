@@ -1,9 +1,9 @@
 {
-  "version": "EGI03-netSuite-first-v1",
-  "target": 550,
+  "version": "EGI03-netSuite-first-v2",
+  "target": 1400,
   "segments": {
-    "nonIT": 385,
-    "oracleIT": 165
+    "nonIT": 980,
+    "oracleIT": 420
   },
   "markets": [
     "USA",
@@ -347,6 +347,29 @@
     "support-backlog"
   ],
   "directCustomerRule": "Existing NetSuite installation; source-recorded headcount and annual revenue range fully within ICP. Unknown or overlapping ranges are research-only. No generic IT, migration-only or other ERP campaign.",
-  "softwareSaaS": "Separate end-user discovery reserve pending reconciliation with the approved 385 non-IT quota; never classify software product firms as Oracle delivery partners.",
-  "partnerRule": "Oracle-only delivery services; NetSuite-first, broader Oracle delivery subject to verified specialization and client capability."
+  "softwareSaaS": "Separate end-user discovery reserve pending reconciliation with the approved 980 non-IT quota; never classify software product firms as Oracle delivery partners.",
+  "partnerRule": "Oracle-only delivery services; NetSuite-first, broader Oracle delivery subject to verified specialization and client capability.",
+  "regionalTargets": [
+    {
+      "region": "Middle East",
+      "total": 560
+    },
+    {
+      "region": "North America",
+      "total": 560
+    },
+    {
+      "region": "UK and Europe",
+      "total": 140
+    },
+    {
+      "region": "Australia and NZ",
+      "total": 100
+    },
+    {
+      "region": "Southeast Asia",
+      "total": 40
+    }
+  ],
+  "allocationStatus": "Planning targets, not verified addressable market or booked pipeline. No relaxation of admission gates to fill quotas."
 }

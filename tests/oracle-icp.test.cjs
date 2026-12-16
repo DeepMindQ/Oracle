@@ -19,7 +19,7 @@ assert.equal(a({...c,oracle:{...o,deliveryConfirmed:false}}).score,90);
 assert.equal(a({ind:"it",seg:"STAFFING",oracle:{...o,segment:"oracleIT",relevance:"netsuite-partner",services:["S22"]}}).admitted,true);
 assert.equal(a({ind:"it",seg:"STAFFING",oracle:{...o,segment:"oracleIT",headcountMax:1001,relevance:"netsuite-partner",services:["S22"]}}).blocked,true);
 assert.equal(a({ind:"industrial",seg:"ICP"}).admitted,false);
-console.log("PASS Mission 550 policy parity, 25 services, 60 evidence attributes, geography, route, size, scoring, staleness and exclusions");
+console.log("PASS Mission 1400 policy parity, 25 services, 60 evidence attributes, geography, route, size, scoring, staleness and exclusions");
 
 assert.equal(a({...c,oracle:{...o,revenueMinUSD:19000000}}).admitted,false);
 assert.equal(a({...c,oracle:{...o,revenueMaxUSD:300000001}}).admitted,false);
@@ -27,3 +27,13 @@ assert.equal(a({...c,oracle:{...o,evidence:{...e,revenue:undefined}}}).admitted,
 assert.equal(a({...c,oracle:{...o,relevance:"oracle-existing"}}).admitted,false);
 assert.equal(a({...c,oracle:{...o,services:["S13"]}}).admitted,false);
 assert.equal(a({...c,oracle:{...o,evidence:{...e,trigger:{...rec,eventDate:"2025-06-01",triggerType:"post-implementation"}}}}).score,100);
+
+assert.equal(ORACLE_POLICY.target,1400);
+assert.equal(ORACLE_POLICY.segments.nonIT,980);
+assert.equal(ORACLE_POLICY.segments.oracleIT,420);
+assert.equal(ORACLE_POLICY.regionalTargets.reduce((sum,r)=>sum+r.total,0),ORACLE_POLICY.target);
+const plan=JSON.parse(fs.readFileSync("docs/mission-1400-plan.json","utf8"));
+assert.equal(plan.markets.reduce((sum,r)=>sum+r.nonIT,0),980);
+assert.equal(plan.markets.reduce((sum,r)=>sum+r.oracleIT,0),420);
+assert.equal(plan.markets.filter(r=>r.region==="Middle East").reduce((sum,r)=>sum+r.total,0),560);
+assert.equal(plan.markets.filter(r=>r.region==="North America").reduce((sum,r)=>sum+r.total,0),560);

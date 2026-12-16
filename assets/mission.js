@@ -1,6 +1,6 @@
-/* Mission 550 list-first workspace; legacy CRM remains available. */
+/* Mission 1400 list-first workspace; legacy CRM remains available. */
 "use strict";
-const M90 = {version:"3.1.20 · P1", titles:{mission:"Mission 550",today:"Today",radar:"Live Opportunity Radar",actions:"Action Centre",direct:"Company Universe",partners:"Partner Intelligence",research:"Research Centre",archive:"Archived Accounts",signals:"Buying Signals",people:"Decision Makers",table:"All Records",pipeline:"Sales Pipeline",outreach:"Outreach Studio",field:"Field Sales Studio",meetings:"Meeting Intelligence",opportunities:"Opportunity & Presales",commercial:"Proposal & Commercial",linkedin:"LinkedIn Intelligence",forecast:"Revenue Forecast & Analytics",intelligence:"EmphoraSoft Intelligence Engine",executive:"Commercial Reporting",match:"EmphoraSoft Match (legacy)"}, page:60};
+const M90 = {version:"3.1.20 · P1", titles:{mission:"Mission 1400",today:"Today",radar:"Live Opportunity Radar",actions:"Action Centre",direct:"Company Universe",partners:"Partner Intelligence",research:"Research Centre",archive:"Archived Accounts",signals:"Buying Signals",people:"Decision Makers",table:"All Records",pipeline:"Sales Pipeline",outreach:"Outreach Studio",field:"Field Sales Studio",meetings:"Meeting Intelligence",opportunities:"Opportunity & Presales",commercial:"Proposal & Commercial",linkedin:"LinkedIn Intelligence",forecast:"Revenue Forecast & Analytics",intelligence:"EmphoraSoft Intelligence Engine",executive:"Commercial Reporting",match:"EmphoraSoft Match (legacy)"}, page:60};
 const mDate=()=>new Date().toLocaleDateString("en-CA",{timeZone:"Asia/Dubai"});
 function mQ(c){return qualify(c,(S.state.companies[c.id]||{}).qualification,c.signals||[],new Date().toISOString().slice(0,10));}
 function mActive(c){return ["direct","partner"].includes(mQ(c).route)&&statusOf(c)!=="Disqualified";}
@@ -72,7 +72,7 @@ function mRender(){
   const candidates=all.filter(x=>x.q.route==="research"&&x.q.segment==="Non-IT candidate"&&mProspect(x.c));
   const rank=(a,b)=>mProspectRank(a.c,b.c);
   let rows=[],intro="",html="";
-  document.getElementById("viewTitle").textContent=M90.titles[v]||"Mission 550";
+  document.getElementById("viewTitle").textContent=M90.titles[v]||"Mission 1400";
   document.getElementById("topCounts").textContent=v==="mission"?"Global Oracle account intelligence and commercial entry strategy":v==="today"?"Daily execution and evidence-led discovery":all.length+" accounts · "+candidates.length+" non-IT research candidates · "+direct.length+" qualified direct";
   document.getElementById("viewFilters").innerHTML="";
   if(v==="mission"||v==="today"){
@@ -114,7 +114,7 @@ html+='<h2>Research sweep queue — no recorded signals</h2>'+mList(searched.fil
     root.innerHTML=prefix+mBulk()+content+suffix;
   }
   if(v==="research")liveWire();
-  document.getElementById("sideStats").innerHTML='<div class="m-side-summary">'+all.length+' preserved records<br>'+direct.length+' qualified direct · '+research.length+' research required<br>★ '+starCount()+' focus accounts<br>SME seed bands: '+all.filter(x=>["100-500","500-1000","<100"].includes(x.c.size)).length+' / 550 research target<br>1,000–5,000: '+all.filter(x=>x.c.size==="1000-5000").length+' · 5,000+: '+all.filter(x=>x.c.size==="5000+").length+'</div>';
+  document.getElementById("sideStats").innerHTML='<div class="m-side-summary">'+all.length+' preserved records<br>'+direct.length+' qualified direct · '+research.length+' research required<br>★ '+starCount()+' focus accounts<br>SME seed bands: '+all.filter(x=>["100-500","500-1000","<100"].includes(x.c.size)).length+' / 1400 research target<br>1,000–5,000: '+all.filter(x=>x.c.size==="1000-5000").length+' · 5,000+: '+all.filter(x=>x.c.size==="5000+").length+'</div>';
 }
 document.addEventListener("click",e=>{const t=e.target.closest("[data-mnav],[data-mmode],#m-reset,[data-mmore],#mq-save,#m-menu");if(!t)return;if(t.id==="mq-save")return mSave();if(t.dataset.mmode){M90.mode=t.dataset.mmode;S.tableLimit=60;return render();}if(t.id==="m-reset"){M90.headerSort=false;for(const k of ["ind","city","market","size","status","tier","signal","focus","route","sort","coverage","ownership","multi","growth","executives"])M90[k]="";clearGlobalSearch();S.tableLimit=60;return render();}if(t.dataset.mmore){S.tableLimit+=60;return render();}if(t.id==="m-menu"){const open=document.getElementById("app").classList.toggle("m-sidebar-open");t.setAttribute("aria-expanded",String(open));return;}if(t.dataset.mnav)mNav(t.dataset.mnav);});
 document.addEventListener("change",e=>{const k={"m-ind":"ind","m-city":"city","m-market":"market","m-size":"size","m-status":"status","m-tier":"tier","m-signal":"signal","m-focus":"focus","m-route":"route","m-sort":"sort","m-coverage":"coverage","m-ownership":"ownership","m-multi":"multi","m-growth":"growth","m-executives":"executives"}[e.target.id];if(k){M90[k]=e.target.value;if(k==="sort")M90.headerSort=false;S.tableLimit=60;render();}});

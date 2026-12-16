@@ -1,0 +1,1 @@
+Fixed zero-account dataset snapshot from accepted EGI02 baseline. Used only in disposable test workspaces. Current policy is copied independently. The empty encrypted vault contains no client contacts; test browsers use a synthetic intercepted vault. Never publish fixtures as application data.

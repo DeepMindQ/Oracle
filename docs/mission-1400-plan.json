@@ -1,0 +1,196 @@
+{
+  "version": "EGI03-netSuite-first-v2",
+  "status": "research-plan-not-actual-accounts",
+  "target": 1400,
+  "segments": {
+    "nonIT": 980,
+    "oracleIT": 420
+  },
+  "markets": [
+    {
+      "region": "Middle East",
+      "market": "UAE",
+      "total": 240,
+      "nonIT": 168,
+      "oracleIT": 72
+    },
+    {
+      "region": "Middle East",
+      "market": "Saudi Arabia",
+      "total": 200,
+      "nonIT": 140,
+      "oracleIT": 60
+    },
+    {
+      "region": "Middle East",
+      "market": "Qatar",
+      "total": 50,
+      "nonIT": 35,
+      "oracleIT": 15
+    },
+    {
+      "region": "Middle East",
+      "market": "Oman",
+      "total": 30,
+      "nonIT": 21,
+      "oracleIT": 9
+    },
+    {
+      "region": "Middle East",
+      "market": "Kuwait",
+      "total": 20,
+      "nonIT": 14,
+      "oracleIT": 6
+    },
+    {
+      "region": "Middle East",
+      "market": "Bahrain",
+      "total": 20,
+      "nonIT": 14,
+      "oracleIT": 6
+    },
+    {
+      "region": "North America",
+      "market": "USA",
+      "total": 420,
+      "nonIT": 294,
+      "oracleIT": 126
+    },
+    {
+      "region": "North America",
+      "market": "Canada",
+      "total": 140,
+      "nonIT": 98,
+      "oracleIT": 42
+    },
+    {
+      "region": "UK and Europe",
+      "market": "UK",
+      "total": 70,
+      "nonIT": 49,
+      "oracleIT": 21
+    },
+    {
+      "region": "UK and Europe",
+      "market": "Ireland",
+      "total": 20,
+      "nonIT": 14,
+      "oracleIT": 6
+    },
+    {
+      "region": "UK and Europe",
+      "market": "Nordics",
+      "total": 30,
+      "nonIT": 21,
+      "oracleIT": 9
+    },
+    {
+      "region": "UK and Europe",
+      "market": "Continental Europe",
+      "total": 20,
+      "nonIT": 14,
+      "oracleIT": 6
+    },
+    {
+      "region": "Australia and NZ",
+      "market": "Australia",
+      "total": 80,
+      "nonIT": 56,
+      "oracleIT": 24
+    },
+    {
+      "region": "Australia and NZ",
+      "market": "New Zealand",
+      "total": 20,
+      "nonIT": 14,
+      "oracleIT": 6
+    },
+    {
+      "region": "Southeast Asia",
+      "market": "Singapore",
+      "total": 20,
+      "nonIT": 14,
+      "oracleIT": 6
+    },
+    {
+      "region": "Southeast Asia",
+      "market": "Malaysia",
+      "total": 20,
+      "nonIT": 14,
+      "oracleIT": 6
+    }
+  ],
+  "preferredEmployees": {
+    "nonIT": [
+      100,
+      500
+    ],
+    "oracleIT": [
+      51,
+      250
+    ]
+  },
+  "directTechnology": {
+    "existingNetSuite": 980,
+    "otherOracle": 0,
+    "migration": 0
+  },
+  "partnerPractice": {
+    "netSuite": 280,
+    "broaderOracle": 100,
+    "staffing": 40
+  },
+  "delivery": "India offshore or hybrid; capability and buyer feasibility must be verified",
+  "rules": "No fabricated prospects, confirmed budget or intent; no confidential cross-client data. Planned targets separate from research-qualified accounts.",
+  "allowedEmployees": {
+    "nonIT": [
+      100,
+      1500
+    ],
+    "oracleIT": [
+      10,
+      1000
+    ]
+  },
+  "annualRevenueUSD": {
+    "nonIT": [
+      20000000,
+      300000000
+    ]
+  },
+  "softwareSaaS": "Separate end-user discovery reserve pending reconciliation with the approved 980 non-IT quota; never classify software product firms as Oracle delivery partners.",
+  "primaryServices": [
+    "Managed NetSuite application support",
+    "SuiteScript development",
+    "SuiteFlow automation",
+    "SuiteTalk integrations",
+    "OneWorld consolidation",
+    "Financial reporting",
+    "SuiteCommerce",
+    "Release Preview regression testing"
+  ],
+  "pricing": "No asserted savings or rates before client-specific comparable scope and pricing validation.",
+  "regionalTargets": [
+    {
+      "region": "Middle East",
+      "total": 560
+    },
+    {
+      "region": "North America",
+      "total": 560
+    },
+    {
+      "region": "UK and Europe",
+      "total": 140
+    },
+    {
+      "region": "Australia and NZ",
+      "total": 100
+    },
+    {
+      "region": "Southeast Asia",
+      "total": 40
+    }
+  ],
+  "allocationStatus": "Planning targets, not verified addressable market or booked pipeline. No relaxation of admission gates to fill quotas."
+}

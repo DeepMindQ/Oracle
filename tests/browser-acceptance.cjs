@@ -179,8 +179,8 @@ async function expansionJourney(browser){
    await page.locator(".gr-hero").waitFor({state:"visible"});
    assert((await page.locator(".gr-hero").innerText()).includes("Global Oracle Growth Intelligence"),"executive landing");
    assert(await page.locator(".gr-account").count()>0,"source-backed priority cards");
-   assert((await page.locator(".es-plan-status").innerText()).includes("878 recorded / 550 target"),"actual synthetic universe distinct from research target");
-   assert(await page.locator(".es-mission-plan").isVisible(),"Mission 550 plan visible");
+   assert((await page.locator(".es-plan-status").innerText()).includes("878 recorded / 1400 target"),"actual synthetic universe distinct from research target");
+   assert(await page.locator(".es-mission-plan").isVisible(),"Mission 1400 plan visible");
    assert(!(await page.locator("#viewRoot").innerText()).includes("Companies on file"),"old stats not visible");
    assert(!(await page.locator("#exportBtn").isVisible()),"admin controls collapsed");
    assert(await page.evaluate(()=>{const r=document.querySelector(".gr-shell");return r.scrollWidth<=r.clientWidth+2;}),"growth horizontal overflow");
