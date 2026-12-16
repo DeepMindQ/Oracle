@@ -22,7 +22,7 @@ class MarketUniverse(unittest.TestCase):
         host="ae07-fixture-"+suffix+".example.com"
         url="https://"+host
         field=lambda value:dict(value=value,source=url,date=self.day,kind="Synthetic test fixture; never production",dateType="accessed")
-        return dict(company=dict(id="ae07-fixture-"+suffix,n="AE07 Fixture "+suffix,ind="industrial",sub="Synthetic test only",seg="ICP",city="Toronto",size="100-500",hq="Canada",conf="low",tech=1,web=host,note=None,swept=self.day,oracle=dict(market="Canada",segment="nonIT",headcountMin=101,headcountMax=250,relevance="netsuite-existing",services=["S02"],offshore="unknown",evidence={k:field("Synthetic "+k) for k in ("market","core","headcount","technology")})),
+        return dict(company=dict(id="ae07-fixture-"+suffix,n="AE07 Fixture "+suffix,ind="industrial",sub="Synthetic test only",seg="ICP",city="Toronto",size="100-500",hq="Canada",conf="low",tech=1,web=host,note=None,swept=self.day,oracle=dict(market="Canada",segment="nonIT",headcountMin=101,headcountMax=250,revenueMinUSD=20000000,revenueMaxUSD=50000000,relevance="netsuite-existing",services=["S02"],offshore="unknown",evidence={k:field("Synthetic "+k) for k in ("market","core","headcount","technology","revenue")})),
                     evidence=dict(route="direct-discovery",ownership="unknown",offshore="unknown",headcount=None,eligibility="unconfirmed",identitySource=url,marketSource=url,relevanceSource=url,identity="Synthetic identity",marketPresence="Synthetic location",commercialRationale="Test expansion only",limitations="Synthetic fixture; no customer intent",observed=self.day),
                     fields=dict(overview=field("Synthetic entity"),business=field("Synthetic operations"),locations=field("Synthetic UAE presence")))
     def apply(self,candidate):
@@ -70,8 +70,11 @@ class MarketUniverse(unittest.TestCase):
         b=self.candidate("beta");b["evidence"]["offshore"]="no";cases.append(b)
         b=self.candidate("beta");b["company"]["ind"]="it";cases.append(b)
         b=self.candidate("beta");b["company"]["oracle"]["market"]="Unapproved market";cases.append(b)
-        b=self.candidate("beta");b["company"]["oracle"]["headcountMax"]=5001;cases.append(b)
+        b=self.candidate("beta");b["company"]["oracle"]["headcountMax"]=1501;cases.append(b)
         b=self.candidate("beta");b["company"]["oracle"]["evidence"].pop("technology");cases.append(b)
+        b=self.candidate("beta");b["company"]["oracle"]["evidence"].pop("revenue");cases.append(b)
+        b=self.candidate("beta");b["company"]["oracle"]["revenueMinUSD"]=19999999;cases.append(b)
+        b=self.candidate("beta");b["company"]["oracle"]["relevance"]="erp-migration";cases.append(b)
         for b in cases:
             with self.subTest(candidate=b):
                 with self.assertRaises(ValueError):checked_changes(self.root,b)

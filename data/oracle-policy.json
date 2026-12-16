@@ -1,5 +1,5 @@
 {
-  "version": "EGI02.2",
+  "version": "EGI03-netSuite-first-v1",
   "target": 550,
   "segments": {
     "nonIT": 385,
@@ -7,24 +7,41 @@
   },
   "markets": [
     "USA",
+    "Canada",
+    "UK",
+    "Ireland",
+    "Denmark",
+    "Finland",
+    "Norway",
+    "Sweden",
+    "Iceland",
+    "Germany",
+    "Netherlands",
+    "Belgium",
+    "France",
+    "Switzerland",
+    "Austria",
+    "Spain",
+    "Italy",
+    "Portugal",
+    "Poland",
+    "Australia",
+    "New Zealand",
     "UAE",
     "Saudi Arabia",
-    "Canada",
-    "Singapore",
-    "Malaysia",
-    "UK",
-    "Australia",
     "Qatar",
     "Oman",
     "Kuwait",
-    "Bahrain"
+    "Bahrain",
+    "Singapore",
+    "Malaysia"
   ],
   "size": {
     "nonIT": {
-      "min": 50,
-      "max": 5000,
+      "min": 100,
+      "max": 1500,
       "preferred": [
-        101,
+        100,
         500
       ]
     },
@@ -39,9 +56,7 @@
   },
   "relevance": {
     "nonIT": [
-      "netsuite-existing",
-      "oracle-existing",
-      "erp-migration"
+      "netsuite-existing"
     ],
     "oracleIT": [
       "netsuite-partner",
@@ -295,5 +310,43 @@
       "priority"
     ]
   },
-  "deliveryStatus": "Service catalogue is proposed; no capability is confirmed without client approval."
+  "deliveryStatus": "Service catalogue is proposed; no capability is confirmed without client approval.",
+  "revenueUSD": {
+    "nonIT": {
+      "min": 20000000,
+      "max": 300000000
+    }
+  },
+  "directServiceIds": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12"
+  ],
+  "partnerServiceIds": [
+    "S22",
+    "S23",
+    "S24",
+    "S25"
+  ],
+  "triggerTypes": [
+    "netsuite-job",
+    "ma",
+    "international-expansion",
+    "post-implementation",
+    "netsuite-project",
+    "integration-project",
+    "support-backlog"
+  ],
+  "directCustomerRule": "Existing NetSuite installation; source-recorded headcount and annual revenue range fully within ICP. Unknown or overlapping ranges are research-only. No generic IT, migration-only or other ERP campaign.",
+  "softwareSaaS": "Separate end-user discovery reserve pending reconciliation with the approved 385 non-IT quota; never classify software product firms as Oracle delivery partners.",
+  "partnerRule": "Oracle-only delivery services; NetSuite-first, broader Oracle delivery subject to verified specialization and client capability."
 }

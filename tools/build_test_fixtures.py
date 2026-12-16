@@ -14,7 +14,7 @@ for i,cid in enumerate(ids):
 field=lambda v:dict(value=v,source=url,date=day,kind='Synthetic test fixture',dateType='accessed')
 for c in cs:
  if c['ind']=='gov':continue
- partner=c['ind']=='it'; c['oracle']=dict(market='UAE',segment='oracleIT' if partner else 'nonIT',headcountMin=101,headcountMax=500 if not partner else 250,relevance='netsuite-partner' if partner else 'netsuite-existing',services=['S22'] if partner else ['S02'],offshore='unknown',evidence={k:field('Synthetic '+k) for k in ('market','core','headcount','technology')})
+ partner=c['ind']=='it'; c['oracle']=dict(market='UAE',segment='oracleIT' if partner else 'nonIT',headcountMin=101,headcountMax=500 if not partner else 250,revenueMinUSD=20000000,revenueMaxUSD=50000000,relevance='netsuite-partner' if partner else 'netsuite-existing',services=['S22'] if partner else ['S02'],offshore='unknown',evidence={k:field('Synthetic '+k) for k in ('market','core','headcount','technology','revenue')})
 prof={cid:{'fields':{'overview':field('Synthetic organisation'),'business':field('Synthetic inventory and workflow'),'technology':field('Dynamics 365 ERP integration')},'brief':'Synthetic test company'} for cid in ids[:23]}
 ex={cid:[dict(name=('Synthetic Executive One' if cid=='synthetic-account-08' else 'Synthetic Executive Two') if j==0 else f'Synthetic Role {j}',title=['CFO','CIO','COO','Group Finance Director'][j],src=url,reviewed=day,sourceType='Synthetic') for j in range(4)] for cid in ['synthetic-account-02','synthetic-account-08']}
 signals=[dict(cid='synthetic-account-02',d=day,type='expansion',h='Synthetic ERP expansion',s='Synthetic',u=url,src='public-research')]

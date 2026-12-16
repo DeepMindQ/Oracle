@@ -73,7 +73,7 @@ def build(root=ROOT,today=None):
         discovery_score=len(discovery_leads)*3+int("growth" in fields)+int("contracting" in fields) if not excluded else 0
         if c.get("oracle"):
             o=c["oracle"];e=o.get("evidence",{}).get("technology",{})
-            allowed={s["id"]:s for s in policy["services"] if (int(s["id"][1:])>=22)==(o.get("segment")=="oracleIT")}
+            allowed={s["id"]:s for s in policy["services"] if s["id"] in (policy["partnerServiceIds"] if o.get("segment")=="oracleIT" else policy["directServiceIds"])}
             eligible=not excluded and o.get("market") in policy["markets"] and o.get("relevance") in policy["relevance"].get(o.get("segment"),[]) and o.get("offshore")!="no" and valid_url(e.get("source")) and valid_date(e.get("date"),today)
             discovery_leads=[dict(theme=allowed[i]["practice"],offer=allowed[i]["name"]+" — discovery hypothesis",question="Is there a current requirement, accessible sponsor, approved scope and feasible offshore delivery for "+allowed[i]["name"]+"?",field="oracle.technology",evidence=e) for i in o.get("services",[]) if eligible and i in allowed]
             discovery_score=len(discovery_leads)*3

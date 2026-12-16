@@ -1,5 +1,5 @@
 {
-  "version": "EGI02-brand1",
+  "version": "EGI03-netSuite-first-v1",
   "status": "research-plan-not-actual-accounts",
   "target": 550,
   "segments": {
@@ -9,68 +9,68 @@
   "markets": [
     {
       "market": "USA",
-      "nonIT": 112,
-      "oracleIT": 48
-    },
-    {
-      "market": "UAE",
-      "nonIT": 56,
-      "oracleIT": 24
-    },
-    {
-      "market": "Saudi Arabia",
-      "nonIT": 42,
-      "oracleIT": 18
+      "nonIT": 154,
+      "oracleIT": 66
     },
     {
       "market": "Canada",
+      "nonIT": 49,
+      "oracleIT": 21
+    },
+    {
+      "market": "UK",
       "nonIT": 42,
       "oracleIT": 18
     },
     {
-      "market": "Singapore",
-      "nonIT": 28,
-      "oracleIT": 12
+      "market": "Ireland",
+      "nonIT": 14,
+      "oracleIT": 6
     },
     {
-      "market": "Malaysia",
-      "nonIT": 28,
-      "oracleIT": 12
+      "market": "Nordics",
+      "nonIT": 21,
+      "oracleIT": 9
     },
     {
-      "market": "UK",
+      "market": "Continental Europe",
       "nonIT": 21,
       "oracleIT": 9
     },
     {
       "market": "Australia",
+      "nonIT": 28,
+      "oracleIT": 12
+    },
+    {
+      "market": "New Zealand",
+      "nonIT": 7,
+      "oracleIT": 3
+    },
+    {
+      "market": "UAE",
       "nonIT": 21,
       "oracleIT": 9
     },
     {
-      "market": "Qatar",
+      "market": "Saudi Arabia",
       "nonIT": 14,
       "oracleIT": 6
     },
     {
-      "market": "Oman",
+      "market": "Other GCC",
       "nonIT": 7,
       "oracleIT": 3
     },
     {
-      "market": "Kuwait",
-      "nonIT": 7,
-      "oracleIT": 3
-    },
-    {
-      "market": "Bahrain",
+      "market": "Singapore and Malaysia",
       "nonIT": 7,
       "oracleIT": 3
     }
   ],
   "preferredEmployees": {
     "nonIT": [
-      101,
+      100,
       500
     ],
     "oracleIT": [
@@ -79,9 +79,9 @@
     ]
   },
   "directTechnology": {
-    "existingNetSuite": 250,
-    "otherOracle": 90,
-    "migration": 45
+    "existingNetSuite": 385,
+    "otherOracle": 0,
+    "migration": 0
   },
   "partnerPractice": {
     "netSuite": 100,
@@ -89,5 +89,33 @@
     "staffing": 20
   },
   "delivery": "India offshore or hybrid; capability and buyer feasibility must be verified",
-  "rules": "No fabricated prospects, confirmed budget or intent; no confidential cross-client data. Planned targets separate from research-qualified accounts."
+  "rules": "No fabricated prospects, confirmed budget or intent; no confidential cross-client data. Planned targets separate from research-qualified accounts.",
+  "allowedEmployees": {
+    "nonIT": [
+      100,
+      1500
+    ],
+    "oracleIT": [
+      10,
+      1000
+    ]
+  },
+  "annualRevenueUSD": {
+    "nonIT": [
+      20000000,
+      300000000
+    ]
+  },
+  "softwareSaaS": "Separate end-user discovery reserve pending reconciliation with the approved 385 non-IT quota; never classify software product firms as Oracle delivery partners.",
+  "primaryServices": [
+    "Managed NetSuite application support",
+    "SuiteScript development",
+    "SuiteFlow automation",
+    "SuiteTalk integrations",
+    "OneWorld consolidation",
+    "Financial reporting",
+    "SuiteCommerce",
+    "Release Preview regression testing"
+  ],
+  "pricing": "No asserted savings or rates before client-specific comparable scope and pricing validation."
 }

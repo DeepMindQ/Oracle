@@ -100,8 +100,13 @@ def check_oracle(company):
     e=o.get("evidence")
     require(isinstance(e,dict) and {"market","core","headcount","technology"}<=set(e),"Market, core, workforce and Oracle relevance evidence required")
     require(all(source_field(v) for v in e.values()),"Every Oracle evidence claim needs source, date, type and value")
+    if segment=="nonIT":
+        rev=policy["revenueUSD"]["nonIT"]; rlo,rhi=o.get("revenueMinUSD"),o.get("revenueMaxUSD")
+        require(type(rlo) is int and type(rhi) is int and rev["min"]<=rlo<=rhi<=rev["max"] and "revenue" in e,"Direct account requires sourced annual revenue range within USD 20M–300M")
+    if "trigger" in e:
+        require(e["trigger"].get("triggerType") in policy["triggerTypes"] and date(e["trigger"].get("eventDate")),"Dated relevant buying signal required")
     ids=o.get("services")
-    allowed={s["id"] for s in policy["services"] if (int(s["id"][1:])>=22)==(segment=="oracleIT")}
+    allowed=set(policy["partnerServiceIds"] if segment=="oracleIT" else policy["directServiceIds"])
     require(isinstance(ids,list) and bool(ids) and all(i in allowed for i in ids) and len(ids)==len(set(ids)),"Relevant unique service IDs required")
     require(o.get("offshore","unknown") in {"unknown","yes"},"Offshore prohibition blocks admission")
     require(o.get("offshore")!="yes" or "offshore" in e,"Offshore suitability requires evidence")
