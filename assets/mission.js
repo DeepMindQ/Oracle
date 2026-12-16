@@ -1,6 +1,6 @@
-/* Mission 90 list-first workspace; legacy CRM remains available. */
+/* Mission 550 list-first workspace; legacy CRM remains available. */
 "use strict";
-const M90 = {version:"3.1.20 · P1", titles:{mission:"Mission 90",today:"Today",radar:"Live Opportunity Radar",actions:"Action Centre",direct:"Company Universe",partners:"Partner Intelligence",research:"Research Centre",archive:"Archived Accounts",signals:"Buying Signals",people:"Decision Makers",table:"All Records",pipeline:"Sales Pipeline",outreach:"Outreach Studio",field:"Field Sales Studio",meetings:"Meeting Intelligence",opportunities:"Opportunity & Presales",commercial:"Proposal & Commercial",linkedin:"LinkedIn Intelligence",forecast:"Revenue Forecast & Analytics",intelligence:"EmphoraSoft Intelligence Engine",executive:"Commercial Reporting",match:"EmphoraSoft Match (legacy)"}, page:60};
+const M90 = {version:"3.1.20 · P1", titles:{mission:"Mission 550",today:"Today",radar:"Live Opportunity Radar",actions:"Action Centre",direct:"Company Universe",partners:"Partner Intelligence",research:"Research Centre",archive:"Archived Accounts",signals:"Buying Signals",people:"Decision Makers",table:"All Records",pipeline:"Sales Pipeline",outreach:"Outreach Studio",field:"Field Sales Studio",meetings:"Meeting Intelligence",opportunities:"Opportunity & Presales",commercial:"Proposal & Commercial",linkedin:"LinkedIn Intelligence",forecast:"Revenue Forecast & Analytics",intelligence:"EmphoraSoft Intelligence Engine",executive:"Commercial Reporting",match:"EmphoraSoft Match (legacy)"}, page:60};
 const mDate=()=>new Date().toLocaleDateString("en-CA",{timeZone:"Asia/Dubai"});
 function mQ(c){return qualify(c,(S.state.companies[c.id]||{}).qualification,c.signals||[],new Date().toISOString().slice(0,10));}
 function mActive(c){return ["direct","partner"].includes(mQ(c).route)&&statusOf(c)!=="Disqualified";}
@@ -72,8 +72,8 @@ function mRender(){
   const candidates=all.filter(x=>x.q.route==="research"&&x.q.segment==="Non-IT candidate"&&mProspect(x.c));
   const rank=(a,b)=>mProspectRank(a.c,b.c);
   let rows=[],intro="",html="";
-  document.getElementById("viewTitle").textContent=M90.titles[v]||"Mission 90";
-  document.getElementById("topCounts").textContent=v==="mission"?"UAE market intelligence and commercial entry strategy":v==="today"?"Daily execution and evidence-led discovery":all.length+" accounts · "+candidates.length+" non-IT research candidates · "+direct.length+" qualified direct";
+  document.getElementById("viewTitle").textContent=M90.titles[v]||"Mission 550";
+  document.getElementById("topCounts").textContent=v==="mission"?"Global Oracle account intelligence and commercial entry strategy":v==="today"?"Daily execution and evidence-led discovery":all.length+" accounts · "+candidates.length+" non-IT research candidates · "+direct.length+" qualified direct";
   document.getElementById("viewFilters").innerHTML="";
   if(v==="mission"||v==="today"){
     intro="Business-first UAE prospecting. Research candidates remain usable for discovery; eligibility and confirmed opportunities are tracked separately.";

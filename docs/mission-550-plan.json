@@ -1,0 +1,93 @@
+{
+  "version": "EGI02-brand1",
+  "status": "research-plan-not-actual-accounts",
+  "target": 550,
+  "segments": {
+    "nonIT": 385,
+    "oracleIT": 165
+  },
+  "markets": [
+    {
+      "market": "USA",
+      "nonIT": 112,
+      "oracleIT": 48
+    },
+    {
+      "market": "UAE",
+      "nonIT": 56,
+      "oracleIT": 24
+    },
+    {
+      "market": "Saudi Arabia",
+      "nonIT": 42,
+      "oracleIT": 18
+    },
+    {
+      "market": "Canada",
+      "nonIT": 42,
+      "oracleIT": 18
+    },
+    {
+      "market": "Singapore",
+      "nonIT": 28,
+      "oracleIT": 12
+    },
+    {
+      "market": "Malaysia",
+      "nonIT": 28,
+      "oracleIT": 12
+    },
+    {
+      "market": "UK",
+      "nonIT": 21,
+      "oracleIT": 9
+    },
+    {
+      "market": "Australia",
+      "nonIT": 21,
+      "oracleIT": 9
+    },
+    {
+      "market": "Qatar",
+      "nonIT": 14,
+      "oracleIT": 6
+    },
+    {
+      "market": "Oman",
+      "nonIT": 7,
+      "oracleIT": 3
+    },
+    {
+      "market": "Kuwait",
+      "nonIT": 7,
+      "oracleIT": 3
+    },
+    {
+      "market": "Bahrain",
+      "nonIT": 7,
+      "oracleIT": 3
+    }
+  ],
+  "preferredEmployees": {
+    "nonIT": [
+      101,
+      500
+    ],
+    "oracleIT": [
+      51,
+      250
+    ]
+  },
+  "directTechnology": {
+    "existingNetSuite": 250,
+    "otherOracle": 90,
+    "migration": 45
+  },
+  "partnerPractice": {
+    "netSuite": 100,
+    "broaderOracle": 45,
+    "staffing": 20
+  },
+  "delivery": "India offshore or hybrid; capability and buyer feasibility must be verified",
+  "rules": "No fabricated prospects, confirmed budget or intent; no confidential cross-client data. Planned targets separate from research-qualified accounts."
+}

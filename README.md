@@ -1,4 +1,4 @@
-# EmphoraSoft Growth Intelligence — EGI01 candidate
+# EmphoraSoft Growth Intelligence — Mission 550
 
 Private independent engineering snapshot. Production datasets begin empty. This is a local engineering candidate, not an accepted production deployment. Existing market and service rules intentionally remain unchanged until the next phase.
 
