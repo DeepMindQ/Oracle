@@ -5,7 +5,7 @@ window.SEED_META = {
  "version": "3.1.3",
  "builtAt": "2026-12-16T14:37:30+00:00",
  "buildDate": "2026-12-16",
- "total": 40,
+ "total": 50,
  "signals": 0,
  "companiesWithSignals": 0,
  "industries": {
@@ -14,15 +14,16 @@ window.SEED_META = {
   "energy": 4,
   "health": 3,
   "hospitality": 3,
-  "industrial": 8,
-  "it": 12,
-  "logistics": 1,
+  "industrial": 12,
+  "it": 15,
+  "logistics": 2,
   "realestate": 2,
-  "retail": 5
+  "retail": 6,
+  "telecom": 1
  },
  "segments": {
-  "ICP": 28,
-  "STAFFING": 12
+  "ICP": 35,
+  "STAFFING": 15
  },
  "sweep": "three-hour scheduled Google/Bing sweep + curated research drops"
 };

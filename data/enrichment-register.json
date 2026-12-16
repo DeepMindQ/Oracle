@@ -1,5 +1,5 @@
 {
-  "scope": 40,
+  "scope": 50,
   "asOf": "2026-12-16",
   "definition": "No initial customer records; source evidence required.",
   "accounts": [
@@ -16,6 +16,16 @@
     {
       "id": "aarialife-technologies",
       "name": "Aarialife Technologies",
+      "industry": "it",
+      "seedSize": "100-500",
+      "companyResearchFields": 5,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
+      "id": "accrete-consulting",
+      "name": "Accrete Consulting",
       "industry": "it",
       "seedSize": "100-500",
       "companyResearchFields": 5,
@@ -114,9 +124,29 @@
       "status": "partial-evidence"
     },
     {
+      "id": "brooks-hire",
+      "name": "Brooks Hire Service / Brooks Group",
+      "industry": "industrial",
+      "seedSize": "100-500",
+      "companyResearchFields": 6,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
       "id": "camilla-australia",
       "name": "CAMILLA",
       "industry": "retail",
+      "seedSize": "100-500",
+      "companyResearchFields": 6,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
+      "id": "day-wireless",
+      "name": "Day Wireless Systems",
+      "industry": "telecom",
       "seedSize": "100-500",
       "companyResearchFields": 6,
       "legacyContacts": 0,
@@ -129,6 +159,16 @@
       "industry": "industrial",
       "seedSize": "100-500",
       "companyResearchFields": 6,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
+      "id": "dkc",
+      "name": "DKC (Dan Klores Communications)",
+      "industry": "industrial",
+      "seedSize": "100-500",
+      "companyResearchFields": 5,
       "legacyContacts": 0,
       "reviewedContacts": 0,
       "status": "partial-evidence"
@@ -184,6 +224,16 @@
       "status": "partial-evidence"
     },
     {
+      "id": "freight-flex",
+      "name": "Freight Flex",
+      "industry": "logistics",
+      "seedSize": "100-500",
+      "companyResearchFields": 5,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
       "id": "gachina-landscape-management",
       "name": "Gachina Landscape Management",
       "industry": "realestate",
@@ -229,6 +279,16 @@
       "industry": "edu",
       "seedSize": "100-500",
       "companyResearchFields": 6,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
+      "id": "luxent",
+      "name": "Luxent",
+      "industry": "it",
+      "seedSize": "100-500",
+      "companyResearchFields": 5,
       "legacyContacts": 0,
       "reviewedContacts": 0,
       "status": "partial-evidence"
@@ -294,11 +354,41 @@
       "status": "partial-evidence"
     },
     {
+      "id": "picarro",
+      "name": "Picarro",
+      "industry": "industrial",
+      "seedSize": "100-500",
+      "companyResearchFields": 6,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
+      "id": "projectline-solutions",
+      "name": "ProjectLine Solutions",
+      "industry": "it",
+      "seedSize": "<100",
+      "companyResearchFields": 5,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
       "id": "sama-systems",
       "name": "SAMA Systems",
       "industry": "it",
       "seedSize": "100-500",
       "companyResearchFields": 5,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
+      "id": "shine-technologies",
+      "name": "SHINE Technologies",
+      "industry": "industrial",
+      "seedSize": "100-500",
+      "companyResearchFields": 6,
       "legacyContacts": 0,
       "reviewedContacts": 0,
       "status": "partial-evidence"
@@ -359,6 +449,16 @@
       "industry": "it",
       "seedSize": "<100",
       "companyResearchFields": 5,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
+      "id": "therabody",
+      "name": "Therabody",
+      "industry": "retail",
+      "seedSize": "100-500",
+      "companyResearchFields": 6,
       "legacyContacts": 0,
       "reviewedContacts": 0,
       "status": "partial-evidence"

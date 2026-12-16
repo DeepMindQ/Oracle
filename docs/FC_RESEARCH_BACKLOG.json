@@ -1,8 +1,8 @@
 {
   "asOf": "2026-12-16",
   "stats": {
-    "scope": 40,
-    "partial": 40,
+    "scope": 50,
+    "partial": 50,
     "remaining": 0,
     "queue": 0,
     "tiers": {
@@ -11,7 +11,7 @@
       "3": 0,
       "4": 0
     },
-    "withCompanyEvidence": 40,
+    "withCompanyEvidence": 50,
     "withFivePublishedRoles": 0
   },
   "priority500": [],

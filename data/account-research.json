@@ -1748,6 +1748,431 @@
           "dateType": "accessed"
         }
       }
+    },
+    "freight-flex": {
+      "fields": {
+        "overview": {
+          "value": "Freight Flex — Freight brokerage and cross-border logistics",
+          "source": "https://www.freightflex.com/company/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "business": {
+          "value": "Freight brokerage and cross-border logistics",
+          "source": "https://www.freightflex.com/company/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "locations": {
+          "value": "Denton, Texas, USA",
+          "source": "https://www.linkedin.com/company/freightflex",
+          "date": "2026-12-16",
+          "kind": "Company source",
+          "dateType": "accessed"
+        },
+        "headcount": {
+          "value": "Oracle customer story: 100–249 employees.",
+          "source": "https://www.netsuite.com/portal/customer-testimonials/freight-flex-transportation-logistics.shtml",
+          "date": "2026-12-16",
+          "kind": "Oracle or implementation partner case study",
+          "dateType": "accessed"
+        },
+        "technology": {
+          "value": "Oracle customer story reports 100–249 employees and use of NetSuite for finance, close workflows and emerging AI capabilities.",
+          "source": "https://www.netsuite.com/portal/customer-testimonials/freight-flex-transportation-logistics.shtml",
+          "date": "2026-12-16",
+          "kind": "Oracle or implementation partner publication",
+          "dateType": "accessed"
+        }
+      }
+    },
+    "dkc": {
+      "fields": {
+        "overview": {
+          "value": "DKC (Dan Klores Communications) — Public relations and communications agency",
+          "source": "https://dkcnews.com/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "business": {
+          "value": "Public relations and communications agency",
+          "source": "https://dkcnews.com/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "locations": {
+          "value": "New York, USA",
+          "source": "https://www.linkedin.com/company/dkc",
+          "date": "2026-12-16",
+          "kind": "Company source",
+          "dateType": "accessed"
+        },
+        "headcount": {
+          "value": "201–500 employees; source-reported company LinkedIn band",
+          "source": "https://www.linkedin.com/company/dkc",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "technology": {
+          "value": "NetSuite customer video describes deployment of ERP, SuitePeople and SuiteProjects; LinkedIn reports 201–500 employees, with a higher associated-profile count.",
+          "source": "https://www.youtube.com/watch?v=PHnfYxug8UI",
+          "date": "2026-12-16",
+          "kind": "Oracle or implementation partner publication",
+          "dateType": "accessed"
+        }
+      }
+    },
+    "day-wireless": {
+      "fields": {
+        "overview": {
+          "value": "Day Wireless Systems — Wireless communications equipment, rentals, field services and systems integration",
+          "source": "https://www.daywireless.com/company/our-company.htm",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "business": {
+          "value": "Wireless communications equipment, rentals, field services and systems integration",
+          "source": "https://www.daywireless.com/company/our-company.htm",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "locations": {
+          "value": "Milwaukie, Oregon, USA",
+          "source": "https://www.linkedin.com/company/day-wireless-systems",
+          "date": "2026-12-16",
+          "kind": "Company source",
+          "dateType": "accessed"
+        },
+        "headcount": {
+          "value": "LinkedIn 201–500; implementation partner reports 500+ after expansion; current exact headcount unresolved, both sources indicate mid-market scale.",
+          "source": "https://www.linkedin.com/company/day-wireless-systems",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "technology": {
+          "value": "Luxent documents NetSuite rental, service and billing workflows and ongoing intercompany optimisation. LinkedIn states 201–500 employees; Luxent describes scaling to 500+; exact current workforce requires reconciliation.",
+          "source": "https://luxent.com/success/day-wireless",
+          "date": "2026-12-16",
+          "kind": "Oracle or implementation partner publication",
+          "dateType": "accessed"
+        },
+        "vendors": {
+          "value": "Luxent — documented relationship; current scope to verify",
+          "source": "https://luxent.com/success/day-wireless",
+          "date": "2026-12-16",
+          "kind": "Case study",
+          "dateType": "accessed"
+        }
+      }
+    },
+    "picarro": {
+      "fields": {
+        "overview": {
+          "value": "Picarro — Scientific instruments and greenhouse gas monitoring solutions",
+          "source": "https://www.picarro.com/company",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "business": {
+          "value": "Scientific instruments and greenhouse gas monitoring solutions",
+          "source": "https://www.picarro.com/company",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "locations": {
+          "value": "Santa Clara, California, USA",
+          "source": "https://ga.linkedin.com/company/picarro-inc-",
+          "date": "2026-12-16",
+          "kind": "Company source",
+          "dateType": "accessed"
+        },
+        "headcount": {
+          "value": "201–500 employees; source-reported company LinkedIn band",
+          "source": "https://ga.linkedin.com/company/picarro-inc-",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "technology": {
+          "value": "Luxent documents custom NetSuite quote-to-cash workflows for Picarro; LinkedIn and Wellfound report 201–500 employees.",
+          "source": "https://luxent.com/success/picarro",
+          "date": "2026-12-16",
+          "kind": "Oracle or implementation partner publication",
+          "dateType": "accessed"
+        },
+        "vendors": {
+          "value": "Luxent — documented relationship; current scope to verify",
+          "source": "https://luxent.com/success/picarro",
+          "date": "2026-12-16",
+          "kind": "Case study",
+          "dateType": "accessed"
+        }
+      }
+    },
+    "shine-technologies": {
+      "fields": {
+        "overview": {
+          "value": "SHINE Technologies — Fusion technology and medical isotope manufacturing",
+          "source": "https://www.shinefusion.com/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "business": {
+          "value": "Fusion technology and medical isotope manufacturing",
+          "source": "https://www.shinefusion.com/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "locations": {
+          "value": "Janesville, Wisconsin, USA",
+          "source": "https://www.linkedin.com/company/shinefusion",
+          "date": "2026-12-16",
+          "kind": "Company source",
+          "dateType": "accessed"
+        },
+        "headcount": {
+          "value": "201–500 employees; source-reported company LinkedIn band",
+          "source": "https://www.linkedin.com/company/shinefusion",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "technology": {
+          "value": "Luxent describes SHINE's replacement of legacy ERP with NetSuite, including an FDA-validated go-live; LinkedIn reports 201–500 employees.",
+          "source": "https://luxent.com/success/shine-medical",
+          "date": "2026-12-16",
+          "kind": "Oracle or implementation partner publication",
+          "dateType": "accessed"
+        },
+        "vendors": {
+          "value": "Luxent — documented relationship; current scope to verify",
+          "source": "https://luxent.com/success/shine-medical",
+          "date": "2026-12-16",
+          "kind": "Case study",
+          "dateType": "accessed"
+        }
+      }
+    },
+    "therabody": {
+      "fields": {
+        "overview": {
+          "value": "Therabody — Wellness devices and multichannel retail",
+          "source": "https://www.therabody.com/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "business": {
+          "value": "Wellness devices and multichannel retail",
+          "source": "https://www.therabody.com/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "locations": {
+          "value": "Los Angeles, USA",
+          "source": "https://www.linkedin.com/company/therabody",
+          "date": "2026-12-16",
+          "kind": "Company source",
+          "dateType": "accessed"
+        },
+        "headcount": {
+          "value": "201–500 employees; source-reported company LinkedIn band",
+          "source": "https://www.linkedin.com/company/therabody",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "technology": {
+          "value": "Avalara's 2026 case study confirms NetSuite ERP and tax integration; Luxent documents Salesforce–NetSuite integration. LinkedIn reports 201–500 employees.",
+          "source": "https://www.avalara.com/us/en/about/customer-stories/therabody.html",
+          "date": "2026-12-16",
+          "kind": "Oracle or implementation partner publication",
+          "dateType": "accessed"
+        },
+        "vendors": {
+          "value": "Luxent / Avalara (integration providers) — documented relationship; current scope to verify",
+          "source": "https://www.avalara.com/us/en/about/customer-stories/therabody.html",
+          "date": "2026-12-16",
+          "kind": "Case study",
+          "dateType": "accessed"
+        }
+      }
+    },
+    "brooks-hire": {
+      "fields": {
+        "overview": {
+          "value": "Brooks Hire Service / Brooks Group — Construction and earthmoving equipment hire and related group services",
+          "source": "https://brookshire.com.au/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "business": {
+          "value": "Construction and earthmoving equipment hire and related group services",
+          "source": "https://brookshire.com.au/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "locations": {
+          "value": "Perth, Australia",
+          "source": "https://brookshire.com.au/",
+          "date": "2026-12-16",
+          "kind": "Company source",
+          "dateType": "accessed"
+        },
+        "headcount": {
+          "value": "RSM recent group case study: nearly 400 employees; approximate range, not a legal entity count.",
+          "source": "https://www.rsm.global/australia/australia/client-story/brooks-hire",
+          "date": "2026-12-16",
+          "kind": "Oracle or implementation partner case study",
+          "dateType": "accessed"
+        },
+        "technology": {
+          "value": "RSM's recent case study reports almost 400 group employees and NetSuite expansion across almost the whole group. The range is approximate; group rather than legal-entity headcount.",
+          "source": "https://www.rsm.global/australia/australia/client-story/brooks-hire",
+          "date": "2026-12-16",
+          "kind": "Oracle or implementation partner publication",
+          "dateType": "accessed"
+        },
+        "vendors": {
+          "value": "RSM — documented relationship; current scope to verify",
+          "source": "https://www.rsm.global/australia/australia/client-story/brooks-hire",
+          "date": "2026-12-16",
+          "kind": "Case study",
+          "dateType": "accessed"
+        }
+      }
+    },
+    "projectline-solutions": {
+      "fields": {
+        "overview": {
+          "value": "ProjectLine Solutions — ERP implementation and support for SMEs",
+          "source": "https://www.projectline.ca/company",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "business": {
+          "value": "ERP implementation and support for SMEs",
+          "source": "https://www.projectline.ca/company",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "locations": {
+          "value": "Saskatoon, Canada",
+          "source": "https://ca.linkedin.com/company/projectline-solutions-inc-",
+          "date": "2026-12-16",
+          "kind": "Company source",
+          "dateType": "accessed"
+        },
+        "headcount": {
+          "value": "11–50 employees; source-reported company LinkedIn band",
+          "source": "https://ca.linkedin.com/company/projectline-solutions-inc-",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "technology": {
+          "value": "Company announcement confirms joining Oracle NetSuite Solution Provider Program; LinkedIn states 11–50 staff.",
+          "source": "https://www.projectline.ca/news-events/projectline-joins-netsuite-solution-provider-program",
+          "date": "2026-12-16",
+          "kind": "Oracle or implementation partner publication",
+          "dateType": "accessed"
+        }
+      }
+    },
+    "luxent": {
+      "fields": {
+        "overview": {
+          "value": "Luxent — NetSuite implementation, integration and managed services consultancy",
+          "source": "https://luxent.com/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "business": {
+          "value": "NetSuite implementation, integration and managed services consultancy",
+          "source": "https://luxent.com/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "locations": {
+          "value": "Aliso Viejo, California, USA",
+          "source": "https://www.linkedin.com/company/luxent",
+          "date": "2026-12-16",
+          "kind": "Company source",
+          "dateType": "accessed"
+        },
+        "headcount": {
+          "value": "51–200 employees; source-reported company LinkedIn band",
+          "source": "https://www.linkedin.com/company/luxent",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "technology": {
+          "value": "Oracle NetSuite Partner Community lists Luxent among 2026 Solution Provider Spotlight Award winners; company profile confirms 51–200 staff.",
+          "source": "https://www.linkedin.com/showcase/netsuite-partner-community/",
+          "date": "2026-12-16",
+          "kind": "Oracle or implementation partner publication",
+          "dateType": "accessed"
+        }
+      }
+    },
+    "accrete-consulting": {
+      "fields": {
+        "overview": {
+          "value": "Accrete Consulting — ERP, field service and business process consulting",
+          "source": "https://accrete.com/about-us/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "business": {
+          "value": "ERP, field service and business process consulting",
+          "source": "https://accrete.com/about-us/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "locations": {
+          "value": "Colorado Springs, USA",
+          "source": "https://www.linkedin.com/company/accrete-consulting",
+          "date": "2026-12-16",
+          "kind": "Company source",
+          "dateType": "accessed"
+        },
+        "headcount": {
+          "value": "51–200 employees; source-reported company LinkedIn band",
+          "source": "https://www.linkedin.com/company/accrete-consulting",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "technology": {
+          "value": "Oracle partner spotlight listing and Accrete's NetSuite practice page establish relevance; LinkedIn states 51–200 staff. Existing India presence is noted.",
+          "source": "https://www.netsuite.com/portal/partners/find-a-partner.shtml?filter_region=North+America&page=1&tab=spotlight-awards",
+          "date": "2026-12-16",
+          "kind": "Oracle or implementation partner publication",
+          "dateType": "accessed"
+        }
+      }
     }
   },
   "signals": []
