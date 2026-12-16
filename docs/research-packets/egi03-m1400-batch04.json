@@ -1,0 +1,1681 @@
+{
+  "status": "source-recorded discovery; commercial qualification pending",
+  "asOf": "2026-12-16",
+  "batch": {
+    "nonIT": 7,
+    "oracleIT": 3
+  },
+  "candidates": [
+    {
+      "company": {
+        "id": "filli-cafe",
+        "n": "FiLLi Cafe",
+        "ind": "hospitality",
+        "sub": "Food and beverage café chain",
+        "seg": "ICP",
+        "city": "Dubai",
+        "size": "100-500",
+        "hq": "UAE",
+        "conf": "med",
+        "tech": 2,
+        "web": "fillicafe.com",
+        "note": "Discovery hypothesis: Explore store-to-finance integrations, inventory reconciliation and group reporting with Dubai finance leadership; verify incumbent support and current requirements.",
+        "swept": "2026-12-16",
+        "src": "ae07-admission",
+        "oracle": {
+          "market": "UAE",
+          "segment": "nonIT",
+          "headcountMin": 201,
+          "headcountMax": 500,
+          "relevance": "netsuite-existing",
+          "services": [
+            "S02",
+            "S05",
+            "S06",
+            "S09"
+          ],
+          "offshore": "unknown",
+          "evidence": {
+            "market": {
+              "value": "Dubai, UAE",
+              "source": "https://in.linkedin.com/company/filli-cafe",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "core": {
+              "value": "Food and beverage café chain",
+              "source": "https://fillicafe.com/stores/uae",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "headcount": {
+              "value": "201–500 employees; source-reported LinkedIn band, not audited",
+              "source": "https://in.linkedin.com/company/filli-cafe",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "technology": {
+              "value": "NetSuite customer video describes use of NetSuite to connect finance, inventory and reporting across international café operations.",
+              "source": "https://www.youtube.com/watch?v=Zpmu5Gm8a6o",
+              "date": "2026-12-16",
+              "kind": "Company or implementation partner publication",
+              "dateType": "accessed"
+            },
+            "professionalProfile": {
+              "value": "https://in.linkedin.com/company/filli-cafe",
+              "source": "https://in.linkedin.com/company/filli-cafe",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            }
+          },
+          "research": {
+            "website": {
+              "value": "https://fillicafe.com",
+              "source": "https://fillicafe.com/stores/uae",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "hq": {
+              "value": "Dubai, UAE",
+              "source": "https://in.linkedin.com/company/filli-cafe",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "employees": {
+              "value": "201–500 employees; source-reported LinkedIn band, not audited",
+              "source": "https://in.linkedin.com/company/filli-cafe",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "businessModel": {
+              "value": "Food and beverage café chain",
+              "source": "https://fillicafe.com/stores/uae",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "oracleProduct": {
+              "value": "NetSuite customer video describes use of NetSuite to connect finance, inventory and reporting across international café operations.",
+              "source": "https://www.youtube.com/watch?v=Zpmu5Gm8a6o",
+              "date": "2026-12-16",
+              "kind": "Company or implementation partner publication",
+              "dateType": "accessed"
+            }
+          }
+        }
+      },
+      "evidence": {
+        "route": "direct-discovery",
+        "ownership": "unknown",
+        "offshore": "unknown",
+        "headcount": null,
+        "eligibility": "unconfirmed",
+        "identitySource": "https://fillicafe.com/stores/uae",
+        "marketSource": "https://in.linkedin.com/company/filli-cafe",
+        "relevanceSource": "https://www.youtube.com/watch?v=Zpmu5Gm8a6o",
+        "identity": "FiLLi Cafe",
+        "marketPresence": "Dubai, UAE",
+        "commercialRationale": "Explore store-to-finance integrations, inventory reconciliation and group reporting with Dubai finance leadership; verify incumbent support and current requirements.",
+        "limitations": "Source-reported workforce, not audited. Revenue, continued ERP use, current support contract, buying intent, authority, budget and offshore acceptance require verification. 201–500 employees; source-reported LinkedIn band, not audited",
+        "observed": "2026-12-16",
+        "admittedId": "filli-cafe"
+      },
+      "fields": {
+        "overview": {
+          "value": "FiLLi Cafe — Food and beverage café chain",
+          "source": "https://fillicafe.com/stores/uae",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "business": {
+          "value": "Food and beverage café chain",
+          "source": "https://fillicafe.com/stores/uae",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "locations": {
+          "value": "Dubai, UAE",
+          "source": "https://in.linkedin.com/company/filli-cafe",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "headcount": {
+          "value": "201–500 employees; source-reported LinkedIn band, not audited",
+          "source": "https://in.linkedin.com/company/filli-cafe",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "technology": {
+          "value": "NetSuite customer video describes use of NetSuite to connect finance, inventory and reporting across international café operations.",
+          "source": "https://www.youtube.com/watch?v=Zpmu5Gm8a6o",
+          "date": "2026-12-16",
+          "kind": "Company or implementation partner publication",
+          "dateType": "accessed"
+        }
+      }
+    },
+    {
+      "company": {
+        "id": "signworks",
+        "n": "SignWorks",
+        "ind": "industrial",
+        "sub": "Custom retail fixtures, visual merchandising and fabrication",
+        "seg": "ICP",
+        "city": "Dubai",
+        "size": "500-1000",
+        "hq": "UAE",
+        "conf": "med",
+        "tech": 2,
+        "web": "signworks.ae",
+        "note": "Discovery hypothesis: Discuss project costing, progress-billing customisations and work-order reporting with Dubai finance and operations; establish Folio3 contract boundaries.",
+        "swept": "2026-12-16",
+        "src": "ae07-admission",
+        "oracle": {
+          "market": "UAE",
+          "segment": "nonIT",
+          "headcountMin": 501,
+          "headcountMax": 1000,
+          "relevance": "netsuite-existing",
+          "services": [
+            "S02",
+            "S04",
+            "S05",
+            "S09"
+          ],
+          "offshore": "unknown",
+          "evidence": {
+            "market": {
+              "value": "Dubai, UAE",
+              "source": "https://www.linkedin.com/company/signworksllc/",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "core": {
+              "value": "Custom retail fixtures, visual merchandising and fabrication",
+              "source": "https://signworks.ae/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "headcount": {
+              "value": "501–1000 employees; source-reported LinkedIn band, not audited",
+              "source": "https://www.linkedin.com/company/signworksllc/",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "technology": {
+              "value": "Folio3 documents SuiteSuccess ERP and custom project manufacturing, work orders and progress billing.",
+              "source": "https://netsuite.folio3.com/success-stories/signworks/",
+              "date": "2026-12-16",
+              "kind": "Company or implementation partner publication",
+              "dateType": "accessed"
+            },
+            "professionalProfile": {
+              "value": "https://www.linkedin.com/company/signworksllc/",
+              "source": "https://www.linkedin.com/company/signworksllc/",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            }
+          },
+          "research": {
+            "website": {
+              "value": "https://signworks.ae",
+              "source": "https://signworks.ae/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "hq": {
+              "value": "Dubai, UAE",
+              "source": "https://www.linkedin.com/company/signworksllc/",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "employees": {
+              "value": "501–1000 employees; source-reported LinkedIn band, not audited",
+              "source": "https://www.linkedin.com/company/signworksllc/",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "businessModel": {
+              "value": "Custom retail fixtures, visual merchandising and fabrication",
+              "source": "https://signworks.ae/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "oracleProduct": {
+              "value": "Folio3 documents SuiteSuccess ERP and custom project manufacturing, work orders and progress billing.",
+              "source": "https://netsuite.folio3.com/success-stories/signworks/",
+              "date": "2026-12-16",
+              "kind": "Company or implementation partner publication",
+              "dateType": "accessed"
+            },
+            "implementationPartner": {
+              "value": "Folio3 — documented implementation relationship; current contract unknown unless explicitly recorded",
+              "source": "https://netsuite.folio3.com/success-stories/signworks/",
+              "date": "2026-12-16",
+              "kind": "Implementation partner case study",
+              "dateType": "accessed"
+            }
+          }
+        }
+      },
+      "evidence": {
+        "route": "direct-discovery",
+        "ownership": "unknown",
+        "offshore": "unknown",
+        "headcount": null,
+        "eligibility": "unconfirmed",
+        "identitySource": "https://signworks.ae/",
+        "marketSource": "https://www.linkedin.com/company/signworksllc/",
+        "relevanceSource": "https://netsuite.folio3.com/success-stories/signworks/",
+        "identity": "SignWorks",
+        "marketPresence": "Dubai, UAE",
+        "commercialRationale": "Discuss project costing, progress-billing customisations and work-order reporting with Dubai finance and operations; establish Folio3 contract boundaries.",
+        "limitations": "Source-reported workforce, not audited. Revenue, continued ERP use, current support contract, buying intent, authority, budget and offshore acceptance require verification. 501–1000 employees; source-reported LinkedIn band, not audited",
+        "observed": "2026-12-16",
+        "admittedId": "signworks"
+      },
+      "fields": {
+        "overview": {
+          "value": "SignWorks — Custom retail fixtures, visual merchandising and fabrication",
+          "source": "https://signworks.ae/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "business": {
+          "value": "Custom retail fixtures, visual merchandising and fabrication",
+          "source": "https://signworks.ae/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "locations": {
+          "value": "Dubai, UAE",
+          "source": "https://www.linkedin.com/company/signworksllc/",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "headcount": {
+          "value": "501–1000 employees; source-reported LinkedIn band, not audited",
+          "source": "https://www.linkedin.com/company/signworksllc/",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "technology": {
+          "value": "Folio3 documents SuiteSuccess ERP and custom project manufacturing, work orders and progress billing.",
+          "source": "https://netsuite.folio3.com/success-stories/signworks/",
+          "date": "2026-12-16",
+          "kind": "Company or implementation partner publication",
+          "dateType": "accessed"
+        },
+        "vendors": {
+          "value": "Folio3 — documented implementation relationship; current contract unknown unless explicitly recorded",
+          "source": "https://netsuite.folio3.com/success-stories/signworks/",
+          "date": "2026-12-16",
+          "kind": "Implementation partner case study",
+          "dateType": "accessed"
+        }
+      }
+    },
+    {
+      "company": {
+        "id": "flomax-compression",
+        "n": "Flomax Compression Ltd.",
+        "ind": "energy",
+        "sub": "Natural gas compression field services, parts and maintenance",
+        "seg": "ICP",
+        "city": "Drumheller",
+        "size": "100-500",
+        "hq": "Canada",
+        "conf": "med",
+        "tech": 2,
+        "web": "flomaxcompression.com",
+        "note": "Discovery hypothesis: Explore complementary support for time-entry customisations and field-service integrations; the documented ongoing Plative engagement is a material incumbent barrier.",
+        "swept": "2026-12-16",
+        "src": "ae07-admission",
+        "oracle": {
+          "market": "Canada",
+          "segment": "nonIT",
+          "headcountMin": 101,
+          "headcountMax": 200,
+          "relevance": "netsuite-existing",
+          "services": [
+            "S02",
+            "S04",
+            "S06",
+            "S08"
+          ],
+          "offshore": "unknown",
+          "evidence": {
+            "market": {
+              "value": "Drumheller, Canada",
+              "source": "https://www.linkedin.com/company/flomax-compression-ltd-",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "core": {
+              "value": "Natural gas compression field services, parts and maintenance",
+              "source": "https://www.flomaxcompression.com/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "headcount": {
+              "value": "Partner reports over 100 employees; LinkedIn band 51–200; discovery range 101–200, current exact count unverified.",
+              "source": "https://plative.com/client/flomax/",
+              "date": "2026-12-16",
+              "kind": "Implementation partner case study",
+              "dateType": "accessed"
+            },
+            "technology": {
+              "value": "Plative documents NetSuite OneWorld and Field Service Management, including offline work capture and customised time entry. Partner states the business surpassed 100 employees; LinkedIn reports 51–200.",
+              "source": "https://plative.com/client/flomax/",
+              "date": "2026-12-16",
+              "kind": "Company or implementation partner publication",
+              "dateType": "accessed"
+            },
+            "professionalProfile": {
+              "value": "https://www.linkedin.com/company/flomax-compression-ltd-",
+              "source": "https://www.linkedin.com/company/flomax-compression-ltd-",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            }
+          },
+          "research": {
+            "website": {
+              "value": "https://flomaxcompression.com",
+              "source": "https://www.flomaxcompression.com/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "hq": {
+              "value": "Drumheller, Canada",
+              "source": "https://www.linkedin.com/company/flomax-compression-ltd-",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "employees": {
+              "value": "Partner reports over 100 employees; LinkedIn band 51–200; discovery range 101–200, current exact count unverified.",
+              "source": "https://plative.com/client/flomax/",
+              "date": "2026-12-16",
+              "kind": "Implementation partner case study",
+              "dateType": "accessed"
+            },
+            "businessModel": {
+              "value": "Natural gas compression field services, parts and maintenance",
+              "source": "https://www.flomaxcompression.com/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "oracleProduct": {
+              "value": "Plative documents NetSuite OneWorld and Field Service Management, including offline work capture and customised time entry. Partner states the business surpassed 100 employees; LinkedIn reports 51–200.",
+              "source": "https://plative.com/client/flomax/",
+              "date": "2026-12-16",
+              "kind": "Company or implementation partner publication",
+              "dateType": "accessed"
+            },
+            "implementationPartner": {
+              "value": "Plative — documented implementation relationship; current contract unknown unless explicitly recorded",
+              "source": "https://plative.com/client/flomax/",
+              "date": "2026-12-16",
+              "kind": "Implementation partner case study",
+              "dateType": "accessed"
+            }
+          }
+        }
+      },
+      "evidence": {
+        "route": "direct-discovery",
+        "ownership": "unknown",
+        "offshore": "unknown",
+        "headcount": null,
+        "eligibility": "unconfirmed",
+        "identitySource": "https://www.flomaxcompression.com/",
+        "marketSource": "https://www.linkedin.com/company/flomax-compression-ltd-",
+        "relevanceSource": "https://plative.com/client/flomax/",
+        "identity": "Flomax Compression Ltd.",
+        "marketPresence": "Drumheller, Canada",
+        "commercialRationale": "Explore complementary support for time-entry customisations and field-service integrations; the documented ongoing Plative engagement is a material incumbent barrier.",
+        "limitations": "Source-reported workforce, not audited. Revenue, continued ERP use, current support contract, buying intent, authority, budget and offshore acceptance require verification. Partner reports over 100 employees; LinkedIn band 51–200; discovery range 101–200, current exact count unverified.",
+        "observed": "2026-12-16",
+        "admittedId": "flomax-compression"
+      },
+      "fields": {
+        "overview": {
+          "value": "Flomax Compression Ltd. — Natural gas compression field services, parts and maintenance",
+          "source": "https://www.flomaxcompression.com/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "business": {
+          "value": "Natural gas compression field services, parts and maintenance",
+          "source": "https://www.flomaxcompression.com/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "locations": {
+          "value": "Drumheller, Canada",
+          "source": "https://www.linkedin.com/company/flomax-compression-ltd-",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "headcount": {
+          "value": "Partner reports over 100 employees; LinkedIn band 51–200; discovery range 101–200, current exact count unverified.",
+          "source": "https://plative.com/client/flomax/",
+          "date": "2026-12-16",
+          "kind": "Implementation partner case study",
+          "dateType": "accessed"
+        },
+        "technology": {
+          "value": "Plative documents NetSuite OneWorld and Field Service Management, including offline work capture and customised time entry. Partner states the business surpassed 100 employees; LinkedIn reports 51–200.",
+          "source": "https://plative.com/client/flomax/",
+          "date": "2026-12-16",
+          "kind": "Company or implementation partner publication",
+          "dateType": "accessed"
+        },
+        "vendors": {
+          "value": "Plative — documented implementation relationship; current contract unknown unless explicitly recorded",
+          "source": "https://plative.com/client/flomax/",
+          "date": "2026-12-16",
+          "kind": "Implementation partner case study",
+          "dateType": "accessed"
+        }
+      }
+    },
+    {
+      "company": {
+        "id": "mackenzie-childs",
+        "n": "MacKenzie-Childs",
+        "ind": "retail",
+        "sub": "Home decor, ceramics, furniture and specialty retail",
+        "seg": "ICP",
+        "city": "Aurora",
+        "size": "100-500",
+        "hq": "USA",
+        "conf": "med",
+        "tech": 2,
+        "web": "mackenzie-childs.com",
+        "note": "Discovery hypothesis: Explore NetSuite inventory reporting, peak-season integration resilience and supplementary ERP support without assuming deficiencies in the existing WMS.",
+        "swept": "2026-12-16",
+        "src": "ae07-admission",
+        "oracle": {
+          "market": "USA",
+          "segment": "nonIT",
+          "headcountMin": 201,
+          "headcountMax": 500,
+          "relevance": "netsuite-existing",
+          "services": [
+            "S02",
+            "S04",
+            "S06",
+            "S09"
+          ],
+          "offshore": "unknown",
+          "evidence": {
+            "market": {
+              "value": "Aurora, USA",
+              "source": "https://www.linkedin.com/company/mackenzie-childs-llc",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "core": {
+              "value": "Home decor, ceramics, furniture and specialty retail",
+              "source": "https://www.mackenzie-childs.com/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "headcount": {
+              "value": "201–500 employees; source-reported LinkedIn band, not audited",
+              "source": "https://www.linkedin.com/company/mackenzie-childs-llc",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "technology": {
+              "value": "RF-SMART documents WMS and shipping solutions deployed in the retailer's existing NetSuite environment.",
+              "source": "https://www.rfsmart.com/netsuite/case-study/mackenzie-childs",
+              "date": "2026-12-16",
+              "kind": "Company or implementation partner publication",
+              "dateType": "accessed"
+            },
+            "professionalProfile": {
+              "value": "https://www.linkedin.com/company/mackenzie-childs-llc",
+              "source": "https://www.linkedin.com/company/mackenzie-childs-llc",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            }
+          },
+          "research": {
+            "website": {
+              "value": "https://mackenzie-childs.com",
+              "source": "https://www.mackenzie-childs.com/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "hq": {
+              "value": "Aurora, USA",
+              "source": "https://www.linkedin.com/company/mackenzie-childs-llc",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "employees": {
+              "value": "201–500 employees; source-reported LinkedIn band, not audited",
+              "source": "https://www.linkedin.com/company/mackenzie-childs-llc",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "businessModel": {
+              "value": "Home decor, ceramics, furniture and specialty retail",
+              "source": "https://www.mackenzie-childs.com/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "oracleProduct": {
+              "value": "RF-SMART documents WMS and shipping solutions deployed in the retailer's existing NetSuite environment.",
+              "source": "https://www.rfsmart.com/netsuite/case-study/mackenzie-childs",
+              "date": "2026-12-16",
+              "kind": "Company or implementation partner publication",
+              "dateType": "accessed"
+            },
+            "implementationPartner": {
+              "value": "RF-SMART — documented implementation relationship; current contract unknown unless explicitly recorded",
+              "source": "https://www.rfsmart.com/netsuite/case-study/mackenzie-childs",
+              "date": "2026-12-16",
+              "kind": "Implementation partner case study",
+              "dateType": "accessed"
+            }
+          }
+        }
+      },
+      "evidence": {
+        "route": "direct-discovery",
+        "ownership": "unknown",
+        "offshore": "unknown",
+        "headcount": null,
+        "eligibility": "unconfirmed",
+        "identitySource": "https://www.mackenzie-childs.com/",
+        "marketSource": "https://www.linkedin.com/company/mackenzie-childs-llc",
+        "relevanceSource": "https://www.rfsmart.com/netsuite/case-study/mackenzie-childs",
+        "identity": "MacKenzie-Childs",
+        "marketPresence": "Aurora, USA",
+        "commercialRationale": "Explore NetSuite inventory reporting, peak-season integration resilience and supplementary ERP support without assuming deficiencies in the existing WMS.",
+        "limitations": "Source-reported workforce, not audited. Revenue, continued ERP use, current support contract, buying intent, authority, budget and offshore acceptance require verification. 201–500 employees; source-reported LinkedIn band, not audited",
+        "observed": "2026-12-16",
+        "admittedId": "mackenzie-childs"
+      },
+      "fields": {
+        "overview": {
+          "value": "MacKenzie-Childs — Home decor, ceramics, furniture and specialty retail",
+          "source": "https://www.mackenzie-childs.com/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "business": {
+          "value": "Home decor, ceramics, furniture and specialty retail",
+          "source": "https://www.mackenzie-childs.com/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "locations": {
+          "value": "Aurora, USA",
+          "source": "https://www.linkedin.com/company/mackenzie-childs-llc",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "headcount": {
+          "value": "201–500 employees; source-reported LinkedIn band, not audited",
+          "source": "https://www.linkedin.com/company/mackenzie-childs-llc",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "technology": {
+          "value": "RF-SMART documents WMS and shipping solutions deployed in the retailer's existing NetSuite environment.",
+          "source": "https://www.rfsmart.com/netsuite/case-study/mackenzie-childs",
+          "date": "2026-12-16",
+          "kind": "Company or implementation partner publication",
+          "dateType": "accessed"
+        },
+        "vendors": {
+          "value": "RF-SMART — documented implementation relationship; current contract unknown unless explicitly recorded",
+          "source": "https://www.rfsmart.com/netsuite/case-study/mackenzie-childs",
+          "date": "2026-12-16",
+          "kind": "Implementation partner case study",
+          "dateType": "accessed"
+        }
+      }
+    },
+    {
+      "company": {
+        "id": "bronners",
+        "n": "Bronner’s CHRISTmas Wonderland",
+        "ind": "retail",
+        "sub": "Seasonal specialty retail and ecommerce",
+        "seg": "ICP",
+        "city": "Frankenmuth",
+        "size": "500-1000",
+        "hq": "USA",
+        "conf": "med",
+        "tech": 2,
+        "web": "bronners.com",
+        "note": "Discovery hypothesis: Discuss SuiteCommerce release testing, seasonal order and inventory integration support with finance and ecommerce operations; verify current vendor coverage.",
+        "swept": "2026-12-16",
+        "src": "ae07-admission",
+        "oracle": {
+          "market": "USA",
+          "segment": "nonIT",
+          "headcountMin": 501,
+          "headcountMax": 1000,
+          "relevance": "netsuite-existing",
+          "services": [
+            "S02",
+            "S04",
+            "S06",
+            "S07"
+          ],
+          "offshore": "unknown",
+          "evidence": {
+            "market": {
+              "value": "Frankenmuth, USA",
+              "source": "https://www.linkedin.com/company/bronners",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "core": {
+              "value": "Seasonal specialty retail and ecommerce",
+              "source": "https://www.bronners.com/contact",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "headcount": {
+              "value": "501–1000 employees; source-reported LinkedIn band, not audited",
+              "source": "https://www.linkedin.com/company/bronners",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "technology": {
+              "value": "BTM Global documents NetSuite SuiteCommerce implementation for the retailer.",
+              "source": "https://www.btmglobal.com/case-studies/",
+              "date": "2026-12-16",
+              "kind": "Company or implementation partner publication",
+              "dateType": "accessed"
+            },
+            "professionalProfile": {
+              "value": "https://www.linkedin.com/company/bronners",
+              "source": "https://www.linkedin.com/company/bronners",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            }
+          },
+          "research": {
+            "website": {
+              "value": "https://bronners.com",
+              "source": "https://www.bronners.com/contact",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "hq": {
+              "value": "Frankenmuth, USA",
+              "source": "https://www.linkedin.com/company/bronners",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "employees": {
+              "value": "501–1000 employees; source-reported LinkedIn band, not audited",
+              "source": "https://www.linkedin.com/company/bronners",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "businessModel": {
+              "value": "Seasonal specialty retail and ecommerce",
+              "source": "https://www.bronners.com/contact",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "oracleProduct": {
+              "value": "BTM Global documents NetSuite SuiteCommerce implementation for the retailer.",
+              "source": "https://www.btmglobal.com/case-studies/",
+              "date": "2026-12-16",
+              "kind": "Company or implementation partner publication",
+              "dateType": "accessed"
+            },
+            "implementationPartner": {
+              "value": "BTM Global — documented implementation relationship; current contract unknown unless explicitly recorded",
+              "source": "https://www.btmglobal.com/case-studies/",
+              "date": "2026-12-16",
+              "kind": "Implementation partner case study",
+              "dateType": "accessed"
+            }
+          }
+        }
+      },
+      "evidence": {
+        "route": "direct-discovery",
+        "ownership": "unknown",
+        "offshore": "unknown",
+        "headcount": null,
+        "eligibility": "unconfirmed",
+        "identitySource": "https://www.bronners.com/contact",
+        "marketSource": "https://www.linkedin.com/company/bronners",
+        "relevanceSource": "https://www.btmglobal.com/case-studies/",
+        "identity": "Bronner’s CHRISTmas Wonderland",
+        "marketPresence": "Frankenmuth, USA",
+        "commercialRationale": "Discuss SuiteCommerce release testing, seasonal order and inventory integration support with finance and ecommerce operations; verify current vendor coverage.",
+        "limitations": "Source-reported workforce, not audited. Revenue, continued ERP use, current support contract, buying intent, authority, budget and offshore acceptance require verification. 501–1000 employees; source-reported LinkedIn band, not audited",
+        "observed": "2026-12-16",
+        "admittedId": "bronners"
+      },
+      "fields": {
+        "overview": {
+          "value": "Bronner’s CHRISTmas Wonderland — Seasonal specialty retail and ecommerce",
+          "source": "https://www.bronners.com/contact",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "business": {
+          "value": "Seasonal specialty retail and ecommerce",
+          "source": "https://www.bronners.com/contact",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "locations": {
+          "value": "Frankenmuth, USA",
+          "source": "https://www.linkedin.com/company/bronners",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "headcount": {
+          "value": "501–1000 employees; source-reported LinkedIn band, not audited",
+          "source": "https://www.linkedin.com/company/bronners",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "technology": {
+          "value": "BTM Global documents NetSuite SuiteCommerce implementation for the retailer.",
+          "source": "https://www.btmglobal.com/case-studies/",
+          "date": "2026-12-16",
+          "kind": "Company or implementation partner publication",
+          "dateType": "accessed"
+        },
+        "vendors": {
+          "value": "BTM Global — documented implementation relationship; current contract unknown unless explicitly recorded",
+          "source": "https://www.btmglobal.com/case-studies/",
+          "date": "2026-12-16",
+          "kind": "Implementation partner case study",
+          "dateType": "accessed"
+        }
+      }
+    },
+    {
+      "company": {
+        "id": "tropic-skincare",
+        "n": "Tropic Skincare",
+        "ind": "industrial",
+        "sub": "Skincare and cosmetics manufacturing and distribution",
+        "seg": "ICP",
+        "city": "London",
+        "size": "100-500",
+        "hq": "UK",
+        "conf": "med",
+        "tech": 2,
+        "web": "tropic.com",
+        "note": "Discovery hypothesis: Explore connector maintenance, order-to-inventory reconciliation and workflow testing. Confirm actual workforce, scope and incumbent support.",
+        "swept": "2026-12-16",
+        "src": "ae07-admission",
+        "oracle": {
+          "market": "UK",
+          "segment": "nonIT",
+          "headcountMin": 201,
+          "headcountMax": 500,
+          "relevance": "netsuite-existing",
+          "services": [
+            "S02",
+            "S04",
+            "S05",
+            "S06"
+          ],
+          "offshore": "unknown",
+          "evidence": {
+            "market": {
+              "value": "London, UK",
+              "source": "https://www.linkedin.com/company/tropic-skin-care/",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "core": {
+              "value": "Skincare and cosmetics manufacturing and distribution",
+              "source": "https://www.tropic.com/pages/modern-slavery-statement",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "headcount": {
+              "value": "201–500 company LinkedIn band; company statement reports over 275 direct employees. Associated LinkedIn profiles and third-party estimates differ; verify actual payroll count.",
+              "source": "https://www.linkedin.com/company/tropic-skin-care/",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "technology": {
+              "value": "Folio3 documents NetSuite integration with custom automation for data synchronisation and inventory and order management. Company statement reports over 275 employees; LinkedIn company-size band is 201–500.",
+              "source": "https://netsuite.folio3.com/success-stories/tropic-skincare-netsuite-success-story/",
+              "date": "2026-12-16",
+              "kind": "Company or implementation partner publication",
+              "dateType": "accessed"
+            },
+            "professionalProfile": {
+              "value": "https://www.linkedin.com/company/tropic-skin-care/",
+              "source": "https://www.linkedin.com/company/tropic-skin-care/",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            }
+          },
+          "research": {
+            "website": {
+              "value": "https://tropic.com",
+              "source": "https://www.tropic.com/pages/modern-slavery-statement",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "hq": {
+              "value": "London, UK",
+              "source": "https://www.linkedin.com/company/tropic-skin-care/",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "employees": {
+              "value": "201–500 company LinkedIn band; company statement reports over 275 direct employees. Associated LinkedIn profiles and third-party estimates differ; verify actual payroll count.",
+              "source": "https://www.linkedin.com/company/tropic-skin-care/",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "businessModel": {
+              "value": "Skincare and cosmetics manufacturing and distribution",
+              "source": "https://www.tropic.com/pages/modern-slavery-statement",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "oracleProduct": {
+              "value": "Folio3 documents NetSuite integration with custom automation for data synchronisation and inventory and order management. Company statement reports over 275 employees; LinkedIn company-size band is 201–500.",
+              "source": "https://netsuite.folio3.com/success-stories/tropic-skincare-netsuite-success-story/",
+              "date": "2026-12-16",
+              "kind": "Company or implementation partner publication",
+              "dateType": "accessed"
+            },
+            "implementationPartner": {
+              "value": "Folio3 — documented implementation relationship; current contract unknown unless explicitly recorded",
+              "source": "https://netsuite.folio3.com/success-stories/tropic-skincare-netsuite-success-story/",
+              "date": "2026-12-16",
+              "kind": "Implementation partner case study",
+              "dateType": "accessed"
+            }
+          }
+        }
+      },
+      "evidence": {
+        "route": "direct-discovery",
+        "ownership": "unknown",
+        "offshore": "unknown",
+        "headcount": null,
+        "eligibility": "unconfirmed",
+        "identitySource": "https://www.tropic.com/pages/modern-slavery-statement",
+        "marketSource": "https://www.linkedin.com/company/tropic-skin-care/",
+        "relevanceSource": "https://netsuite.folio3.com/success-stories/tropic-skincare-netsuite-success-story/",
+        "identity": "Tropic Skincare",
+        "marketPresence": "London, UK",
+        "commercialRationale": "Explore connector maintenance, order-to-inventory reconciliation and workflow testing. Confirm actual workforce, scope and incumbent support.",
+        "limitations": "Source-reported workforce, not audited. Revenue, continued ERP use, current support contract, buying intent, authority, budget and offshore acceptance require verification. 201–500 company LinkedIn band; company statement reports over 275 direct employees. Associated LinkedIn profiles and third-party estimates differ; verify actual payroll count.",
+        "observed": "2026-12-16",
+        "admittedId": "tropic-skincare"
+      },
+      "fields": {
+        "overview": {
+          "value": "Tropic Skincare — Skincare and cosmetics manufacturing and distribution",
+          "source": "https://www.tropic.com/pages/modern-slavery-statement",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "business": {
+          "value": "Skincare and cosmetics manufacturing and distribution",
+          "source": "https://www.tropic.com/pages/modern-slavery-statement",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "locations": {
+          "value": "London, UK",
+          "source": "https://www.linkedin.com/company/tropic-skin-care/",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "headcount": {
+          "value": "201–500 company LinkedIn band; company statement reports over 275 direct employees. Associated LinkedIn profiles and third-party estimates differ; verify actual payroll count.",
+          "source": "https://www.linkedin.com/company/tropic-skin-care/",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "technology": {
+          "value": "Folio3 documents NetSuite integration with custom automation for data synchronisation and inventory and order management. Company statement reports over 275 employees; LinkedIn company-size band is 201–500.",
+          "source": "https://netsuite.folio3.com/success-stories/tropic-skincare-netsuite-success-story/",
+          "date": "2026-12-16",
+          "kind": "Company or implementation partner publication",
+          "dateType": "accessed"
+        },
+        "vendors": {
+          "value": "Folio3 — documented implementation relationship; current contract unknown unless explicitly recorded",
+          "source": "https://netsuite.folio3.com/success-stories/tropic-skincare-netsuite-success-story/",
+          "date": "2026-12-16",
+          "kind": "Implementation partner case study",
+          "dateType": "accessed"
+        }
+      }
+    },
+    {
+      "company": {
+        "id": "bluewave-solar",
+        "n": "BlueWave",
+        "ind": "energy",
+        "sub": "Solar and battery storage development and operations",
+        "seg": "ICP",
+        "city": "Boston",
+        "size": "100-500",
+        "hq": "USA",
+        "conf": "med",
+        "tech": 2,
+        "web": "bluewave.energy",
+        "note": "Discovery hypothesis: Investigate finance and multi-entity reporting support with finance or IT; confirm current workforce and ERP deployment, especially given historical case-study dates and regulated financial processes.",
+        "swept": "2026-12-16",
+        "src": "ae07-admission",
+        "oracle": {
+          "market": "USA",
+          "segment": "nonIT",
+          "headcountMin": 200,
+          "headcountMax": 200,
+          "relevance": "netsuite-existing",
+          "services": [
+            "S02",
+            "S04",
+            "S08",
+            "S09"
+          ],
+          "offshore": "unknown",
+          "evidence": {
+            "market": {
+              "value": "Boston, USA",
+              "source": "https://www.linkedin.com/company/bluewavesolar/",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "core": {
+              "value": "Solar and battery storage development and operations",
+              "source": "https://bluewave.energy/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "headcount": {
+              "value": "200 per partner case-study metadata; LinkedIn range 51–200; present count unverified.",
+              "source": "https://charted.com/case-study/bluewave-solar/",
+              "date": "2026-12-16",
+              "kind": "Implementation partner case study",
+              "dateType": "accessed"
+            },
+            "technology": {
+              "value": "Charted documents NetSuite SuiteSuccess implementation, custom loan management and consolidated finance. Case study metadata reports 200 employees; current LinkedIn band is 51–200.",
+              "source": "https://charted.com/case-study/bluewave-solar/",
+              "date": "2026-12-16",
+              "kind": "Company or implementation partner publication",
+              "dateType": "accessed"
+            },
+            "professionalProfile": {
+              "value": "https://www.linkedin.com/company/bluewavesolar/",
+              "source": "https://www.linkedin.com/company/bluewavesolar/",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            }
+          },
+          "research": {
+            "website": {
+              "value": "https://bluewave.energy",
+              "source": "https://bluewave.energy/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "hq": {
+              "value": "Boston, USA",
+              "source": "https://www.linkedin.com/company/bluewavesolar/",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "employees": {
+              "value": "200 per partner case-study metadata; LinkedIn range 51–200; present count unverified.",
+              "source": "https://charted.com/case-study/bluewave-solar/",
+              "date": "2026-12-16",
+              "kind": "Implementation partner case study",
+              "dateType": "accessed"
+            },
+            "businessModel": {
+              "value": "Solar and battery storage development and operations",
+              "source": "https://bluewave.energy/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "oracleProduct": {
+              "value": "Charted documents NetSuite SuiteSuccess implementation, custom loan management and consolidated finance. Case study metadata reports 200 employees; current LinkedIn band is 51–200.",
+              "source": "https://charted.com/case-study/bluewave-solar/",
+              "date": "2026-12-16",
+              "kind": "Company or implementation partner publication",
+              "dateType": "accessed"
+            },
+            "implementationPartner": {
+              "value": "Charted (formerly SquareWorks Consulting) — documented implementation relationship; current contract unknown unless explicitly recorded",
+              "source": "https://charted.com/case-study/bluewave-solar/",
+              "date": "2026-12-16",
+              "kind": "Implementation partner case study",
+              "dateType": "accessed"
+            }
+          }
+        }
+      },
+      "evidence": {
+        "route": "direct-discovery",
+        "ownership": "unknown",
+        "offshore": "unknown",
+        "headcount": null,
+        "eligibility": "unconfirmed",
+        "identitySource": "https://bluewave.energy/",
+        "marketSource": "https://www.linkedin.com/company/bluewavesolar/",
+        "relevanceSource": "https://charted.com/case-study/bluewave-solar/",
+        "identity": "BlueWave",
+        "marketPresence": "Boston, USA",
+        "commercialRationale": "Investigate finance and multi-entity reporting support with finance or IT; confirm current workforce and ERP deployment, especially given historical case-study dates and regulated financial processes.",
+        "limitations": "Source-reported workforce, not audited. Revenue, continued ERP use, current support contract, buying intent, authority, budget and offshore acceptance require verification. 200 per partner case-study metadata; LinkedIn range 51–200; present count unverified.",
+        "observed": "2026-12-16",
+        "admittedId": "bluewave-solar"
+      },
+      "fields": {
+        "overview": {
+          "value": "BlueWave — Solar and battery storage development and operations",
+          "source": "https://bluewave.energy/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "business": {
+          "value": "Solar and battery storage development and operations",
+          "source": "https://bluewave.energy/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "locations": {
+          "value": "Boston, USA",
+          "source": "https://www.linkedin.com/company/bluewavesolar/",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "headcount": {
+          "value": "200 per partner case-study metadata; LinkedIn range 51–200; present count unverified.",
+          "source": "https://charted.com/case-study/bluewave-solar/",
+          "date": "2026-12-16",
+          "kind": "Implementation partner case study",
+          "dateType": "accessed"
+        },
+        "technology": {
+          "value": "Charted documents NetSuite SuiteSuccess implementation, custom loan management and consolidated finance. Case study metadata reports 200 employees; current LinkedIn band is 51–200.",
+          "source": "https://charted.com/case-study/bluewave-solar/",
+          "date": "2026-12-16",
+          "kind": "Company or implementation partner publication",
+          "dateType": "accessed"
+        },
+        "vendors": {
+          "value": "Charted (formerly SquareWorks Consulting) — documented implementation relationship; current contract unknown unless explicitly recorded",
+          "source": "https://charted.com/case-study/bluewave-solar/",
+          "date": "2026-12-16",
+          "kind": "Implementation partner case study",
+          "dateType": "accessed"
+        }
+      }
+    },
+    {
+      "company": {
+        "id": "dynasoft-cloud",
+        "n": "Dynasoft Cloud",
+        "ind": "it",
+        "sub": "Oracle NetSuite implementation, customisation, integrations and support",
+        "seg": "STAFFING",
+        "city": "Dubai",
+        "size": "<100",
+        "hq": "UAE",
+        "conf": "med",
+        "tech": 2,
+        "web": "dynasoftcloud.com",
+        "note": "Discovery hypothesis: Explore specialist overflow capacity in Dubai, especially SuiteScript and integration tasks. Existing Pakistan delivery team is a competitive factor.",
+        "swept": "2026-12-16",
+        "src": "ae07-admission",
+        "oracle": {
+          "market": "UAE",
+          "segment": "oracleIT",
+          "headcountMin": 11,
+          "headcountMax": 50,
+          "relevance": "netsuite-partner",
+          "services": [
+            "S22",
+            "S23",
+            "S25"
+          ],
+          "offshore": "unknown",
+          "evidence": {
+            "market": {
+              "value": "Dubai, UAE",
+              "source": "https://pk.linkedin.com/company/dynasoftcloud",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "core": {
+              "value": "Oracle NetSuite implementation, customisation, integrations and support",
+              "source": "https://dynasoftcloud.com/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "headcount": {
+              "value": "11–50 employees; source-reported LinkedIn band, not audited",
+              "source": "https://pk.linkedin.com/company/dynasoftcloud",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "technology": {
+              "value": "Corporate website reports NetSuite Alliance Partner of the Year Middle East awards in 2024 and 2026; LinkedIn lists NetSuite development and integrations.",
+              "source": "https://dynasoftcloud.com/",
+              "date": "2026-12-16",
+              "kind": "Company or implementation partner publication",
+              "dateType": "accessed"
+            },
+            "professionalProfile": {
+              "value": "https://pk.linkedin.com/company/dynasoftcloud",
+              "source": "https://pk.linkedin.com/company/dynasoftcloud",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            }
+          },
+          "research": {
+            "website": {
+              "value": "https://dynasoftcloud.com",
+              "source": "https://dynasoftcloud.com/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "hq": {
+              "value": "Dubai, UAE",
+              "source": "https://pk.linkedin.com/company/dynasoftcloud",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "employees": {
+              "value": "11–50 employees; source-reported LinkedIn band, not audited",
+              "source": "https://pk.linkedin.com/company/dynasoftcloud",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "businessModel": {
+              "value": "Oracle NetSuite implementation, customisation, integrations and support",
+              "source": "https://dynasoftcloud.com/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "oracleProduct": {
+              "value": "Corporate website reports NetSuite Alliance Partner of the Year Middle East awards in 2024 and 2026; LinkedIn lists NetSuite development and integrations.",
+              "source": "https://dynasoftcloud.com/",
+              "date": "2026-12-16",
+              "kind": "Company or implementation partner publication",
+              "dateType": "accessed"
+            }
+          }
+        }
+      },
+      "evidence": {
+        "route": "partner-discovery",
+        "ownership": "unknown",
+        "offshore": "unknown",
+        "headcount": null,
+        "eligibility": "unconfirmed",
+        "identitySource": "https://dynasoftcloud.com/",
+        "marketSource": "https://pk.linkedin.com/company/dynasoftcloud",
+        "relevanceSource": "https://dynasoftcloud.com/",
+        "identity": "Dynasoft Cloud",
+        "marketPresence": "Dubai, UAE",
+        "commercialRationale": "Explore specialist overflow capacity in Dubai, especially SuiteScript and integration tasks. Existing Pakistan delivery team is a competitive factor.",
+        "limitations": "Source-reported workforce, not audited. Revenue, continued ERP use, current support contract, buying intent, authority, budget and offshore acceptance require verification. 11–50 employees; source-reported LinkedIn band, not audited",
+        "observed": "2026-12-16",
+        "admittedId": "dynasoft-cloud"
+      },
+      "fields": {
+        "overview": {
+          "value": "Dynasoft Cloud — Oracle NetSuite implementation, customisation, integrations and support",
+          "source": "https://dynasoftcloud.com/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "business": {
+          "value": "Oracle NetSuite implementation, customisation, integrations and support",
+          "source": "https://dynasoftcloud.com/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "locations": {
+          "value": "Dubai, UAE",
+          "source": "https://pk.linkedin.com/company/dynasoftcloud",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "headcount": {
+          "value": "11–50 employees; source-reported LinkedIn band, not audited",
+          "source": "https://pk.linkedin.com/company/dynasoftcloud",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "technology": {
+          "value": "Corporate website reports NetSuite Alliance Partner of the Year Middle East awards in 2024 and 2026; LinkedIn lists NetSuite development and integrations.",
+          "source": "https://dynasoftcloud.com/",
+          "date": "2026-12-16",
+          "kind": "Company or implementation partner publication",
+          "dateType": "accessed"
+        }
+      }
+    },
+    {
+      "company": {
+        "id": "nija-technologies",
+        "n": "Nija Technologies",
+        "ind": "it",
+        "sub": "Oracle NetSuite and SAP Business One consulting and support",
+        "seg": "STAFFING",
+        "city": "Dubai",
+        "size": "100-500",
+        "hq": "UAE",
+        "conf": "med",
+        "tech": 2,
+        "web": "nijatech.com",
+        "note": "Discovery hypothesis: Seek specialist NetSuite subcontracting dialogue with Dubai practice leadership; distinguish complementary skills from generic India capacity already available internally.",
+        "swept": "2026-12-16",
+        "src": "ae07-admission",
+        "oracle": {
+          "market": "UAE",
+          "segment": "oracleIT",
+          "headcountMin": 51,
+          "headcountMax": 200,
+          "relevance": "netsuite-partner",
+          "services": [
+            "S22",
+            "S23",
+            "S25"
+          ],
+          "offshore": "unknown",
+          "evidence": {
+            "market": {
+              "value": "Dubai, UAE",
+              "source": "https://www.linkedin.com/company/nija-technologies",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "core": {
+              "value": "Oracle NetSuite and SAP Business One consulting and support",
+              "source": "https://nijatech.com/consulting/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "headcount": {
+              "value": "51–200 employees; source-reported LinkedIn band, not audited",
+              "source": "https://www.linkedin.com/company/nija-technologies",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "technology": {
+              "value": "Company documents NetSuite implementation, support and specialised SuiteApps; LinkedIn identifies Dubai headquarters and India delivery locations.",
+              "source": "https://nijatech.com/support/",
+              "date": "2026-12-16",
+              "kind": "Company or implementation partner publication",
+              "dateType": "accessed"
+            },
+            "professionalProfile": {
+              "value": "https://www.linkedin.com/company/nija-technologies",
+              "source": "https://www.linkedin.com/company/nija-technologies",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            }
+          },
+          "research": {
+            "website": {
+              "value": "https://nijatech.com",
+              "source": "https://nijatech.com/consulting/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "hq": {
+              "value": "Dubai, UAE",
+              "source": "https://www.linkedin.com/company/nija-technologies",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "employees": {
+              "value": "51–200 employees; source-reported LinkedIn band, not audited",
+              "source": "https://www.linkedin.com/company/nija-technologies",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "businessModel": {
+              "value": "Oracle NetSuite and SAP Business One consulting and support",
+              "source": "https://nijatech.com/consulting/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "oracleProduct": {
+              "value": "Company documents NetSuite implementation, support and specialised SuiteApps; LinkedIn identifies Dubai headquarters and India delivery locations.",
+              "source": "https://nijatech.com/support/",
+              "date": "2026-12-16",
+              "kind": "Company or implementation partner publication",
+              "dateType": "accessed"
+            }
+          }
+        }
+      },
+      "evidence": {
+        "route": "partner-discovery",
+        "ownership": "unknown",
+        "offshore": "unknown",
+        "headcount": null,
+        "eligibility": "unconfirmed",
+        "identitySource": "https://nijatech.com/consulting/",
+        "marketSource": "https://www.linkedin.com/company/nija-technologies",
+        "relevanceSource": "https://nijatech.com/support/",
+        "identity": "Nija Technologies",
+        "marketPresence": "Dubai, UAE",
+        "commercialRationale": "Seek specialist NetSuite subcontracting dialogue with Dubai practice leadership; distinguish complementary skills from generic India capacity already available internally.",
+        "limitations": "Source-reported workforce, not audited. Revenue, continued ERP use, current support contract, buying intent, authority, budget and offshore acceptance require verification. 51–200 employees; source-reported LinkedIn band, not audited",
+        "observed": "2026-12-16",
+        "admittedId": "nija-technologies"
+      },
+      "fields": {
+        "overview": {
+          "value": "Nija Technologies — Oracle NetSuite and SAP Business One consulting and support",
+          "source": "https://nijatech.com/consulting/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "business": {
+          "value": "Oracle NetSuite and SAP Business One consulting and support",
+          "source": "https://nijatech.com/consulting/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "locations": {
+          "value": "Dubai, UAE",
+          "source": "https://www.linkedin.com/company/nija-technologies",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "headcount": {
+          "value": "51–200 employees; source-reported LinkedIn band, not audited",
+          "source": "https://www.linkedin.com/company/nija-technologies",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "technology": {
+          "value": "Company documents NetSuite implementation, support and specialised SuiteApps; LinkedIn identifies Dubai headquarters and India delivery locations.",
+          "source": "https://nijatech.com/support/",
+          "date": "2026-12-16",
+          "kind": "Company or implementation partner publication",
+          "dateType": "accessed"
+        }
+      }
+    },
+    {
+      "company": {
+        "id": "aarialife-technologies",
+        "n": "Aarialife Technologies",
+        "ind": "it",
+        "sub": "NetSuite and Zoho advisory, implementation and managed support",
+        "seg": "STAFFING",
+        "city": "Toronto",
+        "size": "100-500",
+        "hq": "Canada",
+        "conf": "med",
+        "tech": 2,
+        "web": "aarialife.com",
+        "note": "Discovery hypothesis: Offer complementary NetSuite-only specialist delivery on defined assignments; validate project capacity gap because the firm already has India resources.",
+        "swept": "2026-12-16",
+        "src": "ae07-admission",
+        "oracle": {
+          "market": "Canada",
+          "segment": "oracleIT",
+          "headcountMin": 51,
+          "headcountMax": 200,
+          "relevance": "netsuite-partner",
+          "services": [
+            "S22",
+            "S23",
+            "S25"
+          ],
+          "offshore": "unknown",
+          "evidence": {
+            "market": {
+              "value": "Toronto, Canada",
+              "source": "https://in.linkedin.com/company/aarialife",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "core": {
+              "value": "NetSuite and Zoho advisory, implementation and managed support",
+              "source": "https://aarialife.com/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "headcount": {
+              "value": "51–200 employees; source-reported LinkedIn band, not audited",
+              "source": "https://in.linkedin.com/company/aarialife",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "technology": {
+              "value": "Corporate and LinkedIn sources describe NetSuite implementation, rescue, optimisation and managed support with Canada and India delivery locations.",
+              "source": "https://aarialife.com/",
+              "date": "2026-12-16",
+              "kind": "Company or implementation partner publication",
+              "dateType": "accessed"
+            },
+            "professionalProfile": {
+              "value": "https://in.linkedin.com/company/aarialife",
+              "source": "https://in.linkedin.com/company/aarialife",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            }
+          },
+          "research": {
+            "website": {
+              "value": "https://aarialife.com",
+              "source": "https://aarialife.com/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "hq": {
+              "value": "Toronto, Canada",
+              "source": "https://in.linkedin.com/company/aarialife",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "employees": {
+              "value": "51–200 employees; source-reported LinkedIn band, not audited",
+              "source": "https://in.linkedin.com/company/aarialife",
+              "date": "2026-12-16",
+              "kind": "Company LinkedIn profile",
+              "dateType": "accessed"
+            },
+            "businessModel": {
+              "value": "NetSuite and Zoho advisory, implementation and managed support",
+              "source": "https://aarialife.com/",
+              "date": "2026-12-16",
+              "kind": "Company publication",
+              "dateType": "accessed"
+            },
+            "oracleProduct": {
+              "value": "Corporate and LinkedIn sources describe NetSuite implementation, rescue, optimisation and managed support with Canada and India delivery locations.",
+              "source": "https://aarialife.com/",
+              "date": "2026-12-16",
+              "kind": "Company or implementation partner publication",
+              "dateType": "accessed"
+            }
+          }
+        }
+      },
+      "evidence": {
+        "route": "partner-discovery",
+        "ownership": "unknown",
+        "offshore": "unknown",
+        "headcount": null,
+        "eligibility": "unconfirmed",
+        "identitySource": "https://aarialife.com/",
+        "marketSource": "https://in.linkedin.com/company/aarialife",
+        "relevanceSource": "https://aarialife.com/",
+        "identity": "Aarialife Technologies",
+        "marketPresence": "Toronto, Canada",
+        "commercialRationale": "Offer complementary NetSuite-only specialist delivery on defined assignments; validate project capacity gap because the firm already has India resources.",
+        "limitations": "Source-reported workforce, not audited. Revenue, continued ERP use, current support contract, buying intent, authority, budget and offshore acceptance require verification. 51–200 employees; source-reported LinkedIn band, not audited",
+        "observed": "2026-12-16",
+        "admittedId": "aarialife-technologies"
+      },
+      "fields": {
+        "overview": {
+          "value": "Aarialife Technologies — NetSuite and Zoho advisory, implementation and managed support",
+          "source": "https://aarialife.com/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "business": {
+          "value": "NetSuite and Zoho advisory, implementation and managed support",
+          "source": "https://aarialife.com/",
+          "date": "2026-12-16",
+          "kind": "Company publication",
+          "dateType": "accessed"
+        },
+        "locations": {
+          "value": "Toronto, Canada",
+          "source": "https://in.linkedin.com/company/aarialife",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "headcount": {
+          "value": "51–200 employees; source-reported LinkedIn band, not audited",
+          "source": "https://in.linkedin.com/company/aarialife",
+          "date": "2026-12-16",
+          "kind": "Company LinkedIn profile",
+          "dateType": "accessed"
+        },
+        "technology": {
+          "value": "Corporate and LinkedIn sources describe NetSuite implementation, rescue, optimisation and managed support with Canada and India delivery locations.",
+          "source": "https://aarialife.com/",
+          "date": "2026-12-16",
+          "kind": "Company or implementation partner publication",
+          "dateType": "accessed"
+        }
+      }
+    }
+  ]
+}

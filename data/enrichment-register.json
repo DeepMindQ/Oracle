@@ -1,5 +1,5 @@
 {
-  "scope": 30,
+  "scope": 40,
   "asOf": "2026-12-16",
   "definition": "No initial customer records; source evidence required.",
   "accounts": [
@@ -9,6 +9,16 @@
       "industry": "health",
       "seedSize": "100-500",
       "companyResearchFields": 6,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
+      "id": "aarialife-technologies",
+      "name": "Aarialife Technologies",
+      "industry": "it",
+      "seedSize": "100-500",
+      "companyResearchFields": 5,
       "legacyContacts": 0,
       "reviewedContacts": 0,
       "status": "partial-evidence"
@@ -84,6 +94,26 @@
       "status": "partial-evidence"
     },
     {
+      "id": "bluewave-solar",
+      "name": "BlueWave",
+      "industry": "energy",
+      "seedSize": "100-500",
+      "companyResearchFields": 6,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
+      "id": "bronners",
+      "name": "Bronner’s CHRISTmas Wonderland",
+      "industry": "retail",
+      "seedSize": "500-1000",
+      "companyResearchFields": 6,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
       "id": "camilla-australia",
       "name": "CAMILLA",
       "industry": "retail",
@@ -107,6 +137,36 @@
       "id": "dominion-diagnostics",
       "name": "Dominion Diagnostics",
       "industry": "health",
+      "seedSize": "100-500",
+      "companyResearchFields": 6,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
+      "id": "dynasoft-cloud",
+      "name": "Dynasoft Cloud",
+      "industry": "it",
+      "seedSize": "<100",
+      "companyResearchFields": 5,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
+      "id": "filli-cafe",
+      "name": "FiLLi Cafe",
+      "industry": "hospitality",
+      "seedSize": "100-500",
+      "companyResearchFields": 5,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
+      "id": "flomax-compression",
+      "name": "Flomax Compression Ltd.",
+      "industry": "energy",
       "seedSize": "100-500",
       "companyResearchFields": 6,
       "legacyContacts": 0,
@@ -174,6 +234,16 @@
       "status": "partial-evidence"
     },
     {
+      "id": "mackenzie-childs",
+      "name": "MacKenzie-Childs",
+      "industry": "retail",
+      "seedSize": "100-500",
+      "companyResearchFields": 6,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
       "id": "natures-emporium",
       "name": "Nature’s Emporium",
       "industry": "retail",
@@ -214,11 +284,31 @@
       "status": "partial-evidence"
     },
     {
+      "id": "nija-technologies",
+      "name": "Nija Technologies",
+      "industry": "it",
+      "seedSize": "100-500",
+      "companyResearchFields": 5,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
       "id": "sama-systems",
       "name": "SAMA Systems",
       "industry": "it",
       "seedSize": "100-500",
       "companyResearchFields": 5,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
+      "id": "signworks",
+      "name": "SignWorks",
+      "industry": "industrial",
+      "seedSize": "500-1000",
+      "companyResearchFields": 6,
       "legacyContacts": 0,
       "reviewedContacts": 0,
       "status": "partial-evidence"
@@ -278,6 +368,16 @@
       "name": "Thermo Design Engineering",
       "industry": "energy",
       "seedSize": "500-1000",
+      "companyResearchFields": 6,
+      "legacyContacts": 0,
+      "reviewedContacts": 0,
+      "status": "partial-evidence"
+    },
+    {
+      "id": "tropic-skincare",
+      "name": "Tropic Skincare",
+      "industry": "industrial",
+      "seedSize": "100-500",
       "companyResearchFields": 6,
       "legacyContacts": 0,
       "reviewedContacts": 0,
