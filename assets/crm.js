@@ -359,7 +359,7 @@ function briefingModal(auto){
   const d = briefingData();
   const root = document.getElementById("modalRoot");
   root.innerHTML = `<div class="modal" style="max-width:640px">
-    <h2>${auto?"Your daily briefing":"Briefing"} — ${fmtDate(todayStr())} <button class="ghost-btn close-x" id="mClose">✕</button></h2>
+    <h2>${auto?"Your daily briefing":"Briefing"} — ${fmtDate(todayStr())} <button class="ghost-btn close-x" id="briefCloseX" aria-label="Close briefing">✕</button></h2>
     <p style="margin-bottom:10px">${auto?"Auto-opened once a day — what moved since your last visit.":"What moved since your last visit."} ${d.loggedToday} outcome${d.loggedToday===1?"":"s"} logged today · review new signals and mark them seen when ready.</p>
     <h3>New signals (${d.newsTotal})</h3>
     ${d.news.length ? d.news.map(({c,s})=>`<div class="act-item" style="display:flex;gap:8px;align-items:baseline">
@@ -581,7 +581,7 @@ function doImport(file){
 
 /* ---------- wiring ---------- */
 document.addEventListener("click", e => {
-  const t = e.target.closest("[data-open],[data-log],[data-advance],[data-outcome],[data-f],[data-sort],[data-delperson],[data-star],[data-cmpsel],[data-bulk],[data-mkseen],[data-cpmail],#showMore,#helpBtn,#exportBtn,#importBtn,#csvBtn,#briefBtn,#drClose,#mClose,#saveCrm,#addAct,#addPerson,#fetchSigs,#saveFetched,#prepBtn,#printBtn,#autoBriefToggle");
+  const t = e.target.closest("[data-open],[data-log],[data-advance],[data-outcome],[data-f],[data-sort],[data-delperson],[data-star],[data-cmpsel],[data-bulk],[data-mkseen],[data-cpmail],#showMore,#helpBtn,#exportBtn,#importBtn,#csvBtn,#briefBtn,#drClose,#mClose,#briefCloseX,#saveCrm,#addAct,#addPerson,#fetchSigs,#saveFetched,#prepBtn,#printBtn,#autoBriefToggle");
   if(!t) return;
   if(t.id==="helpBtn") return helpModal();
   if(t.id==="exportBtn") return doExport();
@@ -590,7 +590,7 @@ document.addEventListener("click", e => {
   if(t.id==="autoBriefToggle"){S.state.settings.autoBrief=S.state.settings.autoBrief===false;saveState();return briefingModal(false);}
   if(t.id==="importBtn") return document.getElementById("importFile").click();
   if(t.id==="drClose") return requestCloseDrawer();
-  if(t.id==="mClose") return closeModal();
+  if(t.id==="mClose"||t.id==="briefCloseX") return closeModal();
   if(t.id==="showMore"){ S.tableLimit += 60; return render(); }
   if(t.id==="fetchSigs") return runFetchSigs();
   if(t.id==="saveFetched") return saveFetchedSigs();
