@@ -180,14 +180,14 @@ async function expansionJourney(browser){
    assert((await page.locator(".gr-hero").innerText()).includes("Global Oracle Growth Intelligence"),"executive landing");
    assert(await page.locator(".gr-account").count()>0,"source-backed priority cards");
    assert((await page.locator(".es-plan-status").innerText()).includes("878 recorded / 1400 target"),"actual synthetic universe distinct from research target");
-   assert(await page.locator(".es-mission-plan").isVisible(),"Mission 1400 plan visible");
+   assert(await page.locator(".es-mission-plan").isVisible(),"Oracle account research plan visible");
    assert(!(await page.locator("#viewRoot").innerText()).includes("Companies on file"),"old stats not visible");
    assert(!(await page.locator("#exportBtn").isVisible()),"admin controls collapsed");
    assert(await page.evaluate(()=>{const r=document.querySelector(".gr-shell");return r.scrollWidth<=r.clientWidth+2;}),"growth horizontal overflow");
    await page.locator(".gr-account").first().locator(".gr-company").click();
    await page.locator("#drawer.open").waitFor({state:"visible"});
    await page.locator("#drawer .dr-overview").waitFor({state:"visible"});
-   assert((await page.locator("#verPill").textContent()).includes("P1"),"visible release identifier");
+   assert((await page.locator("#verPill").textContent()).includes("3.1.21 · Parity"),"visible release identifier");
    await page.locator("#prepBtn").click();
    await page.locator(".eng-prep").waitFor({state:"visible"});
    assert.equal((await page.locator(".eng-prep h3").first().textContent()).trim(),"Three discovery questions","call preparation heading");

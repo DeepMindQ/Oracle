@@ -31,6 +31,7 @@ module.exports=async function pagesWorkspaceJourney(browser){
     await button.click();
     await page.waitForFunction(v=>S.view===v,view);
     assert((await page.locator("#viewRoot").innerText()).trim().length>0,view);
+    if(view==="research"&&await page.locator("#modalRoot #mClose").isVisible())await page.locator("#modalRoot #mClose").click();
    }
    const discovery=page.locator('#nav [data-view="discovery"]');
    if(width<700&&!await page.locator("#app").evaluate(el=>el.classList.contains("m-sidebar-open")))await page.locator("#m-menu").click();
