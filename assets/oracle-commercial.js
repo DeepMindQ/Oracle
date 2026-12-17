@@ -33,6 +33,7 @@ if(typeof document==="undefined")return;
 const state={};
 function collectedSignals(c){return [...bsItems(c),...aiEvents(c).flatMap(e=>(e.sources||[]).map(s=>({h:e.fact,u:s.url,d:e.eventDate||e.observed,dateType:e.eventDate?"event":"accessed",type:e.type||"project"}))),...liPosts(c).map(x=>({h:x.fact,u:x.url,d:x.published||x.observed,dateType:x.published?"published":"accessed",type:x.type}))];}
 function current(c){return build(c,{profile:window.ORACLE_INTEL_RESEARCH?.accounts?.[c.id],local:S.state.companies[c.id]?.account360,eligible:riEligible(c),signals:collectedSignals(c),people:exPeople(c).map(p=>({...p,roleGroup:/practice (lead|head|director)|delivery (lead|head|director)|partner manager/i.test(p.title||p.role||"")?"ceo":exRole(p.title||p.role),allowed:osAllowed(c,p.name)})),confirmed:riConfirmed(c).length>0,qualified:riOpen(c).some(o=>opQualified(o)&&["direct","partner"].includes(mQ(c).route))},fsToday());}
+g.r5AccountPlan=current;
 function records(){return S.companies.filter(c=>mSearch(c)).map(current).filter(r=>r.eligible);}
 const evidence=e=>e?'<a href="'+esc(e.source)+'" target="_blank" rel="noopener noreferrer">Source ↗</a> <small>'+esc(e.date)+' · '+esc(e.dateType||"recorded date")+'</small>':"Not documented";
 const metric=(n,l)=>'<div><strong>'+n+'</strong><span>'+esc(l)+'</span></div>';
