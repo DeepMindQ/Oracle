@@ -16,6 +16,8 @@ g.OracleUniverse={registry,search};if(typeof module!=="undefined"&&module.export
 if(typeof document==="undefined")return;
 let pack=null,pending=null,failed=false,filters={q:"",kind:"",market:"",limit:25};
 function load(){if(pack)return Promise.resolve(pack);if(pending)return pending;failed=false;pending=Promise.all(["data/discovery-stage1.json","data/discovery-stage2.json"].map(url=>fetch(url,{credentials:"same-origin"}).then(r=>{if(!r.ok)throw Error("Unavailable");return r.json();}))).then(([a,b])=>{if(!Array.isArray(a.accounts)||!Array.isArray(b))throw Error("Invalid data");pack=registry(a,b,window.SEED_COMPANIES||[]);return pack;}).catch(e=>{failed=true;throw e;}).finally(()=>{pending=null;});return pending;}
+g.r5UniverseCandidates=()=>pack?pack.records.filter(r=>r.kind==="Qualification pending"):null;
+g.r5LoadUniverse=load;
 const safe=v=>g.DFDiscovery.safeURL(v);
 const metric=(n,l)=>'<div><strong>'+esc(String(n))+'</strong><span>'+esc(l)+'</span></div>';
 const opts=(a,v)=>'<option value="">All</option>'+a.map(x=>'<option value="'+esc(x)+'"'+(v===x?' selected':'')+'>'+esc(x)+'</option>').join("");
