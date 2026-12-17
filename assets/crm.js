@@ -82,7 +82,7 @@ function drawerHTML(c){
       ${(c.deep.projects||[]).map(p=>`<div class="deep-row"><span class="microlab">PROJECT</span><span class="deep-txt">${esc(p.what)}${p.when?" · "+esc(p.when):""}</span>${p.src?`<a href="${esc(p.src)}" target="_blank" rel="noopener">src</a>`:""}</div>`).join("")}
     </div>`:""}
     <div id="dr-jump-research" class="dr-section-anchor" tabindex="-1"></div>
-    ${a360Panel(c)}
+    ${typeof r1Account==='function'?r1Account(c):''}${a360Panel(c)}
     <div id="dr-jump-signals" class="dr-section-anchor" tabindex="-1"></div>
     ${bsPanel(c)}
     ${liPanel(c)}

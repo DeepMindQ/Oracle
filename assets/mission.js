@@ -1,6 +1,6 @@
 /* Growth Command Centre list-first workspace; legacy CRM remains available. */
 "use strict";
-const M90 = {version:"3.1.21 · Parity", titles:{mission:"Growth Command Centre",today:"Today",radar:"Live Opportunity Radar",actions:"Action Centre",direct:"Company Universe",partners:"Partner Intelligence",research:"Research Centre",archive:"Archived Accounts",signals:"Buying Signals",people:"Decision Makers",table:"All Records",pipeline:"Sales Pipeline",outreach:"Outreach Studio",field:"Field Sales Studio",meetings:"Meeting Intelligence",opportunities:"Opportunity & Presales",commercial:"Proposal & Commercial",linkedin:"LinkedIn Intelligence",forecast:"Revenue Forecast & Analytics",intelligence:"EmphoraSoft Intelligence Engine",executive:"Commercial Reporting",match:"EmphoraSoft Match (legacy)"}, page:60};
+const M90 = {version:"3.2.0 · R1", titles:{mission:"Growth Command Centre",today:"Today",radar:"Live Opportunity Radar",actions:"Action Centre",direct:"Company Universe",partners:"Partner Intelligence",research:"Research Centre",archive:"Archived Accounts",signals:"Buying Signals",people:"Decision Makers",table:"All Records",pipeline:"Sales Pipeline",outreach:"Outreach Studio",field:"Field Sales Studio",meetings:"Meeting Intelligence",opportunities:"Opportunity & Presales",commercial:"Proposal & Commercial",linkedin:"LinkedIn Intelligence",forecast:"Revenue Forecast & Analytics",intelligence:"EmphoraSoft Intelligence Engine",executive:"Commercial Reporting",match:"EmphoraSoft Match (legacy)"}, page:60};
 const mDate=()=>new Date().toLocaleDateString("en-CA",{timeZone:"Asia/Dubai"});
 function mQ(c){return qualify(c,(S.state.companies[c.id]||{}).qualification,c.signals||[],new Date().toISOString().slice(0,10));}
 function mActive(c){return ["direct","partner"].includes(mQ(c).route)&&statusOf(c)!=="Disqualified";}
@@ -92,6 +92,8 @@ function mRender(){
   else if(v==="signals"){intro="Recorded signals, dates and sources; news is not proof of demand.";rows=searched.filter(x=>mProspect(x.c)&&bsItems(x.c).length).sort(rank);}
   else if(v==="people"){intro="Accounts with existing contact research. Open full profiles to see names, roles and sources.";rows=searched.filter(x=>mProspect(x.c)&&exPeople(x.c).length).sort(rank);}
   if(v==="signals"||v==="radar")html+=bsRadar(all);
+  if(v==="direct"&&typeof r1Desk==="function")html+=r1Desk("market");
+  if(v==="research"&&typeof r1Desk==="function")html+=r1Desk("research");
   if(v==="research"){html+='<h2>Research operations and historical statistics</h2>'+mDashboard(all);    if(v==="research"){
       html+='<div class="m-kpis">'+[["Direct candidates",candidates.length,"direct"],["Qualified direct",direct.length,"direct"],["Quick wins",quick.length,"radar"],["Research required",research.length,"research"],["Partner candidates",all.filter(x=>x.q.segment==="IT partnership"&&mProspect(x.c)).length,"partners"],["Archived",archive.length,"archive"]].map(([l,n,view])=>'<button class="m-kpi" data-mnav="'+view+'"><span>'+l+'</span><strong>'+n+'</strong><small>View list ›</small></button>').join("")+'</div>';
     }
