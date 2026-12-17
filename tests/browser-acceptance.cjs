@@ -48,7 +48,7 @@ async function dailyJourney(page){
  await page.evaluate(()=>{Object.defineProperty(navigator,"clipboard",{configurable:true,value:{writeText:async t=>{window.__p1Copied=t;}}});});await click("os-copy");assert.equal(await page.evaluate(()=>window.__p1Copied),await page.locator("#os-body").inputValue(),"outreach clipboard exact draft");await click("os-log");await wait(()=>osArr("touches").some(x=>x.cid==="synthetic-account-08"&&x.body.includes("UX08 synthetic outreach")));
  const count=await page.evaluate(()=>osArr("touches").length);await click("os-log");assert.equal(await page.evaluate(()=>osArr("touches").length),count,"duplicate outreach blocked");
  await fill("os-due",today);await click("os-plan");await wait(()=>osArr("plans").some(x=>x.cid==="synthetic-account-08"&&x.status==="Active"));await pick("os-stage","In discussion");await fill("os-relnotes","Synthetic relationship");await click("os-rel");assert(await page.evaluate(()=>osArr("relationships").some(x=>x.cid==="synthetic-account-08"&&x.stage==="In discussion")),"P1.22 relationship recorded");const touch=await page.evaluate(()=>osArr("touches").find(x=>x.cid==="synthetic-account-08").id);const response=page.locator('[data-os-response="'+touch+'"]');await response.locator("..").locator("summary").click();await pick("os-out-"+touch,"Meeting agreed");await fill("os-rdate-"+touch,today);await fill("os-notes-"+touch,"Synthetic reply");await response.click();await wait(id=>osArr("touches").some(x=>x.id===id&&x.outcome==="Meeting agreed"),touch);assert(await page.evaluate(()=>osArr("plans").some(x=>x.cid==="synthetic-account-08"&&x.status==="Review response")),"response pauses sequence");
- await nav("today");const outreachReview=page.locator(".gr-action").filter({hasText:"Outreach follow-up"});assert.equal(await outreachReview.count(),0,"responded outreach removed from due queue");await nav("outreach");await pick("os-company","synthetic-account-08");
+ await nav("actions");const responseCard=page.locator("[data-r3-sales] .r2-card").filter({hasText:"Synthetic Account 08"});assert((await responseCard.innerText()).includes("Response / meeting agreed"));await responseCard.locator("[data-r3-meeting]").click();await wait(()=>S.view==="meetings");assert.equal(await page.locator("#mt-company").inputValue(),"synthetic-account-08");await nav("today");const outreachReview=page.locator(".gr-action").filter({hasText:"Outreach follow-up"});assert.equal(await outreachReview.count(),0,"responded outreach removed from due queue");await nav("outreach");await pick("os-company","synthetic-account-08");
  await page.locator('.eng-context [data-mt-open="synthetic-account-08"]').click();await wait(()=>S.view==="meetings");assert.equal(await page.locator("#mt-company").inputValue(),"synthetic-account-08");
  await click("mt-generate");assert((await page.locator("#mt-agenda").inputValue()).trim().length>0,"meeting agenda generated");await fill("mt-date",yesterday);await pick("mt-status","Held");await fill("mt-person","UX08 fixture contact");await fill("mt-attendees","UX08 fixture contact");await fill("mt-notes","Synthetic meeting notes");await pick("mt-outcome","Requirement discussed");await click("mt-save");
  await wait(()=>mtItems("records").some(x=>x.cid==="synthetic-account-08"&&x.status==="Held"));
@@ -62,6 +62,7 @@ async function dailyJourney(page){
  assert.equal(await page.locator("#op-company").inputValue(),"synthetic-account-08");await pick("op-stage","Qualified");await pick("op-decision","Pursue");await click("op-save");assert.equal(await page.evaluate(()=>opItems("records").length),0,"qualification without gates blocked");
  for(const k of ["need","authority","timing","offshore","procurement"]){await pick("op-c-"+k,"Confirmed");await fill("op-e-"+k,"Synthetic documented evidence");}
  await fill("op-value","2000");await fill("op-probability","50");await fill("op-target",today);await fill("op-next","Prepare proposal");await fill("op-nextDue",today);await click("op-save");await wait(()=>opItems("records").some(opQualified));
+ assert(await page.evaluate(()=>r3SalesDesk("worklist").includes("Qualified opportunity")));
  await fill("op-sn-new","Fixture stakeholder");await pick("op-ss-new","Confirmed");await page.locator('[data-op-stake="new"]').click();assert.equal(await page.evaluate(()=>opItems("stakeholders").length),0,"stakeholder evidence required");await fill("op-se-new","Synthetic stakeholder evidence");await page.locator('[data-op-stake="new"]').click();await wait(()=>opItems("stakeholders").length===1);await fill("op-md-new","Fixture milestone");await fill("op-mo-new","Fixture owner");await fill("op-mu-new",today);await page.locator('[data-op-milestone="new"]').click();await wait(()=>opItems("milestones").length===1);
  const op=await page.evaluate(()=>opItems("records")[0].id);await page.locator('[data-pc-op="'+op+'"]').click();await wait(()=>S.view==="commercial");
  for(const k of ["title","summary","trace","solution","scope","deliverables","assumptions","terms"])await fill("pc-"+k,"Synthetic "+k);
@@ -188,7 +189,7 @@ async function expansionJourney(browser){
    await page.locator(".gr-account").first().locator(".gr-company").click();
    await page.locator("#drawer.open").waitFor({state:"visible"});
    await page.locator("#drawer .dr-overview").waitFor({state:"visible"});
-   assert((await page.locator("#verPill").textContent()).includes("3.3.0 · R2"),"visible release identifier");
+   assert((await page.locator("#verPill").textContent()).includes("3.4.0 · R3"),"release identifier in settings");
    await page.locator("#prepBtn").click();
    await page.locator(".eng-prep").waitFor({state:"visible"});
    assert.equal((await page.locator(".eng-prep h3").first().textContent()).trim(),"Three discovery questions","call preparation heading");
@@ -445,4 +446,5 @@ async function expansionJourney(browser){
   await expansionJourney(browser);
  }finally{await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});
+
 

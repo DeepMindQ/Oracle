@@ -1,6 +1,6 @@
 /* Growth Command Centre list-first workspace; legacy CRM remains available. */
 "use strict";
-const M90 = {version:"3.3.0 · R2", titles:{mission:"Growth Command Centre",today:"Today",radar:"Live Opportunity Radar",actions:"Action Centre",direct:"Company Universe",partners:"Partner Intelligence",research:"Research Centre",archive:"Archived Accounts",signals:"Buying Signals",people:"Decision Makers",table:"All Records",pipeline:"Sales Pipeline",outreach:"Outreach Studio",field:"Field Sales Studio",meetings:"Meeting Intelligence",opportunities:"Opportunity & Presales",commercial:"Proposal & Commercial",linkedin:"LinkedIn Intelligence",forecast:"Revenue Forecast & Analytics",intelligence:"EmphoraSoft Intelligence Engine",executive:"Commercial Reporting",match:"EmphoraSoft Match (legacy)"}, page:60};
+const M90 = {version:"3.4.0 · R3", titles:{mission:"Growth Command Centre",today:"Today",radar:"Live Opportunity Radar",actions:"Action Centre",direct:"Company Universe",partners:"Partner Intelligence",research:"Research Centre",archive:"Archived Accounts",signals:"Buying Signals",people:"Decision Makers",table:"All Records",pipeline:"Sales Pipeline",outreach:"Outreach Studio",field:"Field Sales Studio",meetings:"Meeting Intelligence",opportunities:"Opportunity & Presales",commercial:"Proposal & Commercial",linkedin:"LinkedIn Intelligence",forecast:"Revenue Forecast & Analytics",intelligence:"EmphoraSoft Intelligence Engine",executive:"Commercial Reporting",match:"EmphoraSoft Match (legacy)"}, page:60};
 const mDate=()=>new Date().toLocaleDateString("en-CA",{timeZone:"Asia/Dubai"});
 function mQ(c){return qualify(c,(S.state.companies[c.id]||{}).qualification,c.signals||[],new Date().toISOString().slice(0,10));}
 function mActive(c){return ["direct","partner"].includes(mQ(c).route)&&statusOf(c)!=="Disqualified";}
@@ -93,7 +93,9 @@ function mRender(){
   else if(v==="people"){intro="Accounts with existing contact research. Open full profiles to see names, roles and sources.";rows=searched.filter(x=>mProspect(x.c)&&exPeople(x.c).length).sort(rank);}
   if(typeof r2Desk==="function"&&["radar","signals","people","partners"].includes(v))html=r2Desk(v==="partners"?"partner":v)+html;
   if(v==="signals"||v==="radar")html+=bsRadar(all);
+  if(v==="direct"&&typeof r3Universe==="function")html=r3Universe("directory")+html;
   if(v==="direct"&&typeof r1Desk==="function")html+=r1Desk("market");
+  if(v==="actions"&&typeof r3SalesDesk==="function")html=r3SalesDesk("worklist")+html;
   if(v==="research"&&typeof r1Desk==="function")html+=r1Desk("research");
   if(v==="research"){html+='<h2>Research operations and historical statistics</h2>'+mDashboard(all);    if(v==="research"){
       html+='<div class="m-kpis">'+[["Direct candidates",candidates.length,"direct"],["Qualified direct",direct.length,"direct"],["Quick wins",quick.length,"radar"],["Research required",research.length,"research"],["Partner candidates",all.filter(x=>x.q.segment==="IT partnership"&&mProspect(x.c)).length,"partners"],["Archived",archive.length,"archive"]].map(([l,n,view])=>'<button class="m-kpi" data-mnav="'+view+'"><span>'+l+'</span><strong>'+n+'</strong><small>View list ›</small></button>').join("")+'</div>';
@@ -122,4 +124,5 @@ html+='<h2>Research sweep queue — no recorded signals</h2>'+mList(searched.fil
 }
 document.addEventListener("click",e=>{const t=e.target.closest("[data-mnav],[data-mmode],#m-reset,[data-mmore],#mq-save,#m-menu");if(!t)return;if(t.id==="mq-save")return mSave();if(t.dataset.mmode){M90.mode=t.dataset.mmode;S.tableLimit=60;return render();}if(t.id==="m-reset"){M90.headerSort=false;for(const k of ["ind","city","market","size","status","tier","signal","focus","route","sort","coverage","ownership","multi","growth","executives"])M90[k]="";clearGlobalSearch();S.tableLimit=60;return render();}if(t.dataset.mmore){S.tableLimit+=60;return render();}if(t.id==="m-menu"){const open=document.getElementById("app").classList.toggle("m-sidebar-open");t.setAttribute("aria-expanded",String(open));return;}if(t.dataset.mnav)mNav(t.dataset.mnav);});
 document.addEventListener("change",e=>{const k={"m-ind":"ind","m-city":"city","m-market":"market","m-size":"size","m-status":"status","m-tier":"tier","m-signal":"signal","m-focus":"focus","m-route":"route","m-sort":"sort","m-coverage":"coverage","m-ownership":"ownership","m-multi":"multi","m-growth":"growth","m-executives":"executives"}[e.target.id];if(k){M90[k]=e.target.value;if(k==="sort")M90.headerSort=false;S.tableLimit=60;render();}});
+
 

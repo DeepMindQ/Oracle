@@ -72,7 +72,7 @@ function drawerHTML(c){
   <div class="dr-body">
     <div id="dr-jump-brief" class="dr-section-anchor" tabindex="-1"></div>
     ${drEngagementActions(c)}
-    ${drBrief(c)}
+    ${drBrief(c)}${typeof r3Account==="function"?r3Account(c):""}
     ${c.deep?`
     <div class="iq deep-iq">
       <h3>Client brief <span class="val">researched ${(window.SEED_META&&window.SEED_META.buildDate)||""}</span></h3>
@@ -748,12 +748,12 @@ function globalAccountResults(query){
 function showGlobalSearch(){
  const input=document.getElementById("search"),root=document.getElementById("globalSearchResults");if(!root||!input)return;
  const q=input.value.trim();root.hidden=!q;input.setAttribute("aria-expanded",String(!!q));if(!q){root.innerHTML="";return;}
- const results=globalAccountResults(q);
- root.innerHTML='<div class="gs-head"><strong>All-account search · '+results.length+' match'+(results.length===1?"":"es")+'</strong><button type="button" class="ghost-btn" id="globalSearchClose">Clear search</button></div><p class="gs-note">Across the entire company universe; current workspace filters and qualification rules are unchanged.</p>'+(!results.length?'<p class="gs-note">No matching company or recorded public intelligence. Try another name, website or keyword.</p>':'<div class="gs-list">'+results.slice(0,globalLimit).map(({c})=>'<button type="button" class="gs-result" data-global-open="'+esc(c.id)+'"><strong>'+esc(c.n)+'</strong><small>'+esc(c.city||"UAE")+' · '+esc(mLabel(mQ(c)))+' · '+esc(c.web||c.sub||"")+'</small></button>').join("")+'</div>')+(results.length>globalLimit?'<button type="button" class="ghost-btn" id="globalSearchMore">Show '+Math.min(30,results.length-globalLimit)+' more</button>':"");
+ const results=globalAccountResults(q),imported=typeof r3UniverseSearch==="function"?r3UniverseSearch(q):[];
+ root.innerHTML='<div class="gs-head"><strong>All-account search · '+(results.length+imported.length)+' match'+((results.length+imported.length)===1?"":"es")+'</strong><button type="button" class="ghost-btn" id="globalSearchClose">Clear search</button></div><p class="gs-note">Across the entire company universe; current workspace filters and qualification rules are unchanged.</p>'+(!results.length&&!imported.length?'<p class="gs-note">No matching company or recorded public intelligence. Try another name, website or keyword.</p>':'<div class="gs-list">'+results.slice(0,globalLimit).map(({c})=>'<button type="button" class="gs-result" data-global-open="'+esc(c.id)+'"><strong>'+esc(c.n)+'</strong><small>'+esc(c.city||"UAE")+' · '+esc(mLabel(mQ(c)))+' · '+esc(c.web||c.sub||"")+'</small></button>').join("")+'</div>')+(imported.length?'<div class="gs-list">'+imported.slice(0,globalLimit).map(r=>'<button type="button" class="gs-result" data-u-open="'+esc(r.id)+'"><strong>'+esc(r.name)+'</strong><small>'+esc(r.market||"Market unverified")+' · Qualification pending</small></button>').join("")+'</div>':"")+(Math.max(results.length,imported.length)>globalLimit?'<button type="button" class="ghost-btn" id="globalSearchMore">Show more</button>':"");
 }
 function clearGlobalSearch(){clearTimeout(_qT);const input=document.getElementById("search"),root=document.getElementById("globalSearchResults");if(input){input.value="";input.setAttribute("aria-expanded","false");}if(root){root.hidden=true;root.innerHTML="";}globalLimit=30;S.filters.q="";}
 document.getElementById("search").addEventListener("input",()=>{clearTimeout(_qT);globalLimit=30;_qT=setTimeout(showGlobalSearch,120);});
-document.getElementById("search").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();clearTimeout(_qT);showGlobalSearch();document.getElementById("globalSearchResults")?.querySelector("[data-global-open]")?.focus();}});
+document.getElementById("search").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();clearTimeout(_qT);showGlobalSearch();document.getElementById("globalSearchResults")?.querySelector("[data-global-open],[data-u-open]")?.focus();}});
 document.addEventListener("click",e=>{const t=e.target.closest("[data-global-open],#globalSearchClose,#globalSearchMore");if(!t)return;if(t.id==="globalSearchClose")return clearGlobalSearch();if(t.id==="globalSearchMore"){globalLimit+=30;return showGlobalSearch();}const id=t.dataset.globalOpen;if(S.drawerId&&workspaceEditsPending("drawer")&&!window.confirm("Discard unsaved account form changes?"))return;clearGlobalSearch();openDrawer(id);});
 document.addEventListener("input", e => { if(e.target.id==="epName") renderEpOut(); });
 document.addEventListener("keydown", e => {
@@ -809,4 +809,5 @@ document.addEventListener("click",e=>{const t=e.target.closest("[data-dr-jump]")
 /* Close preparation overlay before existing navigation handlers run. */
 document.getElementById("modalRoot").addEventListener("click",e=>{const t=e.target.closest(".eng-prep [data-ri-prepare],.eng-prep [data-os-open],.eng-prep [data-mt-open],.eng-prep [data-log],.eng-prep [data-prep-back]");if(!t)return;const back=t.dataset.prepBack;closeModal();if(back)openDrawer(back);});
 document.addEventListener("click",e=>{const t=e.target.closest("[data-dr-prep]");if(t)callPrepModal(t.dataset.drPrep);});
+
 
