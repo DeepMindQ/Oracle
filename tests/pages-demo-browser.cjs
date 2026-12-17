@@ -22,6 +22,7 @@ module.exports=async function pagesWorkspaceJourney(browser){
    assert.equal(await page.locator("#sharedSync").isVisible(),false);
    assert.match(await page.locator("#sharedStatus").textContent(),/Browser-local CRM/);
    assert.equal(await page.evaluate(()=>S.companies.length),canonical.length);
+   assert(await page.locator(".r1-executive").isVisible());
    const views=await page.locator("#nav [data-view],#managementNav [data-view]").evaluateAll(ns=>ns.map(n=>n.dataset.view));
    assert(views.length>=22);
    for(const view of views){
@@ -32,6 +33,8 @@ module.exports=async function pagesWorkspaceJourney(browser){
     await page.waitForFunction(v=>S.view===v,view);
     assert((await page.locator("#viewRoot").innerText()).trim().length>0,view);
     if(view==="research"&&await page.locator("#modalRoot #mClose").isVisible())await page.locator("#modalRoot #mClose").click();
+    if(view==="direct"){const desk=page.locator("[data-r1-desk=market]");assert(await desk.isVisible());const market=canonical[0].oracle.market;await desk.locator("[data-r1-filter=market]").selectOption(market);assert((await desk.locator(".r1-result").count())>0);assert((await desk.locator(".r1-result").allTextContents()).every(t=>t.includes(market)));await desk.locator("[data-r1-reset]").click();assert.equal(await desk.locator("[data-r1-filter=market]").inputValue(),"");}
+    if(view==="research"){const desk=page.locator("[data-r1-desk=research]");assert(await desk.isVisible());await desk.locator("[data-r1-filter=gap]").selectOption("hiring");assert((await desk.locator(".r1-result").allTextContents()).every(t=>t.includes("Hiring evidence")));await desk.locator("[data-r1-reset]").click();}
    }
    const discovery=page.locator('#nav [data-view="discovery"]');
    if(width<700&&!await page.locator("#app").evaluate(el=>el.classList.contains("m-sidebar-open")))await page.locator("#m-menu").click();
@@ -41,6 +44,7 @@ module.exports=async function pagesWorkspaceJourney(browser){
    await page.locator("#search").fill(account.n);
    await page.locator('[data-global-open="'+account.id+'"]').click();
    await page.locator("#drawer.open").waitFor();
+   assert(await page.locator(".r1-account").isVisible());assert((await page.locator(".r1-account").innerText()).includes("Oracle product / practice"));
    await page.locator("#drNotes").fill("Oracle local acceptance note");
    await page.locator("#saveCrm").click();
    assert.match(await page.evaluate(id=>JSON.stringify(S.state.companies[id]),account.id),/Oracle local acceptance note/);

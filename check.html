@@ -27,8 +27,8 @@ h1{font-size:18px;letter-spacing:-.01em;margin-bottom:6px}
   <div class="sub">Application release and data-pack version are reported separately.</div>
   <div class="result" id="out">Reading the deployed data pack…</div>
   <button class="btn" id="go">Open Signal Desk — cache bypass</button>
-  <ul class="expect"><li>Mission 90 dashboard, restored live ticker and charts, List / Table / Card views</li><li>Direct candidates, research required, partners and archive</li><li>Revenue accessibility qualification inside company profiles</li><li>Existing CRM, watchlist and export retained</li></ul>
-  <div class="note">The expected application release for this diagnostic is v3.1.20 · P1. A different shell release or an unavailable data pack requires investigation. The data-pack version alone does not prove application freshness. Production host: <span class="mono">oracle-intelligence.growth360.workers.dev</span>.</div>
+  <ul class="expect"><li>Growth Command Centre, restored live ticker and charts, List / Table / Card views</li><li>Direct candidates, research required, partners and archive</li><li>Revenue accessibility qualification inside company profiles</li><li>Existing CRM, watchlist and export retained</li></ul>
+  <div class="note">The expected application release for this diagnostic is v3.2.0 · R1. A different shell release or an unavailable data pack requires investigation. The data-pack version alone does not prove application freshness. Production host: <span class="mono">oracle-intelligence.growth360.workers.dev</span>.</div>
 </div>
 <script>
 Promise.all(['index.html','data/signals.js'].map(async path=>{const r=await fetch(path+'?cb='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error(path+' returned HTTP '+r.status);return r.text();}))
