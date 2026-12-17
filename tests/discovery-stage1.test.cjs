@@ -46,3 +46,21 @@ test("R2 distinguishes publication, observation, suppression and confirmed comme
  assert.equal(R2.build(c,{eligible:false,qualified:true},now).status,"Research only");
  assert.equal(R2.build(c,{confirmed:true},now).status,"Customer-confirmed need");assert.equal(R2.build(c,{qualified:true},now).status,"Qualified pursuit recorded");
 });
+
+
+const U=require("../assets/oracle-universe.js"),R3=require("../assets/oracle-sales.js");
+test("R3 unified identity registry reconciles every imported row and excludes false identities from company count",()=>{
+ const before=JSON.stringify([first,second,canonical]),u=U.registry(first,second,canonical);
+ assert.equal(u.rawCount,1292);assert.equal(u.records.length,canonical.length+u.imported);assert.equal(u.imported+u.exceptions.length,1292);assert.equal(new Set(u.records.map(r=>r.id)).size,u.records.length);
+ assert.equal(u.records.reduce((n,r)=>n+r.sourceRows.length,0)+u.unresolved.length,1292);
+ assert(u.records.filter(r=>r.kind==="Qualification pending").every(r=>r.imported&&!r.seed));
+ assert.equal(U.search(u,"","CRM dossier").length,canonical.length);assert.equal(U.search(u,"","Qualification pending").length,u.imported);assert.equal(JSON.stringify([first,second,canonical]),before);
+});
+test("R3 lifecycle uses linked evidence, exact action identity and suppression, without advancing CRM",()=>{
+ const c={id:"a",n:"Fixture"},now="2026-12-17",m={id:"m",cid:"a",status:"Held",date:now,purpose:"Discovery",person:"Buyer"},r={id:"r",cid:"a",meetingId:"m",status:"Customer confirmed",evidence:"Confirmed minutes",description:"ERP change"},o={id:"o",cid:"a",requirementId:"r",stage:"Discovery",next:"Review scope",nextDue:now};
+ const ctx={meetings:[m],requirements:[r],opportunities:[o],actions:[{id:"a1",cid:"a",meetingId:"m",status:"Open",due:now,description:"Review",owner:"Consultant"}],plans:[{cid:"a",key:"a::buyer",person:"Buyer",status:"Active",due:now}]};
+ const before=JSON.stringify(ctx);let x=R3.project(c,ctx,now);assert.equal(x.stage,"Discovery opportunity");assert.equal(x.unlinked.length,0);assert(x.due.some(a=>a.id==="m")&&x.due.some(a=>a.id==="o"));
+ assert.equal(R3.project(c,{...ctx,opportunities:[]},now).unlinked.length,1);assert.equal(R3.project(c,{...ctx,qualified:["o"]},now).stage,"Qualified opportunity");
+ assert.equal(R3.project(c,{...ctx,eligible:false},now).actions.length,0);assert.equal(R3.project(c,{...ctx,suppressed:[{cid:"a",person:"*"}]},now).stage,"Review only");
+ assert.equal(R3.project(c,{requirements:[r]},now).confirmed.length,0);assert.equal(JSON.stringify(ctx),before);
+});
