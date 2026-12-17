@@ -24,3 +24,25 @@ test("R1 evidence projection preserves canonical input, separates customer and p
  assert(!R1.valid({value:"future",source:"https://example.com",date:"2027-01-01"},now));
  assert.equal(R1.summary([]).coverage,0);
 });
+
+
+const R2=require("../assets/oracle-commercial.js");
+test("R2 actual account-specific entry plans preserve source data and distinguish customer and partner routes",()=>{
+ const now="2026-12-17",before=JSON.stringify(canonical),profiles=read("account-research.json").accounts,rows=canonical.map(c=>R2.build(c,{profile:profiles[c.id]},now));
+ assert.equal(rows.length,canonical.length);assert.equal(rows.filter(r=>r.route==="Direct customer").length,canonical.filter(c=>c.oracle.relevance==="netsuite-existing").length);
+ assert(rows.every(r=>r.eligible&&r.tech&&r.strategy&&r.questions.length===3&&!r.qualified&&!r.confirmed&&!r.signals.length));
+ assert.equal(new Set(rows.map(r=>r.strategy)).size,rows.length);assert.equal(JSON.stringify(canonical),before);
+ const p=rows.find(r=>r.route==="Partner delivery"),a=rows.find(r=>r.route==="Direct customer");
+ assert(p.roles.includes("Practice / delivery leadership"));assert(!a.roles.includes("Practice / delivery leadership"));assert(R2.select(rows,{route:p.route}).every(r=>r.route===p.route));
+ assert(R2.select(rows,{market:a.market,access:"Named role missing"}).every(r=>r.market===a.market&&!r.priorityNames.length));
+ assert(R2.draft(a).body.includes(a.strategy));assert(R2.draft(p).body.includes("subcontractor approval"));assert.equal(R2.draft(a).source,a.tech.source);
+});
+test("R2 distinguishes publication, observation, suppression and confirmed commercial state",()=>{
+ const c=canonical[0],now="2026-12-17",good={h:"ERP expansion",u:"https://example.com/news",d:"2026-12-10",dateType:"published",type:"expansion"};
+ assert(R2.signal(good,now).recent);assert(!R2.signal({...good,dateType:"accessed"},now).recent);assert(!R2.signal({...good,dateType:""},now).recent);assert(!R2.signal({...good,type:"award"},now).recent);assert(!R2.signal({...good,d:"2026-01-01"},now).recent);assert.equal(R2.signal({...good,d:"2027-01-01"},now),null);assert.equal(R2.signal({...good,u:"javascript:alert(1)"},now),null);
+ const named={name:"Synthetic Fixture",title:"IT owner",roleGroup:"it",src:"https://example.com/role",reviewed:now};
+ let r=R2.build(c,{signals:[good,good],people:[named,{...named,name:"Suppressed",allowed:false},{...named,name:"Undated",reviewed:""}]},now);
+ assert.equal(r.signals.length,1);assert.equal(r.status,"Dated buying trigger — verify");assert.equal(r.priorityNames.length,1);assert.equal(r.qualified,false);
+ assert.equal(R2.build(c,{eligible:false,qualified:true},now).status,"Research only");
+ assert.equal(R2.build(c,{confirmed:true},now).status,"Customer-confirmed need");assert.equal(R2.build(c,{qualified:true},now).status,"Qualified pursuit recorded");
+});

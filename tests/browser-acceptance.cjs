@@ -188,7 +188,7 @@ async function expansionJourney(browser){
    await page.locator(".gr-account").first().locator(".gr-company").click();
    await page.locator("#drawer.open").waitFor({state:"visible"});
    await page.locator("#drawer .dr-overview").waitFor({state:"visible"});
-   assert((await page.locator("#verPill").textContent()).includes("3.2.0 · R1"),"visible release identifier");
+   assert((await page.locator("#verPill").textContent()).includes("3.3.0 · R2"),"visible release identifier");
    await page.locator("#prepBtn").click();
    await page.locator(".eng-prep").waitFor({state:"visible"});
    assert.equal((await page.locator(".eng-prep h3").first().textContent()).trim(),"Three discovery questions","call preparation heading");
@@ -445,3 +445,4 @@ async function expansionJourney(browser){
   await expansionJourney(browser);
  }finally{await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});
+
