@@ -23,6 +23,7 @@ module.exports=async function pagesWorkspaceJourney(browser){
    assert.match(await page.locator("#sharedStatus").textContent(),/Browser-local CRM/);
    assert.equal(await page.evaluate(()=>S.companies.length),canonical.length);
    assert(await page.locator(".r1-executive").isVisible());
+   assert(await page.locator(".r2-executive").isVisible());
    const views=await page.locator("#nav [data-view],#managementNav [data-view]").evaluateAll(ns=>ns.map(n=>n.dataset.view));
    assert(views.length>=22);
    for(const view of views){
@@ -33,6 +34,7 @@ module.exports=async function pagesWorkspaceJourney(browser){
     await page.waitForFunction(v=>S.view===v,view);
     assert((await page.locator("#viewRoot").innerText()).trim().length>0,view);
     if(view==="research"&&await page.locator("#modalRoot #mClose").isVisible())await page.locator("#modalRoot #mClose").click();
+    if(["radar","signals","people","partners","intelligence"].includes(view)){const desk=page.locator("[data-r2-desk]");assert(await desk.isVisible(),view);assert(await desk.locator(".r2-card").count()>0,view);if(view==="radar"){await desk.locator("[data-r2-filter=route]").selectOption("Partner delivery");assert((await desk.locator(".r2-card").allTextContents()).every(t=>t.includes("Partner delivery")));await desk.locator("[data-r2-reset]").click();assert.equal(await desk.locator("[data-r2-filter=route]").inputValue(),"");}}
     if(view==="direct"){const desk=page.locator("[data-r1-desk=market]");assert(await desk.isVisible());const market=canonical[0].oracle.market;await desk.locator("[data-r1-filter=market]").selectOption(market);assert((await desk.locator(".r1-result").count())>0);assert((await desk.locator(".r1-result").allTextContents()).every(t=>t.includes(market)));await desk.locator("[data-r1-reset]").click();assert.equal(await desk.locator("[data-r1-filter=market]").inputValue(),"");}
     if(view==="research"){const desk=page.locator("[data-r1-desk=research]");assert(await desk.isVisible());await desk.locator("[data-r1-filter=gap]").selectOption("hiring");assert((await desk.locator(".r1-result").allTextContents()).every(t=>t.includes("Hiring evidence")));await desk.locator("[data-r1-reset]").click();}
    }
@@ -44,14 +46,18 @@ module.exports=async function pagesWorkspaceJourney(browser){
    await page.locator("#search").fill(account.n);
    await page.locator('[data-global-open="'+account.id+'"]').click();
    await page.locator("#drawer.open").waitFor();
-   assert(await page.locator(".r1-account").isVisible());assert((await page.locator(".r1-account").innerText()).includes("Oracle product / practice"));
+   assert(await page.locator(".r1-account").isVisible());assert(await page.locator(".r2-account").isVisible());assert((await page.locator(".r2-account").innerText()).includes(account.note.replace(/^Discovery hypothesis:\s*/i,"")));assert((await page.locator(".r1-account").innerText()).includes("Oracle product / practice"));
    await page.locator("#drNotes").fill("Oracle local acceptance note");
    await page.locator("#saveCrm").click();
    assert.match(await page.evaluate(id=>JSON.stringify(S.state.companies[id]),account.id),/Oracle local acceptance note/);
    await page.reload();await page.locator("#app").waitFor({state:"visible"});
    assert.match(await page.evaluate(id=>JSON.stringify(S.state.companies[id]),account.id),/Oracle local acceptance note/);
+   await page.locator("#search").fill("");
+   if(width<700&&!await page.locator("#app").evaluate(el=>el.classList.contains("m-sidebar-open")))await page.locator("#m-menu").click();
+   await page.locator('#nav [data-view="radar"]').click();await page.locator("[data-r2-desk=radar] [data-r2-draft]").first().click();await page.locator("#os-body").waitFor();assert.match(await page.locator("#os-body").inputValue(),/not assuming an active requirement/);assert.equal(await page.evaluate(()=>osArr("touches").length),0);
    assert.deepEqual(violations,[]);assert.deepEqual(errors,[]);
    console.log("PASS Pages functional workspace "+width+"px: all modules, discovery, local CRM save/reload, no shared authentication or vault calls");
   }finally{await context.close();}
  }
 };
+

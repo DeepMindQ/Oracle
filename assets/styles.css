@@ -495,3 +495,18 @@ body{font-size:15px;line-height:1.55;font-family:Inter,system-ui,-apple-system,"
 
 /* Oracle R1 market and evidence workspace */
 .r1-desk{margin:0 0 20px;padding:16px;min-width:0}.r1-filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0}.r1-filters label{display:grid;gap:4px;font-size:12px;font-weight:600;min-width:0}.r1-filters select{width:100%;min-width:0;padding:8px;border:1px solid #cbd5e1;border-radius:6px;background:white;color:#172033}.r1-results{display:grid;gap:8px;margin-top:14px}.r1-result{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,2fr);gap:12px;padding:10px 0;border-top:1px solid #dce5ec;overflow-wrap:anywhere;align-items:start}.r1-result small,.r1-source{display:block;margin-top:4px;color:#52647a}.r1-facts{display:grid;gap:8px;margin:12px 0}.r1-facts>div{display:grid;grid-template-columns:minmax(100px,1fr) minmax(0,2fr);gap:8px;border-top:1px solid #dce5ec;padding:8px 0;overflow-wrap:anywhere}.r1-facts dt{font-weight:600}.r1-facts dd{margin:0}.r1-account{margin:12px 0}.r1-executive .gr-link-row{margin-top:12px}@media(max-width:700px){.r1-result{grid-template-columns:1fr;gap:5px}.r1-facts>div{grid-template-columns:1fr}.r1-filters{grid-template-columns:repeat(auto-fit,minmax(125px,1fr))}}
+
+
+/* Oracle R2 commercial worklists */
+.r2-desk,.r2-executive,.r2-account{min-width:0}
+.r2-results{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:12px;margin-top:12px}
+.r2-card{min-width:0;padding:14px;border:1px solid var(--line,#314052);border-radius:10px;margin:8px 0;overflow-wrap:anywhere}
+.r2-card-head{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.r2-card-head span,.r2-card small{font-size:12px;opacity:.85}
+.r2-card p{margin:8px 0;line-height:1.5}
+.r2-card details{margin:10px 0}
+.r2-card summary{cursor:pointer;font-weight:600}
+.r2-card ul{padding-inline-start:20px}
+.r2-links{display:flex;gap:10px;flex-wrap:wrap}
+.r2-card .os-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+@media(max-width:650px){.r2-results{grid-template-columns:minmax(0,1fr)}.r2-card{padding:11px}}

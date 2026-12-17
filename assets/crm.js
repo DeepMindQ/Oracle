@@ -111,7 +111,7 @@ function drawerHTML(c){
 
     <div id="dr-jump-strategy" class="dr-section-anchor" tabindex="-1"></div>
     ${aiPanel(c)}
-    ${riPanel(c)}
+    ${typeof r2Account==="function"?r2Account(c):""}${riPanel(c)}
     <div class="iq oracle-intel-iq">
       <h3>EmphoraSoft Match — flavours to sell here <span class="val">${fl.length} of 6 flavours fit</span></h3>
       ${fl.slice(0,3).map(f=>`
@@ -809,3 +809,4 @@ document.addEventListener("click",e=>{const t=e.target.closest("[data-dr-jump]")
 /* Close preparation overlay before existing navigation handlers run. */
 document.getElementById("modalRoot").addEventListener("click",e=>{const t=e.target.closest(".eng-prep [data-ri-prepare],.eng-prep [data-os-open],.eng-prep [data-mt-open],.eng-prep [data-log],.eng-prep [data-prep-back]");if(!t)return;const back=t.dataset.prepBack;closeModal();if(back)openDrawer(back);});
 document.addEventListener("click",e=>{const t=e.target.closest("[data-dr-prep]");if(t)callPrepModal(t.dataset.drPrep);});
+
