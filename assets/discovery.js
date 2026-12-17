@@ -7,7 +7,11 @@ const safeURL=s=>{try{const u=new URL(s);return ["https:","http:"].includes(u.pr
 const missing="Not publicly verified";
 const norm=s=>String(s||"").normalize("NFKD").toLowerCase().replace(/[^\p{L}\p{N}]/gu,"");
 const map2={"Oracle Adoption Evidence":"Evidence Signal (from source)","Oracle Evidence URL":"Evidence URL","Commercial Opportunity":"Intelligence Signal (why EmphoraSoft can sell now)","Recommended Service":"Recommended EmphoraSoft Service","Commercial Entry Strategy":"Commercial Entry Point","Target Decision-Maker Role":"Target Buyer Role","Named Decision Maker":"Named Decision Maker (verified in source)","Opportunity Priority":"Priority","Research Status":"Research Date & Status"};
-const invalidNames=/^(contact us|scale your multi-latin revenue|why a government contractor|just|opensearch)$/i;
+const invalidNames=/^(contact us|scale your multi-latin revenue|why a government contractor|just|opensearch|🚀 new batch announcement|solved mcdonald's)$/i;
+// Evidence-derived name repairs retain original source text; no external adoption claim is added.
+const nameRepairs={"E14-0322":"Aphex BioCleanse Systems","E14-0339":"Lfplaza Group","E14-0343":"Gymshark"};
+const evidenceExceptions={"E14-0334":"Embedded banking service integration; not evidence of internal adoption","E14-0337":"Implementation supplier, not the customer named in source","E14-0329":"Source snippet describes another organisation; internal adoption unverified"};
+
 function consolidate(first,second,canonical=[]){
  const byName=new Map(),quarantine=[],raw=[...first.accounts.map(a=>({raw:a,batch:1})),...second.map(a=>({raw:a,batch:2}))];
  const canonicalNames=new Set(canonical.map(c=>norm(c.n)));
@@ -17,7 +21,10 @@ function consolidate(first,second,canonical=[]){
    n.Segment=/netsuite/i.test(a["Oracle Product"])?"NetSuite":"Oracle Enterprise";n["Operating Geography"]=a.Country===missing?missing:[a.Country,a.Region].filter(Boolean).join(" · ");n["Research Date"]=String(a["Research Date & Status"]||"").split(" | ")[0]||missing;
    n["Headquarters"]=missing; // country of customer story is not necessarily HQ
   }
+  const originalName=n["Account Name"];
+  if(nameRepairs[n["Account ID"]])n["Account Name"]=nameRepairs[n["Account ID"]];
   const key=norm(n["Account Name"]),reasons=[];
+  if(evidenceExceptions[n["Account ID"]])reasons.push(evidenceExceptions[n["Account ID"]]);
   if(!key||invalidNames.test(n["Account Name"]))reasons.push("Extracted page title or ambiguous identity");
   if(/achieves-built-for-netsuite-status|\/contactus\.shtml/i.test(n["Oracle Evidence URL"]||""))reasons.push("Vendor integration or generic page; not proof of internal adoption");
   if(canonicalNames.has(key)||a.foundation?.status==="Existing-name overlap")reasons.push("Existing canonical account overlap");
@@ -26,7 +33,7 @@ function consolidate(first,second,canonical=[]){
   const stale=/\b(?:201[0-9]|202[0-3])\b|aged evidence/i.test(n["Oracle Adoption Evidence"]||"");
   const noTrigger=/no recent buying signal|no active buying signal/i.test(n["Business Trigger"]||"");
   if(originalPriority==="P1"&&(stale||noTrigger||!present(n,"Business Trigger")))n["Opportunity Priority"]="P2";
-  n.foundation={...a.foundation,batch,status:reasons.length?"Quarantined":"Qualification pending",reasons,originalPriority,evidence_validation:"Imported; not independently verified",commercial_validation:"Hypothesis only",identity_fields_present:["Corporate Website","LinkedIn Company Profile","Headquarters","Employee Size"].filter(k=>present(n,k)).length};
+  n.foundation={...a.foundation,originalName,batch,status:reasons.length?"Quarantined":"Qualification pending",reasons,originalPriority,evidence_validation:"Imported; not independently verified",commercial_validation:"Hypothesis only",identity_fields_present:["Corporate Website","LinkedIn Company Profile","Headquarters","Employee Size"].filter(k=>present(n,k)).length};
   if(reasons.length){quarantine.push(n);continue;}
   byName.set(key,n);
  }
