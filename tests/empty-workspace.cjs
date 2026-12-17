@@ -23,7 +23,7 @@ const base=process.env.P1_BASE_URL||'http://127.0.0.1:8765';
     await page.locator('#cvCode').fill(password);await page.locator('#cvSubmit').click();
     await page.locator('#app').waitFor({state:'visible'});
     assert.equal(await page.evaluate(()=>S.companies.length),0);
-    assert.equal((await page.locator('.es-plan-status').innerText()).trim(),'0 recorded / 1400 target');
+    assert.equal(await page.locator('.es-mission-plan').count(),0);assert.equal(await page.locator('.r1-executive .gr-metrics strong').allTextContents().then(a=>a.join(',')),'0,0,0,0');
     assert.equal(await page.title(),'EmphoraSoft | Global Oracle Growth Intelligence');
     assert(await page.locator('#sidebar .es-brand-mark img').evaluate(img=>img.complete&&img.naturalWidth>0),'local brand asset loaded');
     assert.equal(await page.evaluate(()=>Object.keys(S.state.companies).length),0);
