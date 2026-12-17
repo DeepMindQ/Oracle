@@ -16,7 +16,7 @@ const EmphoraSoftIntegrity=(()=>{
    if(r.value!=null&&r.value!==""&&!money(r.value))add("Invalid legacy pipeline value");
   }
   for(const [k,lists] of Object.entries(modules)){if(s[k]===undefined)continue;if(!object(s[k])){add("Invalid "+k);continue;}for(const l of lists)if(s[k][l]!==undefined&&(!Array.isArray(s[k][l])||!s[k][l].every(object)))add("Invalid "+k+"."+l);}
-  if(s.forecast!==undefined&&(!object(s.forecast)||s.forecast.start&&!date(s.forecast.start)||s.forecast.target!=null&&s.forecast.target!==""&&!money(s.forecast.target)))add("Invalid forecast");
+  if(s.forecast!==undefined&&(!object(s.forecast)||s.forecast.start&&!date(s.forecast.start)||s.forecast.target!=null&&s.forecast.target!==""&&!money(s.forecast.target)||s.forecast.days!==undefined&&![30,90,180,365].includes(s.forecast.days)))add("Invalid forecast");
   if(e.length)return e;
   const list=(k,l)=>s[k]?.[l]||[],index=(rows,label,key=x=>x.id)=>{const m=new Map();for(const x of rows){const id=key(x);if(!str(id)||m.has(id))add("Missing or duplicate "+label+" identity");else m.set(id,x);}return m;};
   const visits=list("fieldSales","visits"),vi=index(visits,"visit"),meetings=list("meetings","records"),mi=index(meetings,"meeting"),reqs=list("meetings","requirements"),ri=index(reqs,"requirement"),ops=list("opportunities","records"),oi=index(ops,"opportunity"),prs=list("commercial","records"),pi=index(prs,"proposal"),versions=list("commercial","versions"),vsi=index(versions,"proposal version"),receipts=list("commercial","collections");
@@ -67,3 +67,4 @@ const EmphoraSoftIntegrity=(()=>{
  return Object.freeze({MAX,bytes,errors,newPrivate,historyLoss,duplicateOutreach});
 })();
 if(typeof module!=="undefined"&&module.exports)module.exports=EmphoraSoftIntegrity;
+

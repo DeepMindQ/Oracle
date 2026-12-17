@@ -61,7 +61,7 @@ async function dailyJourney(page){
  const req=await page.evaluate(()=>mtItems("requirements")[0].id);assert(await page.locator('[data-op-req="'+req+'"]').isVisible(),"saved requirement remains expanded");await page.locator('[data-op-req="'+req+'"]').click();await wait(()=>S.view==="opportunities");
  assert.equal(await page.locator("#op-company").inputValue(),"synthetic-account-08");await pick("op-stage","Qualified");await pick("op-decision","Pursue");await click("op-save");assert.equal(await page.evaluate(()=>opItems("records").length),0,"qualification without gates blocked");
  for(const k of ["need","authority","timing","offshore","procurement"]){await pick("op-c-"+k,"Confirmed");await fill("op-e-"+k,"Synthetic documented evidence");}
- await fill("op-value","2000");await fill("op-probability","50");await fill("op-target",today);await fill("op-next","Prepare proposal");await fill("op-nextDue",today);await click("op-save");await wait(()=>opItems("records").some(opQualified));
+ await fill("op-valueBasis","Synthetic scope estimate");await fill("op-probabilityBasis","Synthetic sponsor evidence");await fill("op-value","2000");await fill("op-probability","50");await fill("op-target",today);await fill("op-next","Prepare proposal");await fill("op-nextDue",today);await click("op-save");await wait(()=>opItems("records").some(opQualified));
  assert(await page.evaluate(()=>r3SalesDesk("worklist").includes("Qualified opportunity")));
  await fill("op-sn-new","Fixture stakeholder");await pick("op-ss-new","Confirmed");await page.locator('[data-op-stake="new"]').click();assert.equal(await page.evaluate(()=>opItems("stakeholders").length),0,"stakeholder evidence required");await fill("op-se-new","Synthetic stakeholder evidence");await page.locator('[data-op-stake="new"]').click();await wait(()=>opItems("stakeholders").length===1);await fill("op-md-new","Fixture milestone");await fill("op-mo-new","Fixture owner");await fill("op-mu-new",today);await page.locator('[data-op-milestone="new"]').click();await wait(()=>opItems("milestones").length===1);
  const op=await page.evaluate(()=>opItems("records")[0].id);await page.locator('[data-pc-op="'+op+'"]').click();await wait(()=>S.view==="commercial");
@@ -92,7 +92,7 @@ async function dailyJourney(page){
  assert.equal(await page.evaluate(()=>pcItems("records")[0].commitment.versionId),await page.evaluate(()=>pcItems("records")[0].versionId),"commitment links final version");assert.notEqual(await page.evaluate(()=>pcItems("records")[0].versionId),firstVersionId,"commitment not linked to obsolete version");
  await fill("pc-receipt",1);await fill("pc-receipt-date",today);await fill("pc-receipt-ref"," ux08 SYNTHETIC receipt ");await click("pc-collect");assert.equal(await page.evaluate(()=>pcItems("collections").length),1,"case-insensitive duplicate receipt blocked");await fill("pc-receipt",1001);await fill("pc-receipt-date",today);await fill("pc-receipt-ref","Excess fixture");await click("pc-collect");assert.equal(await page.evaluate(()=>pcStats(pcItems("records")).cash),1000,"overcollection blocked");
  await page.locator('.commercial-nav [data-mnav="forecast"]').click();await wait(()=>S.view==="forecast");
- await fill("rf-start",today);await click("rf-save");assert.equal(await page.locator("#rf-target").count(),0,"no assumed revenue target");
+ await fill("rf-start",today);await pick("rf-days","180");await click("rf-save");assert.equal(await page.evaluate(()=>S.state.forecast.days),180,"R4 reporting horizon persists");assert.equal(await page.locator("#rf-target").count(),0,"no assumed revenue target");
  const stats=await page.evaluate(()=>{const s=rfStats(RF.start,rfDatePlus(RF.start,89));return [s.commit,s.cash,s.outstanding,s.openValue]});assert.deepEqual(stats,[2000,1000,1000,0],"actual financial reconciliation");
  const forecastDownload=page.waitForEvent("download");await click("rf-export");const forecastFile=await forecastDownload;assert(forecastFile.suggestedFilename().endsWith(".csv"),"forecast CSV download");const forecastCsv=fs.readFileSync(await forecastFile.path(),"utf8");assert(forecastCsv.includes('"Won commitment"')&&forecastCsv.includes('"2000"')&&forecastCsv.includes('"1000"'),"forecast export contains actual transaction values");
  await page.locator('.commercial-nav [data-mnav="executive"]').click();await wait(()=>S.view==="executive");assert.equal(await page.locator("#viewTitle").textContent(),"Commercial Reporting");
@@ -189,7 +189,7 @@ async function expansionJourney(browser){
    await page.locator(".gr-account").first().locator(".gr-company").click();
    await page.locator("#drawer.open").waitFor({state:"visible"});
    await page.locator("#drawer .dr-overview").waitFor({state:"visible"});
-   assert((await page.locator("#verPill").textContent()).includes("3.4.0 · R3"),"release identifier in settings");
+   assert((await page.locator("#verPill").textContent()).includes("3.5.0 · R4"),"release identifier in settings");
    await page.locator("#prepBtn").click();
    await page.locator(".eng-prep").waitFor({state:"visible"});
    assert.equal((await page.locator(".eng-prep h3").first().textContent()).trim(),"Three discovery questions","call preparation heading");
